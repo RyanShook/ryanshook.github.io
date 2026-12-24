@@ -22,9 +22,9 @@ const EVENTS = {
 const NOTES = { top: 'Opening', witnesses: 'The writers', birth: 'His birth', baptism: 'His baptism', teaching: 'His teaching', crucifixion: 'His crucifixion', resurrection: 'The resurrection', writers: 'The writers and the copies', 'timeline-section': 'The full timeline', close: 'How close the writers were', outside: 'Writers who were not followers', matches: 'The Bible and other evidence', objections: 'Objections', map: 'Places', copies: 'When the evidence was found', library: 'All sources' };
 // The writers that the reader can check, and leave out. The first id gives the facts on the card.
 const WITNESSES = [
-  { name: 'Paul', ids: ['galatians', '1-thessalonians', '1-corinthians', 'romans', 'philippians'], what: 'Five letters', care: 'He never met Jesus before the crucifixion. He says that he saw him only after the resurrection.', careFrom: 'paul-never-met' },
+  { name: 'Paul', ids: ['galatians', '1-thessalonians', '1-corinthians', '2-corinthians', 'romans', 'philippians'], what: 'Six letters', care: 'He never met Jesus before the crucifixion. He says that he saw him only after the resurrection.', careFrom: 'paul-never-met' },
   { name: 'Mark', ids: ['mark'], what: 'A Gospel' }, { name: 'Matthew', ids: ['matthew'], what: 'A Gospel' }, { name: 'Luke', ids: ['luke', 'acts'], what: 'A Gospel and Acts' }, { name: 'John', ids: ['john'], what: 'A Gospel' },
-  { name: 'Clement of Rome', ids: ['1-clement'], what: 'A letter' }, { name: 'Ignatius', ids: ['ignatius-smyrnaeans', 'ignatius-trallians'], what: 'Two letters' }, { name: 'Polycarp', ids: ['polycarp'], what: 'A letter' },
+  { name: 'Clement of Rome', ids: ['1-clement'], what: 'A letter' }, { name: 'Ignatius', ids: ['ignatius-smyrnaeans', 'ignatius-trallians', 'ignatius-ephesians', 'ignatius-magnesians'], what: 'Four letters' }, { name: 'Polycarp', ids: ['polycarp'], what: 'A letter' },
   { name: 'Josephus', ids: ['josephus-james', 'josephus-testimonium', 'josephus-john-baptist'], what: 'Three passages in one book', care: 'Christians copied his book, and they probably added words to the passage about Jesus. The passage about James does not have this problem.', careOf: 'josephus-testimonium' },
   { name: 'Pliny', ids: ['pliny-trajan'], what: 'A letter to the emperor' }, { name: 'Tacitus', ids: ['tacitus-annals'], what: 'A history of Rome' }, { name: 'Suetonius', ids: ['suetonius-nero', 'suetonius-claudius'], what: 'Lives of the emperors' }, { name: 'Lucian', ids: ['lucian-peregrinus'], what: 'A satire' }, { name: 'Celsus', ids: ['celsus'], what: 'A book against Christians' },
 ];
@@ -130,6 +130,7 @@ function cite(o, field, url, text) {
   return safe(url) ? [{ url, text }] : [];
 }
 const dateNotes = s => cite(s, 'date', s.date_url || (s.basis ? s.url : null), s.basis || `Date of ${s.title}.`);
+const trust = (s, k) => s.credibility?.[k] ? (s.credibility.footnotes || []).filter(f => f.field === `credibility.${k}` && safe(f.url)) : [];
 const linkNotes = s => s.link ? cite(s.link, 'link') : [];
 const quoteNotes = s => cite(s, 'quote', s.url, [s.author, s.reference, s.translation && `translated by ${s.translation}`].filter(Boolean).join(', ').replace('translated by World English Bible', 'World English Bible') + '.');
 const saysNotes = s => { const n = cite(s, 'summary', null); return n.length ? n : quoteNotes(s); };
@@ -220,7 +221,7 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
   }
   const matchNotes = m => [{ url: m.bible_url, text: `${m.bible_ref}, World English Bible.`, publisher: 'Bible Gateway' }];
   const foundNotes = m => m.footnotes.filter(f => f.field !== 'bible');
-  const MATCH = { direct: 'Agrees', indirect: 'Fits, but does not prove it', conflict: 'Does not agree' }, COUNT = { direct: 'agree', indirect: 'fit, but do not prove it', conflict: 'does not agree' };
+  const MATCH = { direct: 'Agrees', indirect: 'Fits, but does not prove it', possible: 'Possible, but not certain', conflict: 'Does not agree' }, COUNT = { direct: 'agree', indirect: 'fit, but do not prove it', possible: 'is possible, but not certain', conflict: 'does not agree' };
   const verdict = m => h('span', { class: `verdict ${m.strength}` }, MATCH[m.strength]);
   // The sources that the reader left out. Each part of the page that shows sources adds a function to `redo`.
   const out = new Set(), redo = [], stands = c => c.support.filter(u => byId.has(u.source_id) && !out.has(u.source_id) && u.relation !== 'disputes').length;
@@ -252,10 +253,10 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
     const people = WITNESSES.map(w => ({ ...w, ids: w.ids.filter(i => byId.has(i)) })).filter(w => w.ids.length && known(byId.get(w.ids[0])));
     const one = w => {
       const all = w.ids.map(i => byId.get(i)).filter(known), s = all[0], a = Math.min(...all.map(x => x.date_start)), b = Math.max(...all.map(x => x.date_end)), lo = Math.max(0, a - DEATH[1]), hi = b - DEATH[0], m = s.earliest_manuscript?.date_start != null && s.earliest_manuscript;
-      const care = w.careFrom ? cite(objections.find(o => o.id === w.careFrom) || {}, 'limit') : w.careOf ? cite(byId.get(w.careOf), 'independence') : cite(s, 'independence');
-      const say = w.care || s.independence_note, d = s.disputes[0], row = (k, v, n) => v && n.length ? [h('dt', {}, k), h('dd', {}, v, sup(n))] : [];
+      const cared = trust(s, 'caution').length > 0, care = w.careFrom ? cite(objections.find(o => o.id === w.careFrom) || {}, 'limit') : w.careOf ? cite(byId.get(w.careOf), 'independence') : cared ? trust(s, 'caution') : cite(s, 'independence');
+      const say = w.care || (cared ? s.credibility.caution : s.independence_note), d = s.disputes[0], row = (k, v, n) => v && n.length ? [h('dt', {}, k), h('dd', {}, v, sup(n))] : [];
       const box = fold(`who-${s.id}`, w.name, [h('span', { class: 'agree' }, `${VIEW[s.viewpoint]}. ${span(lo, hi)} years after the crucifixion.`), h('span', { class: 'strip', style: color(s), 'aria-hidden': 'true' }, h('i', { style: `left:${lo / 1.5}%;width:${Math.max(2, (hi - lo) / 1.5)}%` }))],
-        [h('dl', { class: 'facts' }, row('What we have', w.what, saysNotes(s).slice(0, 1)), row('When he wrote', range(a, b), all.flatMap(x => dateNotes(x).slice(0, 1))), row('Whom he knew', s.link?.how, linkNotes(s)), row('Which side he was on', SIDE[s.viewpoint], linkNotes(s).slice(0, 1)),
+        [h('dl', { class: 'facts' }, row('Who he was', s.credibility?.who, trust(s, 'who')), row('What we have', w.what, saysNotes(s).slice(0, 1)), row('When he wrote', range(a, b), all.flatMap(x => dateNotes(x).slice(0, 1))), row('Whom he knew', s.link?.how, linkNotes(s)), row('Which side he was on', SIDE[s.viewpoint], linkNotes(s).slice(0, 1)), row('Why his words count', s.credibility?.trust, trust(s, 'trust')),
           row('Our oldest copy', m && `${m.name}, ${range(m.date_start, m.date_end)}. That is ${span(m.date_start - s.date_end, m.date_end - s.date_start)} years after he wrote.`, m ? copyNotes(s).slice(0, 1) : []),
           say && care.length ? row('Be careful', say, care) : d ? row('Be careful', d.text, [{ url: d.url, text: d.text, publisher: d.publisher }]) : []),
           h('div', { class: 'chips' }, all.map(x => h('button', { class: 'chip', type: 'button', on: () => open(x.id) }, x.short_title || x.title)))], false);
@@ -405,7 +406,7 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
     const list = sources.filter(s => (cat === 'all' || s.category === cat) && (!q || [s.title, s.author, s.quote, s.summary, s.reference].join(' ').toLowerCase().includes(q))).sort(byDate);
     const cutTo = !full && cat === 'all' && !q ? 12 : list.length;
     $('lib-body').replaceChildren(...list.slice(0, cutTo).map(s => h('tr', {},
-      h('td', {}, h('button', { type: 'button', on: () => open(s.id) }, s.title), out.has(s.id) && h('strong', { class: 'was-out' }, ' Left out'), h('div', { style: 'color:var(--muted);font-size:14px' }, s.author || 'Author unknown')),
+      h('td', {}, h('button', { type: 'button', on: () => open(s.id) }, s.title), out.has(s.id) && h('strong', { class: 'was-out' }, ' Left out'), s.status === 'disputed' && h('span', { class: 'flag' }, ' Disputed'), h('div', { style: 'color:var(--muted);font-size:14px' }, s.author || 'Author unknown')),
       h('td', {}, h('span', { class: 'cat', style: color(s) }, h('span', { class: 'dot' }), CAT[s.category].label)),
       h('td', {}, range(s.date_start, s.date_end), sup(dateNotes(s))), h('td', {}, s.summary, sup(saysNotes(s))))));
     $('lib-empty').hidden = list.length > 0; $('lib-more').hidden = cutTo >= list.length; $('lib-more').textContent = `Show all ${list.length} sources`;
@@ -422,11 +423,13 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
     const block = (t, ...v) => h('div', {}, h('h3', {}, t), ...v);
     dlg.replaceChildren(...[
       h('button', { class: 'close', type: 'button', 'aria-label': 'Close', on: () => dlg.close() }, '×'),
-      h('h2', { id: 'dlg-title' }, s.title), h('p', { class: 'by' }, s.author || 'Author unknown'),
+      h('h2', { id: 'dlg-title' }, s.title), s.author || s.kind === 'primary' && RGB[trad(s)] ? h('p', { class: 'by' }, s.author || 'Author unknown') : null,
+      s.status === 'disputed' && h('p', { class: 'flag' }, 'Disputed. Read the open questions below.'),
       s.quote && h('blockquote', {}, quoted(s.quote), sup(quoteNotes(s))),
       s.summary && h('p', {}, s.summary, sup(saysNotes(s))),
-      h('dl', {}, row('Reference', s.reference, quoteNotes(s)), row('Written', range(s.date_start, s.date_end) + (s.date_note ? `. ${s.date_note}` : ''), dateNotes(s)),
+      h('dl', {}, row('Who wrote it', s.credibility?.who, trust(s, 'who')), row('Why it counts', s.credibility?.trust, trust(s, 'trust')), row('Be careful', s.credibility?.caution, trust(s, 'caution')), row('Reference', s.reference, quoteNotes(s)), row(RGB[trad(s)] ? 'Written' : 'Made', range(s.date_start, s.date_end) + (s.date_note ? `. ${s.date_note}` : ''), dateNotes(s)),
         row('Type', CAT[s.category].label), row('Language', s.language, saysNotes(s)), row('Translation', s.translation, quoteNotes(s)),
+        row('Kept at', cite(s, 'held_by').length && s.held_by, cite(s, 'held_by')),
         row('Link to Jesus', s.link && linkNotes(s).length && `${s.link.how}${s.link.certainty ? ` (${s.link.certainty})` : ''}`, linkNotes(s)),
         row('Independence', s.independence_note && cite(s, 'independence').length && s.independence_note, cite(s, 'independence')),
         row('Oldest copy', m && [`${m.name}, ${range(m.date_start, m.date_end)}${m.held_by ? `. Kept at ${m.held_by}` : ''}${m.contains ? `. It has ${m.contains.replace(/^(A|The|Almost|Parts)\b/, w => w.toLowerCase()).replace(/\.$/, '')}` : ''}. ${m.note || ''} `, safe(m.image_url) && h('a', { href: m.image_url, target: '_blank', rel: 'noopener' }, 'See the images')], m && copyNotes(s))),

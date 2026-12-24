@@ -119,6 +119,22 @@
     "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A1-5&version=WEB",
     "publisher": "Bible Gateway (World English Bible)",
     "quote": "to David’s city, which is called Bethlehem"
+   },
+   {
+    "source_id": "justin-trypho",
+    "relation": "states",
+    "reference": "Dialogue with Trypho 78",
+    "url": "https://www.newadvent.org/fathers/01286.htm",
+    "publisher": "New Advent",
+    "quote": "he took up his quarters in a certain cave near the village"
+   },
+   {
+    "source_id": "origen-cave",
+    "relation": "states",
+    "reference": "Against Celsus 1.51",
+    "url": "https://www.newadvent.org/fathers/04161.htm",
+    "publisher": "New Advent",
+    "quote": "there is shown at Bethlehem the cave where He was born"
    }
   ],
   "note": "In John 7, some people object that Jesus is from Galilee and not from Bethlehem. The gospel does not answer them.",
@@ -128,6 +144,12 @@
     "text": "In John 7, some people object that Jesus is from Galilee and not from Bethlehem. The gospel does not answer them.",
     "url": "https://www.biblegateway.com/passage/?search=John+7%3A41-42&version=WEB",
     "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "note",
+    "text": "Justin tells the emperor to look in the tax registers of Cyrenius for the birth. No such register survives.",
+    "url": "https://www.newadvent.org/fathers/0126.htm",
+    "publisher": "New Advent"
    }
   ],
   "event": "birth"
@@ -223,6 +245,14 @@
     "url": "https://www.newadvent.org/fathers/0106.htm",
     "publisher": "New Advent",
     "quote": "who was descended from David, and was also of Mary"
+   },
+   {
+    "source_id": "ignatius-ephesians",
+    "relation": "states",
+    "reference": "Ephesians 18",
+    "url": "https://www.newadvent.org/fathers/0104.htm",
+    "publisher": "New Advent",
+    "quote": "of the seed of David"
    }
   ],
   "note": null,
@@ -259,6 +289,14 @@
     "reference": "House found in 2009",
     "url": "https://www.nbcnews.com/id/wbna34511072",
     "publisher": "NBC News / Associated Press"
+   },
+   {
+    "source_id": "africanus-family",
+    "relation": "states",
+    "reference": "Church History 1.7",
+    "url": "https://www.newadvent.org/fathers/250101.htm",
+    "publisher": "New Advent",
+    "quote": "Coming from Nazara and Cochaba, villages of Judea"
    }
   ],
   "note": "The dig in 2009 shows that Nazareth was a small Jewish village at that time.",
@@ -310,6 +348,14 @@
     "reference": "Church History 2.23",
     "url": "https://www.newadvent.org/fathers/250102.htm",
     "publisher": "New Advent"
+   },
+   {
+    "source_id": "jude-letter",
+    "relation": "implies",
+    "reference": "Jude 1:1",
+    "url": "https://www.biblegateway.com/passage/?search=Jude+1%3A1&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "Jude, a servant of Jesus Christ, and brother of James"
    }
   ],
   "note": "Christians disagree on the word \"brother\": a full brother, a step-brother, or a cousin.",
@@ -362,6 +408,14 @@
     "url": "https://www.newadvent.org/fathers/0109.htm",
     "publisher": "New Advent",
     "quote": "was baptized by John"
+   },
+   {
+    "source_id": "ignatius-ephesians",
+    "relation": "states",
+    "reference": "Ephesians 18",
+    "url": "https://www.newadvent.org/fathers/0104.htm",
+    "publisher": "New Advent",
+    "quote": "He was born and baptized"
    }
   ],
   "note": "Josephus tells about John but does not say that he baptized Jesus.",
@@ -450,6 +504,14 @@
     "url": "https://www.biblegateway.com/passage/?search=Galatians+2%3A9&version=WEB",
     "publisher": "Bible Gateway (World English Bible)",
     "quote": "James and Cephas and John, those who were reputed to be pillars"
+   },
+   {
+    "source_id": "aristides",
+    "relation": "states",
+    "reference": "Apology 2",
+    "url": "https://www.tertullian.org/fathers/aristides_02_trans.htm",
+    "publisher": "Roger Pearse, tertullian.org",
+    "quote": "he had twelve disciples"
    }
   ],
   "note": null,
@@ -749,6 +811,22 @@
     "url": "https://halakhah.com/sanhedrin/sanhedrin_43.html",
     "publisher": "Halakhah.com (Soncino Talmud)",
     "quote": "On the eve of the Passover Yeshu was hanged."
+   },
+   {
+    "source_id": "ignatius-magnesians",
+    "relation": "states",
+    "reference": "Magnesians 11",
+    "url": "https://www.newadvent.org/fathers/0105.htm",
+    "publisher": "New Advent",
+    "quote": "which took place in the time of the government of Pontius Pilate"
+   },
+   {
+    "source_id": "tertullian-apology",
+    "relation": "states",
+    "reference": "Apology 21",
+    "url": "https://www.newadvent.org/fathers/0301.htm",
+    "publisher": "New Advent",
+    "quote": "giving Him up to them to be crucified"
    }
   ],
   "note": null,
@@ -1112,6 +1190,14 @@
     "reference": "Drawing in Rome",
     "url": "https://haaimagehosting.omeka.fas.harvard.edu/items/show/1296",
     "publisher": "Harvard University"
+   },
+   {
+    "source_id": "frankfurt-amulet",
+    "relation": "states",
+    "reference": "Silver amulet",
+    "url": "https://www.cbsnews.com/news/inscription-amulet-history-christianity-italy-germany",
+    "publisher": "CBS News",
+    "quote": "In the name of Jesus Christ, son of God"
    }
   ],
   "note": "Paul wrote Philippians in about 50 to 60 CE, so this belief was in writing about 20 to 30 years after the crucifixion. This number is our calculation.",
@@ -1252,6 +1338,22 @@
     "url": "https://www.biblegateway.com/passage/?search=Romans+15%3A8&version=WEB",
     "publisher": "Bible Gateway (World English Bible)",
     "quote": "a servant of the circumcision"
+   },
+   {
+    "source_id": "ignatius-ephesians",
+    "relation": "states",
+    "reference": "Ephesians 18",
+    "url": "https://www.newadvent.org/fathers/0104.htm",
+    "publisher": "New Advent",
+    "quote": "conceived in the womb by Mary"
+   },
+   {
+    "source_id": "aristides",
+    "relation": "states",
+    "reference": "Apology 2",
+    "url": "https://www.tertullian.org/fathers/aristides_02_trans.htm",
+    "publisher": "Roger Pearse, tertullian.org",
+    "quote": "was born of the race of the Hebrews"
    }
   ],
   "note": "Paul does not name Mary. He says that Jesus was \"born to a woman, born under the law\". This is the oldest text about his birth that we have in this set.",
