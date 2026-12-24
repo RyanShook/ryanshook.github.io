@@ -155,7 +155,7 @@ section{padding:96px 0}
 .sample .s-c i{background:var(--paper);border:3px solid var(--christian);margin-right:0}
 .sample .s-d{border-left:3px solid var(--ink);padding:0 28px 0 12px}
 #close-plot .life{background:var(--ink);min-width:3px}
-#close-plot .plot{--label:440px}
+#close-plot .plot{--label:clamp(300px,36vw,440px)}
 #close-plot .row{min-height:64px}
 #close-plot .track{height:64px}
 

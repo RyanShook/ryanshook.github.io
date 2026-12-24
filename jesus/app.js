@@ -213,7 +213,7 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
     const own = [...ids.map(i => claimAt.get(i)), ...claims.filter(c => c.event === name && !placed.has(c.id))].filter(Boolean);
     const words = sayings.filter(q => (q.event ? q.event === name : name === 'teaching') && q.quote && q.footnotes?.some(f => safe(f.url)));
     $(name).firstElementChild.append(h('div', { class: 'evidence' }, own.map((c, i) => statement(c, i === 0)),
-      words.length && (() => { const box = h('div', { class: 'body', hidden: true, id: `words-${name}` }, words.map(q => h('div', { class: 'q', style: '--c:var(--christian)' }, h('blockquote', {}, quoted(q.quote), sup(q.footnotes)), h('small', {}, q.reference))));
+      words.length > 0 && (() => { const box = h('div', { class: 'body', hidden: true, id: `words-${name}` }, words.map(q => h('div', { class: 'q', style: '--c:var(--christian)' }, h('blockquote', {}, quoted(q.quote), sup(q.footnotes)), h('small', {}, q.reference))));
         const btn = h('button', { type: 'button', 'aria-expanded': 'false', 'aria-controls': box.id, on: () => { box.hidden = !box.hidden; btn.setAttribute('aria-expanded', String(!box.hidden)); } }, h('span', { class: 'st' }, 'His words in the Gospels'), h('span', { class: 'plus', 'aria-hidden': 'true' }), h('span', { class: 'under' }, h('span', { class: 'agree' }, `${words.length} quotes`)));
         return h('div', { class: 'claim' }, h('h3', {}, btn), box); })()), notesLink(name));
   }
@@ -259,7 +259,7 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
   const linked = texts.filter(s => trad(s) === 'christian' && s.gap_years && (linkNotes(s).length || s.earliest_manuscript?.date_start != null));
   const level = s => linkNotes(s).length && LEVEL[s.link?.level] ? s.link.level : 'unknown';
   {
-    const ct = innerWidth < 760 ? [100, 200, 300, 400] : [50, 100, 150, 200, 250, 300, 350, 400], x1 = innerWidth < 760 ? 760 : 540;
+    const ct = innerWidth < 1000 ? [100, 200, 300, 400] : [50, 100, 150, 200, 250, 300, 350, 400], x1 = innerWidth < 1000 ? 760 : 540;
     plot($('close-plot'), { x0: 20, x1, ticks: ct, life: DEATH, groups: Object.keys(LEVEL).map(l => ({ title: LEVEL[l], c: 'var(--christian)', rows: linked.filter(s => level(s) === l).map(s => {
       const m = s.earliest_manuscript?.date_start != null && s.earliest_manuscript, shown = m && m.date_end <= x1, wrote = `Written ${range(s.date_start, s.date_end)}. `;
       const copy = m ? `Oldest copy ${range(m.date_start, m.date_end)}: ${m.name}${m.held_by ? `, ${m.held_by}` : ''}.` : 'We did not confirm its oldest copy.';
