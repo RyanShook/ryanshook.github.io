@@ -6,3 +6,7 @@ logs/
 
 # Site build output
 _site/
+
+# Wrangler
+.wrangler/
+node_modules/
