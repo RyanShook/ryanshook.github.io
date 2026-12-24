@@ -1,5 +1,9 @@
 # Cloudflare Pages Migration — Parked Plan
 
+> **Out of date since December 2026.** The blog now lives in the `blog/` folder of
+> `RyanShook/ryanshook.github.io`, and one GitHub Actions workflow publishes the
+> whole site. The "two repos" steps below no longer apply as written.
+
 Notes for future-me if/when picking this up again. Captured 2026-05-09.
 
 ## Goal

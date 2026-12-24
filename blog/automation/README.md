@@ -5,8 +5,8 @@ weekday mornings, then emails Ryan a copy of the post and the live URL.
 
 ## What it does, in order
 
-1. Pulls the latest `main`.
-2. Reads `design.md` (brand voice + audience) and the most recent ~5
+1. Pulls the latest `master`.
+2. Works in the `blog/` folder. Reads `design.md` (brand voice + audience) and the most recent ~5
    posts in `_posts/` to avoid topic repeats.
 3. Looks in `_drafts/` first. If any draft has a usable outline, it
    finishes that draft and moves it to `_posts/<DATE>-<slug>.md`.
@@ -18,7 +18,7 @@ weekday mornings, then emails Ryan a copy of the post and the live URL.
    leverage / unlock," no listicles.
 6. Self-reviews against the quality gate. If the post reads generic,
    rewrites the opening + takeaway with sharper specifics.
-7. Commits to `main` with message `post: <title>` and pushes. GitHub
+7. Commits to `master` with message `post: <title>` and pushes. GitHub
    Pages rebuilds and the post is live in ~30 seconds.
 8. Emails `shoook@gmail.com` with the live URL, metadata, the full
    post rendered as plain text, and any flags from the run. Email
@@ -73,12 +73,12 @@ After each run the routine emails `shoook@gmail.com` with:
    needed a rewrite, etc.).
 
 If the email doesn't arrive by mid-morning, check `/schedule list`
-for the routine's last-run status, then `git log --oneline main`
+for the routine's last-run status, then `git log --oneline master`
 to see if the commit landed.
 
 ## Known risks
 
-- **No human review before publish.** Posts ship to `main` and go
+- **No human review before publish.** Posts ship to `master` and go
   live before Ryan reads them. The agent prompt has a quality gate
   (re-read once, rewrite if generic), but a wrong tool reference or
   off-brand claim can ship. The morning email is how Ryan catches

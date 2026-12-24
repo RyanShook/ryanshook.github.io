@@ -34,8 +34,8 @@ A modern, professional blog built with Jekyll, Chirpy theme, and Sveltia CMS. Ho
 ### For Developers
 ```bash
 # Clone and setup
-git clone https://github.com/RyanShook/blog.git
-cd blog
+git clone https://github.com/RyanShook/ryanshook.github.io.git
+cd ryanshook.github.io/blog
 bundle install
 
 # Local development
@@ -94,7 +94,6 @@ Your post content in Markdown...
 ├── _tabs/               # Navigation pages (About, Categories, etc.)
 ├── admin/               # Sveltia CMS configuration
 ├── assets/              # Images, CSS, and other assets
-├── .github/workflows/   # GitHub Actions for deployment
 └── index.html           # Blog home page
 ```
 
@@ -126,7 +125,7 @@ JEKYLL_ENV=production bundle exec jekyll build
 ```
 
 ### Deployment
-Automatic deployment via GitHub Actions when pushing to `main` branch.
+This folder is part of the `ryanshook.github.io` repository. A push to its `master` branch builds and publishes the root site and the blog together. The workflow is `.github/workflows/pages-deploy.yml` at the top of the repository.
 
 ## Authentication Setup
 

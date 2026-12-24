@@ -1,0 +1,6 @@
+# Read only when GitHub Pages is set to "Deploy from a branch". It keeps the
+# blog source out of that build. bin/build and the publish workflow ignore it.
+# The blog has its own settings in blog/_config.yml.
+exclude:
+  - blog
+  - bin

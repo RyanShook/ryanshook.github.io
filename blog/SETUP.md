@@ -1,5 +1,8 @@
 # Quick Setup Guide - Chirpy Theme
 
+> The blog is already set up and lives in the `blog/` folder of `RyanShook/ryanshook.github.io`.
+> To build it, see `README.md`. The steps below are kept as history.
+
 ## What You Have
 
 A complete Jekyll blog using the **Chirpy theme** with CMS that can be deployed to `ryanshook.org/blog` exactly like your tanks-game!
