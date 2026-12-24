@@ -534,5 +534,247 @@
     "publisher": "PBS Frontline (Marilyn Mellowes)"
    }
   ]
+ },
+ {
+  "id": "nailed-josephus",
+  "kind": "custom",
+  "event": "crucifixion",
+  "bible": "Jesus was crucified by Roman soldiers.",
+  "bible_ref": "Mark 15:15",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Mark+15%3A15&version=WEB",
+  "bible_quote": "to be crucified",
+  "outside": "Josephus saw the siege of Jerusalem in 70 CE. He says that Roman soldiers nailed men to crosses.",
+  "outside_source_id": null,
+  "outside_name": "Josephus, Jewish War 5 and Life",
+  "strength": "indirect",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Jesus was crucified by Roman soldiers.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A15&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Josephus saw the siege of Jerusalem in 70 CE. He says that Roman soldiers nailed men to crosses.",
+    "url": "https://en.wikisource.org/wiki/The_War_of_the_Jews/Book_V",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "note",
+    "text": "Josephus also knew three men who were crucified. One of them lived.",
+    "url": "https://en.wikisource.org/wiki/The_Life_of_Flavius_Josephus",
+    "publisher": "Wikisource"
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "burial-philo",
+  "kind": "custom",
+  "event": "crucifixion",
+  "bible": "The body of Jesus was given to Joseph for burial.",
+  "bible_ref": "Mark 15:43-46",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Mark+15%3A43-46&version=WEB",
+  "bible_quote": "laid him in a tomb",
+  "outside": "Philo says that he knew cases where crucified men were taken down before a festival and given to their relatives.",
+  "outside_source_id": null,
+  "outside_name": "Philo, Against Flaccus 83",
+  "strength": "indirect",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "The body of Jesus was given to Joseph for burial.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A43-46&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Philo says that he knew cases where crucified men were taken down before a festival and given to their relatives.",
+    "url": "http://www.earlyjewishwritings.com/text/philo/book36.html",
+    "publisher": "Early Jewish Writings"
+   },
+   {
+    "field": "note",
+    "text": "These cases were in Egypt at festivals of the emperor, not in Jerusalem.",
+    "url": "http://www.earlyjewishwritings.com/text/philo/book36.html",
+    "publisher": "Early Jewish Writings"
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "aretas",
+  "kind": "person",
+  "event": "resurrection",
+  "bible": "Paul escaped from Damascus in the time of King Aretas.",
+  "bible_ref": "2 Corinthians 11:32-33",
+  "bible_url": "https://www.biblegateway.com/passage/?search=2+Corinthians+11%3A32-33&version=WEB",
+  "bible_quote": "under King Aretas",
+  "outside": "Josephus also writes about Aretas, and about his war with Herod Antipas.",
+  "outside_source_id": null,
+  "outside_name": "Josephus, Antiquities 18",
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Paul escaped from Damascus in the time of King Aretas.",
+    "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+11%3A32-33&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Josephus also writes about Aretas, and about his war with Herod Antipas.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "synagogue",
+  "kind": "custom",
+  "event": "teaching",
+  "bible": "Jesus went to a synagogue and stood up to read.",
+  "bible_ref": "Luke 4:16",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Luke+4%3A16&version=WEB",
+  "bible_quote": "stood up to read",
+  "outside": "A stone from Jerusalem names a synagogue for the reading of the Law. It is from before 70 CE.",
+  "outside_source_id": "theodotus",
+  "outside_name": null,
+  "strength": "indirect",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Jesus went to a synagogue and stood up to read.",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+4%3A16&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "A stone from Jerusalem names a synagogue for the reading of the Law. It is from before 70 CE.",
+    "url": "https://artsandculture.google.com/asset/greek-dedicatory-inscription-from-the-synagogue-of-theodotus/pQFOJqa5mPHa_w",
+    "publisher": "Israel Museum (Google Arts & Culture)"
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "temple-foreigners",
+  "kind": "custom",
+  "event": "resurrection",
+  "bible": "Foreigners could not enter the inner Temple.",
+  "bible_ref": "Acts 21:28",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Acts+21%3A28&version=WEB",
+  "bible_quote": "he also brought Greeks into the temple",
+  "outside": "A stone from the Temple has this warning.",
+  "outside_source_id": "temple-warning",
+  "outside_name": null,
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Foreigners could not enter the inner Temple.",
+    "url": "https://www.biblegateway.com/passage/?search=Acts+21%3A28&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "A stone from the Temple has this warning.",
+    "url": "https://en.wikipedia.org/wiki/Temple_Warning_inscription",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "politarchs",
+  "kind": "custom",
+  "event": "resurrection",
+  "bible": "The rulers of Thessalonica had a special title.",
+  "bible_ref": "Acts 17:6",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Acts+17%3A6&version=WEB",
+  "bible_quote": "before the rulers of the city",
+  "outside": "The Greek word in Acts is \"politarchs\". A stone from Thessalonica, from the second century, has the same title.",
+  "outside_source_id": null,
+  "outside_name": "Inscription from Thessalonica",
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "The rulers of Thessalonica had a special title.",
+    "url": "https://www.biblegateway.com/passage/?search=Acts+17%3A6&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "The Greek word in Acts is \"politarchs\". A stone from Thessalonica, from the second century, has the same title.",
+    "url": "https://en.wikipedia.org/wiki/Politarch",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "Acts 17:6 uses this title.",
+    "url": "https://en.wikipedia.org/wiki/Politarch",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "simon-cyrene",
+  "kind": "person",
+  "event": "crucifixion",
+  "bible": "Simon of Cyrene, father of Alexander, carried the cross.",
+  "bible_ref": "Mark 15:21",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Mark+15%3A21&version=WEB",
+  "bible_quote": "Simon of Cyrene, the father of Alexander and Rufus",
+  "outside": "A bone box from a tomb of Jews from Cyrene has the name \"Alexander son of Simon\". It may be another man.",
+  "outside_source_id": "alexander-ossuary",
+  "outside_name": null,
+  "strength": "possible",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Simon of Cyrene, father of Alexander, carried the cross.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A21&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "A bone box from a tomb of Jews from Cyrene has the name \"Alexander son of Simon\". It may be another man.",
+    "url": "https://en.wikipedia.org/wiki/Simon_of_Cyrene",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "james-family",
+  "kind": "person",
+  "event": "birth",
+  "bible": "Jesus had brothers. One had the name Judah.",
+  "bible_ref": "Mark 6:3",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Mark+6%3A3&version=WEB",
+  "bible_quote": "brother of James, Joses, Judah, and Simon",
+  "outside": "Hegesippus says that grandchildren of Jude, a brother of Jesus, lived in the time of Domitian.",
+  "outside_source_id": "hegesippus-family",
+  "outside_name": null,
+  "strength": "indirect",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Jesus had brothers. One had the name Judah.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+6%3A3&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Hegesippus says that grandchildren of Jude, a brother of Jesus, lived in the time of Domitian.",
+    "url": "https://www.newadvent.org/fathers/250103.htm",
+    "publisher": "New Advent"
+   }
+  ],
+  "added": "2026-12-24"
  }
 ]

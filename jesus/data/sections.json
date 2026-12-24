@@ -24,7 +24,12 @@
    "mark",
    "john",
    "nazareth-house",
-   "galatians"
+   "galatians",
+   "justin-trypho",
+   "origen-cave",
+   "ignatius-ephesians",
+   "africanus-family",
+   "aristides"
   ],
   "event_ids": [
    "herod-dies",
@@ -39,7 +44,8 @@
   "match_ids": [
    "nazareth",
    "census",
-   "judas-galilean"
+   "judas-galilean",
+   "james-family"
   ],
   "footnotes": [
    {
@@ -79,7 +85,8 @@
    "josephus-john-baptist",
    "ignatius-smyrnaeans",
    "acts",
-   "luke"
+   "luke",
+   "ignatius-ephesians"
   ],
   "event_ids": [
    "tiberius",
@@ -131,7 +138,9 @@
    "josephus-testimonium",
    "talmud-sanhedrin-43a",
    "celsus",
-   "quadratus"
+   "quadratus",
+   "jude-letter",
+   "aristides"
   ],
   "event_ids": [],
   "place_ids": [
@@ -164,7 +173,8 @@
   ],
   "match_ids": [
    "bethesda",
-   "siloam"
+   "siloam",
+   "synagogue"
   ],
   "footnotes": [
    {
@@ -217,7 +227,9 @@
    "talmud-sanhedrin-43a",
    "luke",
    "acts",
-   "yehohanan"
+   "yehohanan",
+   "ignatius-magnesians",
+   "tertullian-apology"
   ],
   "event_ids": [
    "caiaphas",
@@ -245,7 +257,10 @@
    "crucified",
    "nails",
    "sunset",
-   "temple-fall"
+   "temple-fall",
+   "nailed-josephus",
+   "burial-philo",
+   "simon-cyrene"
   ],
   "footnotes": [
    {
@@ -308,7 +323,8 @@
    "josephus-james",
    "hegesippus",
    "tacitus-annals",
-   "suetonius-nero"
+   "suetonius-nero",
+   "frankfurt-amulet"
   ],
   "event_ids": [
    "paul-peter",
@@ -327,7 +343,10 @@
    "james",
    "festus",
    "ananias",
-   "gallio"
+   "gallio",
+   "aretas",
+   "temple-foreigners",
+   "politarchs"
   ],
   "footnotes": [
    {
