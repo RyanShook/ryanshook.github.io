@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Battlezone: Vector Assault</title>
+    <meta name="theme-color" content="#020805" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⌖</text></svg>" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="startScreen">
+      <div id="startContainer">
+        <div class="eyebrow">VECTOR COMMAND // 1980–2026</div>
+        <h1>BATTLEZONE</h1>
+        <div class="version">VECTOR ASSAULT</div>
+        <div class="instructions">
+          <div class="briefing">ENTER THE BATTLEFIELD</div>
+          <div class="controls">
+            <div><span class="key-group"><kbd>WASD</kbd> / <kbd>ARROWS</kbd></span><span class="control-label">DRIVE &amp; STEER</span></div>
+            <div><span class="key-group"><kbd>MOUSE</kbd></span><span class="control-label">AIM HULL</span></div>
+            <div><span class="key-group"><kbd>CLICK</kbd> / <kbd>SPACE</kbd></span><span class="control-label">FIRE CANNON</span></div>
+            <div><span class="key-group"><kbd>P</kbd> / <kbd>ESC</kbd></span><span class="control-label">PAUSE</span></div>
+            <div><span class="key-group"><kbd>F</kbd></span><span class="control-label">FULLSCREEN</span></div>
+          </div>
+          <div class="objective">DESTROY ALL ENEMY VEHICLES</div>
+          <div class="enemy-types">
+            <div>TANK: 1000 pts | MISSILE: 2000 pts</div>
+            <div>SUPERTANK: 3000 pts | UFO: 5000 pts</div>
+            <div>BONUS LIFE EVERY 15,000 POINTS</div>
+          </div>
+        </div>
+        <button id="startButton">DEPLOY TANK</button>
+        <div class="start-hint">CLICK THE BATTLEFIELD TO CAPTURE MOUSE</div>
+        <div class="highscore">HIGH SCORE: <span id="highScoreDisplay">0000</span></div>
+      </div>
+    </div>
+    
+    <div id="radar"></div>
+    <div id="score">SCORE 000000</div>
+    <div id="hiScore">HI-SCORE 000000</div>
+    <div id="waveInfo">WAVE 1  ENEMY 0</div>
+    <div id="health">LIVES 3</div>
+    <div class="damage-flash"></div>
+    <div class="invulnerable-indicator">SHIELD ACTIVE</div>
+    <div id="combatMessage" aria-live="polite"></div>
+    <div id="pauseScreen" class="modal-screen">
+      <div class="modal-panel">
+        <div class="modal-kicker">TACTICAL LINK SUSPENDED</div>
+        <div class="modal-title">PAUSED</div>
+        <div>PRESS <kbd>P</kbd> OR <kbd>ESC</kbd> TO RESUME</div>
+        <button id="resumeButton">RESUME MISSION</button>
+      </div>
+    </div>
+    <div id="gameOver">
+      <div id="gameOverContainer">
+        <div class="game-over-title">TANK DESTROYED</div>
+        <div class="final-stats">
+          <div>FINAL SCORE: <span id="finalScore">0000</span></div>
+          <div>WAVES COMPLETED: <span id="finalWave">1</span></div>
+          <div>TANKS DESTROYED: <span id="tanksDestroyed">0</span></div>
+        </div>
+        <div class="game-over-message">MISSION FAILED</div>
+        <div class="restart-instructions">
+          <div>PRESS R TO RESTART</div>
+          <div>PRESS ESC FOR MAIN MENU</div>
+        </div>
+      </div>
+    </div>
+    <div class="periscope-frame">
+      <div class="periscope-mask periscope-mask--top"></div>
+      <div class="periscope-mask periscope-mask--bottom"></div>
+      <div class="periscope-reticle"></div>
+    </div>
+
+    <!-- Three.js library will be imported in script.js -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.159.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.159.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script>
+        // Add error handling for debugging
+        window.addEventListener('error', function(e) {
+            document.body.innerHTML = '<div style="color:red;font-size:20px;padding:20px;">ERROR: ' + e.message + '<br>File: ' + e.filename + '<br>Line: ' + e.lineno + '</div>';
+        });
+        
+        // Check if start screen is visible
+        document.addEventListener('DOMContentLoaded', function() {
+            const startScreen = document.getElementById('startScreen');
+            if (startScreen) {
+                console.log('Start screen loaded successfully');
+            }
+        });
+    </script>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

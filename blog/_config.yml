@@ -182,6 +182,12 @@ exclude:
   - "*.gemspec"
   - tools
   - README.md
+  # Internal notes and Worker source, not pages
+  - SETUP.md
+  - design.md
+  - pages-migration.md
+  - automation
+  - sveltia-cms-auth*.js
   - CHANGELOG.md
   - LICENSE
   - rollup.config.js

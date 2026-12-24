@@ -4,3 +4,4 @@
 exclude:
   - blog
   - bin
+  - wrangler.jsonc
