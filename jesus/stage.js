@@ -4,8 +4,6 @@
 // Scroll position drives everything, so the reader controls the time.
 
 const T0 = 30;              // start of the time axis (AD 30)
-const HEIGHT = 9;           // height of the figure in scene units
-const CHEST = 0.27;         // the point of the figure that sits at the origin
 
 const sm = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
 const mix = (a, b, t) => a + (b - a) * t;
@@ -28,148 +26,158 @@ function mul(a, b) {
   return o;
 }
 
-/* ---------- the figure: a robed outline with an empty face ---------- */
-function figurePoints(count) {
-  const W = 200, H = 220, cv = document.createElement('canvas'); cv.width = W; cv.height = H;
-  const g = cv.getContext('2d', { willReadFrequently: true });
-  const X = x => W / 2 + x * H, Y = y => 6 + y * (H - 12);
-  const half = s => {
-    g.bezierCurveTo(X(s * .044), Y(-.002), X(s * .070), Y(.030), X(s * .072), Y(.078));
-    g.bezierCurveTo(X(s * .073), Y(.120), X(s * .088), Y(.146), X(s * .124), Y(.170));
-    g.bezierCurveTo(X(s * .165), Y(.198), X(s * .182), Y(.270), X(s * .232), Y(.392));
-    g.bezierCurveTo(X(s * .262), Y(.450), X(s * .292), Y(.478), X(s * .286), Y(.496));
-    g.bezierCurveTo(X(s * .270), Y(.512), X(s * .252), Y(.500), X(s * .240), Y(.500));
-    g.bezierCurveTo(X(s * .238), Y(.580), X(s * .212), Y(.640), X(s * .176), Y(.655));
-    g.bezierCurveTo(X(s * .160), Y(.600), X(s * .148), Y(.560), X(s * .138), Y(.520));
-    g.bezierCurveTo(X(s * .136), Y(.700), X(s * .150), Y(.860), X(s * .186), Y(.992));
-    g.quadraticCurveTo(X(s * .09), Y(1.012), X(0), Y(1));
-  };
-  g.fillStyle = '#fff';
-  for (const s of [1, -1]) { g.beginPath(); g.moveTo(X(0), Y(0)); half(s); g.lineTo(X(0), Y(0)); g.fill(); }
-  g.fillRect(X(0) - 1, Y(0), 2, Y(1) - Y(0));
-  const body = g.getImageData(0, 0, W, H).data;
+/* ---------- shapes ----------
+   Each copy is one short strand of light. A shape is a function that returns the
+   path of one strand: u (0 to 1) -> [x, y, z, brightness].                      */
+const R = Math.random, spread = s => (R() + R() + R() - 1.5) * s, TAU = Math.PI * 2;
+const gauss = (x, w) => Math.exp(-((x / w) ** 2));
 
-  // folds of the robe, used only as density
-  g.clearRect(0, 0, W, H); g.strokeStyle = '#fff'; g.lineWidth = 1.6;
-  const fold = (...p) => { g.beginPath(); g.moveTo(X(p[0]), Y(p[1])); g.bezierCurveTo(X(p[2]), Y(p[3]), X(p[4]), Y(p[5]), X(p[6]), Y(p[7])); g.stroke(); };
-  fold(-.095, .155, -.03, .28, .06, .36, .128, .47);
-  fold(-.075, .150, -.01, .25, .07, .31, .135, .38);
-  fold(-.115, .175, -.07, .36, .01, .48, .125, .60);
-  fold(-.125, .200, -.10, .42, -.04, .58, .10, .74);
-  fold(.080, .150, .05, .20, .025, .22, .005, .235);
-  for (const x of [-.10, -.055, -.012, .035, .085]) fold(x, .62 + x * .9, x * 1.02, .74, x * 1.25, .86, x * 1.6, .99);
-  for (const s of [1, -1]) { fold(s * .15, .24, s * .17, .36, s * .20, .46, s * .20, .62); fold(s * .165, .25, s * .20, .37, s * .225, .44, s * .235, .54); fold(s * .135, .25, s * .145, .36, s * .16, .48, s * .175, .63); }
-  const folds = g.getImageData(0, 0, W, H).data;
-
-  const inside = new Float32Array(W * H);
-  for (let i = 0; i < W * H; i++) inside[i] = body[i * 4 + 3] > 100 ? 1e3 : 0;
-  // distance to the edge, two passes
-  const at = (x, y) => (x < 0 || y < 0 || x >= W || y >= H) ? 0 : inside[y * W + x];
-  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (inside[y * W + x]) inside[y * W + x] = Math.min(inside[y * W + x], at(x - 1, y) + 1, at(x, y - 1) + 1, at(x - 1, y - 1) + 1.4, at(x + 1, y - 1) + 1.4);
-  for (let y = H - 1; y >= 0; y--) for (let x = W - 1; x >= 0; x--) if (inside[y * W + x]) inside[y * W + x] = Math.min(inside[y * W + x], at(x + 1, y) + 1, at(x, y + 1) + 1, at(x + 1, y + 1) + 1.4, at(x - 1, y + 1) + 1.4);
-
-  const cum = [], idx = []; let total = 0;
-  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
-    const i = y * W + x, d = inside[i]; if (!d) continue;
-    const fx = (x - W / 2) / H, fy = (y - 6) / (H - 12);
-    const face = ((fx / .040) ** 2 + ((fy - .080) / .054) ** 2);
-    let w = d < 2.2 ? 1 : folds[i * 4 + 3] > 90 ? .55 : .05;
-    if (face < 1) w = 0; else if (face < 1.5) w = .85;    // the face stays empty
-    if (!w) continue;
-    total += w; cum.push(total); idx.push(i);
-  }
-  const out = new Float32Array(count * 3);
-  for (let n = 0; n < count; n++) {
-    const r = Math.random() * total; let a = 0, b = cum.length - 1;
-    while (a < b) { const m = (a + b) >> 1; if (cum[m] < r) a = m + 1; else b = m; }
-    const i = idx[a], x = i % W + Math.random(), y = (i / W | 0) + Math.random();
-    out[n * 3] = (x - W / 2) / H * HEIGHT;
-    out[n * 3 + 1] = (CHEST - (y - 6) / (H - 12)) * HEIGHT;
-    out[n * 3 + 2] = Math.sqrt(Math.min(inside[i], 16)) * .15 * (Math.random() < .72 ? 1 : -1);
-  }
-  return out;
+// Height, half width and half depth of the robe
+const ROBE = [[1.78, .34, .30], [1.52, .68, .38], [1.22, 1.0, .46], [.5, .97, .50], [-.6, .84, .48], [-1.7, .88, .55], [-3.2, 1.05, .70], [-4.8, 1.27, .88], [-6.25, 1.55, 1.1]];
+function robe(y) {
+  let i = 0; while (i < ROBE.length - 2 && y < ROBE[i + 1][0]) i++;
+  const a = ROBE[i], b = ROBE[i + 1], t = Math.min(1, Math.max(0, (y - a[0]) / (b[0] - a[0]))), s = t * t * (3 - 2 * t);
+  return [mix(a[1], b[1], s), mix(a[2], b[2], s)];
 }
+const FACE = [0, 2.42, .34];
+// Light comes from the face, and a softer light comes from behind
+const lit = (x, y, z, nx, nz) => .13 + 1.25 * Math.exp(-Math.hypot(x - FACE[0], y - FACE[1], z - FACE[2]) / 1.45) + .62 * Math.pow(Math.abs(nx), 2.2) * (nz > -.5 ? 1 : .4) + (nz < 0 ? -.08 : 0);
+const folds = (a, y) => { const d = Math.min(1, Math.max(0, (1.3 - y) / 6)); return Math.cos(a * 9 + Math.sin(y * .5) * .9) * (.018 + .085 * d) + Math.cos(a * 17 - y * .35) * (.008 + .03 * d); };
 
-/* ---------- the other shapes, one for each moment ---------- */
-const R = Math.random, spread = s => (R() + R() + R() - 1.5) * s;
 const SHAPES = {
+  figure() {
+    const c = R();
+    if (c < .20) { // the ground: rings of light, one ring for each century
+      const ring = 1 + (R() * 15 | 0), r = 1.6 + ring * .82 + spread(.05), a0 = R() * TAU, len = (.5 + R() * 1.6) / Math.sqrt(r);
+      return u => { const a = a0 + u * len; return [Math.cos(a) * r, -6.35, Math.sin(a) * r, .5 * Math.exp(-r / 8)]; };
+    }
+    if (c < .33) { // the head covering, open at the front
+      const a = Math.PI / 2 + (.62 + R() * (TAU - 1.24)), from = R() * .7, len = .22 + R() * .3;
+      return u => { const s = Math.min(1, from + u * len), top = Math.min(1, s / .42), fall = Math.max(0, (s - .42) / .58);
+        const r = Math.sin(top * Math.PI / 2), w = mix(.50, .86, fall * fall) + Math.cos(a * 8) * .03 * fall, dz = mix(.52, .46, fall);
+        const x = Math.cos(a) * r * w, z = Math.sin(a) * r * dz, y = 2.52 + Math.cos(top * Math.PI / 2) * .66 - fall * 1.28;
+        return [x, y, z, .35 + .9 * Math.pow(Math.abs(Math.cos(a)), 2) + (Math.sin(a) > .45 ? .55 : 0)]; };
+    }
+    if (c < .36) { const a = R() * TAU, r = Math.sqrt(R()) * .8; return u => [Math.cos(a + u) * r * .34, 2.42 + Math.sin(a + u) * r * .46, .3, .75]; } // light in place of a face
+    if (c < .56) { // arms and hanging sleeves
+      const s = R() < .5 ? 1 : -1, arm = v => { const q = 1 - v; return [s * (q * q * .92 + 2 * q * v * 1.42 + v * v * 2.12), q * q * 1.18 + 2 * q * v * -.62 + v * v * -.72, 2 * q * v * .15 + v * v * 1.15]; };
+      const kind = R();
+      if (kind < .08) { const [x, y, z] = arm(1.04), a = R() * TAU, r = Math.sqrt(R()) * .15; return u => [x + s * (Math.cos(a) * r + u * .24), y + Math.sin(a) * r * .5 + u * .05, z + u * .22, 1.15]; }
+      if (kind < .42) { // along the arm
+        const a = R() * TAU, from = R() * .8, len = .15 + R() * .2, rad = .23 + spread(.03);
+        return u => { const v = Math.min(1, from + u * len), [x, y, z] = arm(v), n = Math.sin(a); return [x + Math.cos(a) * rad * .5, y + n * rad, z + Math.cos(a) * rad, .22 + .7 * Math.max(0, n) + .3 * v]; };
+      }
+      const v = .34 + R() * .66, [x, y, z] = arm(v), long = 1.75 * Math.sin(Math.pow((v - .3) / .7, .75) * Math.PI * .60) + .1, from = Math.pow(R(), .8) * .75, len = .2 + R() * .28, fold = Math.cos(v * 34);
+      return u => { const d = Math.min(1, from + u * len); return [x - s * d * (.10 + .22 * v) + fold * .035 * d, y - .12 - d * long, z - d * .30 + fold * .11 * d + (R() < 0 ? 0 : 0), .16 + .42 * Math.max(0, fold) + .5 * gauss(d - 1, .12) + .3 * (1 - d)]; };
+    }
+    if (c < .66) { // the cloak across the chest
+      const w = R(), from = R() * .75, len = .16 + R() * .22;
+      return u => { const v = Math.min(1, from + u * len), x = mix(-.86 + w * .42, .93 - w * .05, v), y = mix(1.42 + w * .12, -.35 - w * 1.65, v) - Math.sin(v * Math.PI) * (.28 + w * .30), [rx, rz] = robe(y), k = Math.min(.98, Math.abs(x / (rx * 1.06)));
+        const z = Math.sqrt(1 - k * k) * rz * 1.12 + .05; return [x, y, z, .14 + lit(x, y, z, 0, 1) * .9 + .32 * Math.pow(Math.abs(Math.cos(w * 15)), 6)]; };
+    }
+    // the robe, with strands that run down the folds
+    let a = R() < .8 ? R() * Math.PI : Math.PI + R() * Math.PI; if (R() < .6) a = Math.round(a * 9 / TAU) * TAU / 9 + spread(.13);
+    const y0 = 1.7 - Math.pow(R(), .85) * 7.6, len = .5 + R() * 1.5;
+    return u => { const y = Math.max(-6.25, y0 - u * len), [rx, rz] = robe(y), aa = a + Math.sin(y * .5) * .1, f = 1 + folds(aa, y), nx = Math.cos(aa), nz = Math.sin(aa), x = nx * rx * f + .10 * Math.sin((1.5 - y) * .42), z = nz * rz * f;
+      return [x, y, z, lit(x, y, z, nx, nz) * (nz < -.1 ? .4 : 1) * (.62 + 5.5 * Math.max(0, f - 1)) + .3 * gauss(y + 6.25, .12)]; };
+  },
   star() {
-    if (R() < .16) { const a = R() * 6.283, r = 2 + R() * 7; return [Math.cos(a) * r, Math.sin(a) * r * .8, spread(5)]; }
-    const k = R() * 8 | 0, main = k % 2 === 0, len = main ? (k === 6 ? 7.2 : 4.4) : 1.9, u = Math.pow(R(), 1.7), a = k * Math.PI / 4, side = spread(.34) * Math.pow(1 - u, 1.5) + spread(.03);
-    return [Math.cos(a) * u * len - Math.sin(a) * side, Math.sin(a) * u * len + Math.cos(a) * side, spread(.5) * (1 - u)];
+    const c = R();
+    if (c < .5) { // the sky turns around the star
+      const r = 1.7 + Math.pow(R(), .8) * 10, a0 = R() * TAU, len = .16 + R() * .42, z = spread(3) - 1.5;
+      return u => [Math.cos(a0 + u * len) * r, Math.sin(a0 + u * len) * r, z, .5 * u * Math.exp(-r / 9)];
+    }
+    const k = R() * 8 | 0, main = k % 2 === 0, size = main ? (k === 6 ? 7.4 : 4.6) : 1.9, a = k * Math.PI / 4, from = Math.pow(R(), 1.6) * .9, len = .1 + R() * .15, side = spread(.36);
+    return u => { const v = Math.min(1, from + u * len), w = side * Math.pow(1 - v, 2.6); return [Math.cos(a) * v * size - Math.sin(a) * w, Math.sin(a) * v * size + Math.cos(a) * w, 0, .25 + 1.1 * Math.pow(1 - v, 1.5)]; };
   },
   water() {
-    if (R() < .1) return [spread(.7), -2.6 + Math.pow(R(), 1.4) * 9, spread(.7)];
-    const ring = R() < .72, r = ring ? (1 + (R() * 11 | 0)) * .82 + spread(.13) : Math.sqrt(R()) * 9.4, a = R() * 6.283;
-    return [Math.cos(a) * r, -2.6, Math.sin(a) * r];
+    const c = R();
+    if (c < .14) { const a = R() * TAU, r = Math.sqrt(R()), y0 = -2 + R() * 9.5; return u => { const y = y0 - u * 1.7; return [Math.cos(a) * r * (.32 + (y + 2.6) * .05), Math.max(-2.6, y), Math.sin(a) * r * (.32 + (y + 2.6) * .05), .3 + .7 * Math.exp(-Math.max(0, y + 2.6) / 4)]; }; }
+    const ring = 1 + (R() * 14 | 0), r = ring * .74 + (c < .8 ? spread(.05) : spread(.7)), a0 = R() * TAU, len = (.35 + R() * 1.1) / Math.sqrt(Math.max(.4, r));
+    return u => [Math.cos(a0 + u * len) * r, -2.6, Math.sin(a0 + u * len) * r, c < .8 ? .2 + 1.0 * Math.exp(-r / 4.2) : .16];
   },
   cross() {
-    if (R() < .3) { const x = spread(9), z = spread(6); return [x, -5.2 + 1.5 * Math.exp(-(x * x + z * z) / 12) - R() * .12, z]; }
-    const up = R() < .66, q = .27, side = (R() * 4) | 0, u = (R() * 2 - 1) * q, v = side % 2 ? q : -q, [a, b] = side < 2 ? [u, v] : [v, u];
-    return up ? [a, -4 + R() * 8.2, b] : [(R() * 2 - 1) * 2.7, 1.9 + a, b];
+    const c = R();
+    if (c < .26) { const r = Math.pow(R(), .7) * 10 + .2, a0 = R() * TAU, len = .5 / Math.sqrt(r) + R() * .3, y = -5.3 + 1.7 * gauss(r, 3.4) - R() * .05; return u => [Math.cos(a0 + u * len) * r, y, Math.sin(a0 + u * len) * r * .8, .12 + .55 * Math.exp(-r / 3)]; }
+    if (c < .34) { const a = R() * TAU, r = 1.4 + R() * 6, len = .5 + R() * 1.6; return u => [Math.cos(a) * (r + u * len), 1.95 + Math.sin(a) * (r + u * len), -1.2, .34 * Math.exp(-r / 2.6)]; } // light behind the beams
+    const up = R() < .66, q = .25, side = R() * 4 | 0, e = R() < .5 ? (R() < .5 ? -q : q) : (R() * 2 - 1) * q, v = side % 2 ? q : -q, [m, n] = side < 2 ? [e, v] : [v, e], edge = Math.abs(e) > .24 ? .5 : 0, wob = R() * 6;
+    const span = up ? 8.3 : 5.3, start = R() * span, len = .5 + R() * 1.3;
+    return u => { const d = Math.min(span, start + u * len), g = Math.sin(d * 1.3 + wob) * .02;
+      return up ? [m + g, -4.05 + d, n, .18 + edge + .75 * gauss(d - 6, 2.2)] : [-2.65 + d, 1.95 + m + g, n, .18 + edge + .75 * gauss(d - 2.65, 1.4)]; };
   },
   tomb() {
-    const c = R(), ground = -1.6, hill = x => ground + 6 * Math.exp(-((x / 5.6) ** 2));
-    if (c < .13) { // the arched doorway
-      const u = R() * 7.2, j = spread(.09);
-      if (u < 4) return [(u < 2 ? -1.05 : 1.05) + j, ground + (u % 2) * .8, spread(.25)];
-      const a = (u - 4) / 3.2 * Math.PI; return [Math.cos(a) * (1.05 + j), Math.sin(a) * (1.05 + j), spread(.25)];
+    const c = R(), ground = -1.6, hill = x => ground + 6 * gauss(x, 5.6);
+    if (c < .11) { // the arched doorway
+      const o = R() * .11, s0 = R() * 6.6, len = .5 + R() * .8, w = 1.05 + o;
+      return u => { const s = Math.min(6.5, s0 + u * len); if (s < 1.6) return [-w, ground + s, .1, 1.15 - o * 4]; if (s > 4.9) return [w, -(s - 4.9), .1, 1.15 - o * 4]; const a = Math.PI - (s - 1.6) / 3.3 * Math.PI; return [Math.cos(a) * w, Math.sin(a) * w, .1, 1.15 - o * 4]; };
     }
-    if (c < .29) { // the round stone, rolled to the side
-      const ring = R(), r = ring < .5 ? 1.5 + spread(.06) : ring < .68 ? 1.05 + spread(.05) : Math.sqrt(R()) * 1.5, a = R() * 6.283;
-      return [3.1 + Math.cos(a) * r, ground + 1.5 + Math.sin(a) * r, 1.1 + (R() < .5 ? .25 : -.25)];
+    if (c < .25) { // the round stone, rolled to the side
+      const r = R() < .4 ? 1.5 - R() * .05 : .15 + R() * 1.3, a0 = R() * TAU, len = .4 + R() * .9, z = 1.1 + (R() < .5 ? .22 : -.22);
+      return u => { const a = a0 + u * len; return [3.1 + Math.cos(a) * r, ground + 1.5 + Math.sin(a) * r, z, .16 + (r > 1.4 ? .5 : .12) + .65 * Math.max(0, -Math.cos(a)) * (r / 1.5)]; };
     }
-    if (c < .47) { const z = Math.pow(R(), .8) * 8, w = 1 + z * .34; return [(R() * 2 - 1) * w, ground - .05 - z * .1, z]; } // light on the path
-    if (c < .58) { const x = spread(16); return [x, ground - R() * .9, R() * 5 - 1]; }
-    for (;;) {
-      const x = spread(15), top = hill(x), y = R() < .42 ? top - Math.abs(spread(.12)) : ground + (top - ground) * R();
-      if (Math.abs(x) < 1.2 && y < 1.2 && (y < 0 || x * x + y * y < 1.4)) continue;
-      return [x, y, -.3 - Math.abs(x) * .16 + spread(.4)];
+    if (c < .47) { // light that comes out of the door
+      const a = (R() - .5) * 1.25, from = Math.pow(R(), 1.2) * 8, len = .8 + R() * 1.8, x0 = (R() * 2 - 1) * .85, h = R() < .3 ? R() * 1.7 : 0;
+      return u => { const d = from + u * len; return [x0 + Math.sin(a) * d, ground + h * (1 - d / 14) - d * .06, Math.cos(a) * d, 1.05 * Math.exp(-d / 3.6) * (h ? .5 : 1)]; };
     }
+    // the hill, drawn as height lines
+    const lvl = R() < .28 ? 1 : R(), x0 = spread(15), len = .7 + R() * 1.5, off = spread(.05);
+    return u => { const x = x0 + (u - .5) * len, top = hill(x), y = ground + (top - ground) * lvl + off + Math.sin(x * 2.1 + lvl * 9) * .05 * lvl, inDoor = Math.abs(x) < 1.18 && y < 1.2 && (y < 0 || Math.hypot(x, y) < 1.18);
+      return [x, y, -.4 - Math.abs(x) * .15 + (1 - lvl) * 1.2, inDoor ? 0 : (lvl === 1 ? .5 : .12) + .7 * gauss(Math.hypot(x, y) - 1.1, 1.3)]; };
   },
 };
-function shapePoints(name, count) { const o = new Float32Array(count * 3); for (let n = 0; n < count; n++) o.set(SHAPES[name](), n * 3); return o; }
+// K points for each strand. The middle points come first, so the glow can use only them.
+function shapePoints(name, count, K) {
+  const o = new Float32Array(count * K * 4);
+  for (let n = 0; n < count; n++) { const f = SHAPES[name](); for (let k = 0; k < K; k++) o.set(f(ORDER(k, K) / (K - 1)), (k * count + n) * 4); }
+  return o;
+}
+const ORDER = (k, K) => { const m = K >> 1; return k === 0 ? m : k <= m ? k - 1 : k; };
 
 /* ---------- shaders ---------- */
 const LIGHTS_VS = `
-attribute vec3 fig, next; attribute vec4 seed; attribute vec4 info; // info: year, kind, tube radius, disc flag
-uniform mat4 vp; uniform float time, form, gather, morph, figA, water, flow, scale, px, hiA, hiB, hiOn, squash, bloom;
+attribute vec4 fig, next, seed, info; attribute float k; // xyz and brightness; info: year, kind, tube radius, first shape flag
+uniform mat4 vp; uniform float time, form, morph, figA, water, gather, flow, scale, px, hiA, hiB, hiOn, bloom;
 varying vec3 col; varying float a;
+vec3 drift(vec3 p,float t){ return vec3(sin(p.y*.55+t*.5+p.z*.4)+sin(p.z*.9-t*.37),sin(p.x*.6-t*.43+p.z*.5)+sin(p.x*.35+t*.31),sin(p.y*.5+t*.47)+sin(p.x*.8+t*.29)); }
 void main(){
   float year=info.x, kind=info.y;
-  // galaxy: distance from the centre is time
-  float r=1.3+(year-30.)*.0078, ang=seed.x*6.2832+time*.35/(.6+r*.35);
-  vec3 disc=vec3(cos(ang)*r, sin(r*1.5-time*.8)*.10+(seed.y-.5)*.14, sin(ang)*r);
-  vec3 floorp=disc+vec3(0.,-6.75,0.);
-  vec3 f=fig+vec3(sin(time*.7+seed.x*40.),cos(time*.6+seed.y*40.),sin(time*.5+seed.z*40.))*.022;
-  vec3 here=mix(f,floorp,info.w*figA);
-  float m=smoothstep(seed.y*.4,seed.y*.4+.6,morph);
-  here=mix(here,next+vec3(sin(time*.7+seed.x*40.),cos(time*.6+seed.y*40.),0.)*.022,m);
-  here+=(seed.xyz-.5)*sin(m*3.1416)*vec3(6.,5.,6.);
-  here.y+=water*sin(length(here.xz)*1.9-time*2.)*.2*step(here.y,-2.);
-  float t=smoothstep(seed.w*.45,seed.w*.45+.55,form);
-  vec3 start=vec3(disc.x*1.25,disc.y*6.+(seed.z-.5)*5.,disc.z*1.25);
-  vec3 home=mix(start,here,t);
+  vec3 f=fig.xyz, g2=next.xyz;
+  float cloth=figA*smoothstep(1.5,-6.,f.y)*step(-6.3,f.y);
+  f.x+=sin(f.y*.8+time*.9)*.07*cloth; f.z+=cos(f.y*.7+time*.75)*.09*cloth;
+  float turn=time*.05*figA*step(f.y,-6.3); f.xz=mat2(cos(turn),-sin(turn),sin(turn),cos(turn))*f.xz;
+  // each strand leaves at its own time, and its tail follows its head
+  float m=clamp(morph*1.75-seed.y*.45-k*.30,0.,1.); m=m*m*m*(m*(m*6.-15.)+10.);
+  float mid=sin(m*3.1416);
+  vec3 p=mix(f,g2,m); float sh=mix(fig.w,next.w,m);
+  p+=(drift(p*.55+seed.xyz*.7,time)*1.15+(seed.xyz-.5)*2.2)*mid;
+  p.xz=mat2(cos(mid*.55),-sin(mid*.55),sin(mid*.55),cos(mid*.55))*p.xz;
+  float hgt=length(p.xz); p.y+=water*sin(hgt*2.1-time*2.1)*.17*exp(-hgt*.13)*step(p.y,-2.4)*(1.-mid);
+  p+=drift(p+seed.xyz,time*.8)*.012;
+  sh=mix(sh,.55,mid*.8);
+  // the first shape forms out of a wide field
+  float t=clamp(form*1.7-seed.w*.45-k*.25,0.,1.); t=1.-pow(1.-t,3.);
+  float ang=seed.x*6.2832+(1.-t)*2.2+k*.35; float wide=4.+seed.z*13.;
+  p=mix(vec3(cos(ang)*wide,(seed.y-.5)*13.,sin(ang)*wide),p,t); sh=mix(.22,sh,t);
   // gather into one light
-  float g=smoothstep(seed.y*.4,seed.y*.4+.6,gather);
-  float sw=g*2.5; mat2 rot=mat2(cos(sw),-sin(sw),sin(sw),cos(sw));
-  home.xz=rot*home.xz; home*=1.-g;
+  float g=clamp(gather*1.6-seed.y*.4-k*.2,0.,1.); g=g*g*(3.-2.*g);
+  float sw=g*2.8; p.xz=mat2(cos(sw),-sin(sw),sin(sw),cos(sw))*p.xz; p*=1.-g;
   // flow out along the time axis, earliest copies first
-  float yt=clamp((year-30.)/1570.,0.,1.);
-  float s=smoothstep(yt*.6+seed.w*.08,yt*.6+.32+seed.w*.08,flow);
-  float ta=seed.x*6.2832+time*(.05+.05*seed.z);
-  vec3 tube=vec3((year-30.)*scale*s, cos(ta)*info.z*squash*s, sin(ta)*info.z*squash*s);
-  vec3 p=mix(home,tube,step(.001,flow)*step(.999,gather));
-  vec4 cp=vp*vec4(p,1.); gl_Position=cp;
-  float far=cp.w;
-  float base=(kind<.5?7.5:kind<1.5?5.6:4.3)*mix(1.,5.,bloom);
+  float yt=clamp((year-30.)/1570.,0.,1.), s=smoothstep(yt*.6+seed.w*.08,yt*.6+.32+seed.w*.08,flow);
+  float ta=seed.x*6.2832+time*(.05+.05*seed.z)+(k-.5)*.5;
+  vec3 tube=vec3((year-30.+(k-.5)*22.)*scale*s, cos(ta)*info.z*s, sin(ta)*info.z*s);
+  float inTube=step(.001,flow)*step(.999,gather); p=mix(p,tube,inTube);
+  vec4 cp=vp*vec4(p,1.); gl_Position=cp; float far=cp.w;
   float hi=hiOn*step(hiA,year)*step(year,hiB);
-  gl_PointSize=clamp(base*px*(1.+hi*.9)*(16./far),2.,mix(30.,70.,bloom)*px);
-  col=kind<.5?vec3(1.,.97,.92):kind<1.5?vec3(1.,.74,.60):kind<2.5?vec3(1.,.40,.18):vec3(.80,.24,.10);
-  col=mix(col,vec3(1.,.92,.84),hi*.75);
-  float tw=.72+.28*sin(time*1.6+seed.x*60.);
-  a=max((1.-g)*mix(.30+.6*t,.42+.4*(1.-figA),info.w), s*step(.999,gather))*tw*smoothstep(.15,1.1,far);
-  a*=mix(1.,.35+hi*1.4,hiOn)*mix(1.7,.11,bloom);
+  float early=kind<.5?1.9:kind<1.5?1.45:1.;
+  float run=exp(-pow((fract(k*.45-time*.17+seed.x)-.5)*4.6,2.));       // light that runs along the strand
+  float base=(1.55+.75*sh)*mix(1.,early,inTube)*(1.+hi*.6)*mix(1.,7.5,bloom);
+  gl_PointSize=clamp(base*px*(16./far),1.1*px,mix(16.,80.,bloom)*px);
+  vec3 kc=kind<.5?vec3(1.,.97,.92):kind<1.5?vec3(1.,.74,.60):kind<2.5?vec3(1.,.40,.18):vec3(.80,.24,.10);
+  vec3 warm=mix(vec3(.93,.23,.07),vec3(1.,.52,.22),smoothstep(.1,.6,sh)); warm=mix(warm,vec3(1.,.88,.70),smoothstep(.55,1.35,sh));
+  col=mix(mix(warm,kc,.12),kc,inTube); col=mix(col,vec3(1.,.92,.84),hi*.75);
+  float ends=1.-pow(abs(k-.5)*2.,3.)*.75;
+  a=max((1.-g)*sh, s*inTube*.75)*(.42+.95*run)*ends*smoothstep(.15,1.1,far);
+  a*=mix(1.,.35+hi*1.4,hiOn)*mix(1.25,.10,bloom);
 }`;
 const LINES_VS = `
 attribute vec4 pos; attribute vec4 meta; attribute vec3 tint; // pos: year at this point, slot, side, along 0..1 ; meta: first year, size, seed, node flag
@@ -185,24 +193,31 @@ void main(){
   col=mix(tint,vec3(1.),meta.w*.35+me*.3); a=shown*fade*(meta.w>.5?1.:(.42+pulse*.9+me*.6));
 }`;
 const CORE_VS = `
-attribute float n; uniform mat4 vp; uniform float time, px, core; varying vec3 col; varying float a;
-void main(){ vec4 cp=vp*vec4(0.,0.,0.,1.); gl_Position=cp+n*0.;
+attribute float n; uniform mat4 vp; uniform float time, px, core, cy, cz; varying vec3 col; varying float a;
+void main(){ vec4 cp=vp*vec4(0.,cy,cz,1.); gl_Position=cp+n*0.;
   float b=1.+.06*sin(time*1.7);
   gl_PointSize=clamp((n<.5?34.:n<1.5?120.:300.)*b*core*px*(16./cp.w),2.,500.);
   col=n<.5?vec3(1.,.98,.94):n<1.5?vec3(1.,.62,.40):vec3(.99,.37,.17); a=(n<.5?1.3:n<1.5?.5:.2)*min(1.,core*1.4); }`;
-const CORE = [.12, .55, .16, .12, .62, 0, 0, 0]; // brightness of the centre in each shape
+const CORE = [.58, .62, .30, .42, .72, 0, 0, 0]; // brightness of the centre in each shape
 const FS = `precision mediump float; varying vec3 col; varying float a;
 void main(){ float d=length(gl_PointCoord-.5)*2.; if(d>1.) discard;
   float g=exp(-d*d*5.)*(1.-d*d); gl_FragColor=vec4(col*g*a,1.); }`;
+
+const BACK_VS = `attribute vec2 q; varying vec2 v; void main(){ v=q; gl_Position=vec4(q,0.,1.); }`;
+const BACK_FS = `precision mediump float; varying vec2 v; uniform float cx, cyy, ratio, power, size;
+float h(vec2 p){ return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453); }
+void main(){ vec2 d=(v-vec2(cx,cyy))*vec2(ratio,1.); float r=length(d)/size;
+  vec3 c=vec3(.047,.047,.058)+power*(vec3(.30,.105,.035)*exp(-r*r*2.6)+vec3(.10,.03,.012)*exp(-r*1.5));
+  gl_FragColor=vec4(c+(h(gl_FragCoord.xy)-.5)/200.,1.); }`;
 
 export function initStage({ root, texts, manuscripts, tradColor, onOpen, label }) {
   const canvas = root.querySelector('canvas'), sticky = root.querySelector('.sticky');
   const gl = canvas.getContext('webgl', { antialias: false, alpha: false, powerPreference: 'high-performance' });
   if (!gl) return null;
 
-  const program = (vs, attrs) => {
+  const program = (vs, attrs, fs = FS) => {
     const p = gl.createProgram();
-    for (const [t, s] of [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, FS]]) {
+    for (const [t, s] of [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]]) {
       const sh = gl.createShader(t); gl.shaderSource(sh, s); gl.compileShader(sh);
       if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(sh));
       gl.attachShader(p, sh);
@@ -220,14 +235,15 @@ export function initStage({ root, texts, manuscripts, tradColor, onOpen, label }
   const N = bins.reduce((s, b) => s + b.count, 0);
   const density = y => { let d = 0, w = 0; for (let o = -60; o <= 60; o += 15) { const k = Math.exp(-(o * o) / 2400); w += k; for (const b of bins) if (y + o >= b.start && y + o < b.end) d += k * b.count / (b.end - b.start); } return d / w; };
   const radius = []; for (let y = 0; y <= 1700; y += 10) radius.push(Math.sqrt(density(y)) * 1.12 + .05);
-  const shapes = [figurePoints(N), ...['star', 'water', 'cross', 'tomb'].map(s => shapePoints(s, N))], seed = new Float32Array(N * 4), info = new Float32Array(N * 4);
+  const K = Math.min(innerWidth, innerHeight) < 600 ? 10 : 14;   // points in each strand
+  const shapes = ['figure', 'star', 'water', 'cross', 'tomb'].map(s => shapePoints(s, N, K)), seed = new Float32Array(N * K * 4), info = new Float32Array(N * K * 4), along = new Float32Array(N * K);
   let i = 0;
   for (const b of bins) KINDS.forEach((k, ki) => { for (let c = 0; c < b[k]; c++, i++) {
     const y = b.start + Math.random() * (b.end - b.start);
-    seed.set([Math.random(), Math.random(), Math.random(), Math.random()], i * 4);
-    info.set([y, ki, radius[Math.round(y / 10)] * Math.sqrt(Math.random()), Math.random() < .3 ? 1 : 0], i * 4);
+    const sd = [R(), R(), R(), R()], inf = [y, ki, radius[Math.round(y / 10)] * Math.sqrt(R()), 0];
+    for (let j = 0; j < K; j++) { const o = j * N + i; seed.set(sd, o * 4); info.set(inf, o * 4); along[o] = ORDER(j, K) / (K - 1); }
   } });
-  const lights = buffers(program(LIGHTS_VS, [['fig', 3], ['next', 3], ['seed', 4], ['info', 4]]), [...shapes, seed, info]);
+  const lights = buffers(program(LIGHTS_VS, [['fig', 4], ['next', 4], ['seed', 4], ['info', 4], ['k', 1]]), [...shapes, seed, info, along]);
   const shapeBufs = lights.bufs.slice(0, 5), rest = lights.bufs.slice(5);
 
   /* lines, one for each text */
@@ -245,6 +261,7 @@ export function initStage({ root, texts, manuscripts, tradColor, onOpen, label }
     return { s, slot, id: s.date_start + n * .001 };
   });
   const lines = buffers(program(LINES_VS, [['pos', 4], ['meta', 4], ['tint', 3]]), [new Float32Array(P), new Float32Array(M), new Float32Array(C)]);
+  const back = buffers(program(BACK_VS, [['q', 2]], BACK_FS), [new Float32Array([-1, -1, 3, -1, -1, 3])]);
   const core = buffers(program(CORE_VS, [['n', 1]]), [new Float32Array([2, 1, 0])]);
 
   /* labels */
@@ -278,7 +295,7 @@ export function initStage({ root, texts, manuscripts, tradColor, onOpen, label }
     return {
       scaleA: view * (wide ? .40 : .62) / (lastYear - T0), scaleB: L / 1570,
       cam: [
-        [[0, wide ? -.4 : 1, figD], [wide ? -Math.min(4.2, aspect * 2.3) : 0, wide ? -2.2 : figD * .055 - 1.9, 0]],
+        [[0, wide ? -2.6 : 0, figD], [wide ? -Math.min(4.2, aspect * 2.3) : 0, wide ? -2.2 : figD * .055 - 1.9, 0]],
         [[0, wide ? 0 : 1, figD], [aim, wide ? -.6 : up, 0]],
         [[0, wide ? 3.6 : 6, figD * .95], [aim, wide ? -1 : up, 0]],
         [[wide ? 2.5 : 2, -2, figD], [aim, wide ? -.4 : up, 0]],
@@ -295,7 +312,7 @@ export function initStage({ root, texts, manuscripts, tradColor, onOpen, label }
   root.addEventListener('pointermove', e => { const r = sticky.getBoundingClientRect(); tx = (e.clientX - r.left) / w - .5; ty = (e.clientY - r.top) / h - .5; hover = [e.clientX - r.left, e.clientY - r.top]; });
   root.addEventListener('pointerdown', e => { const r = sticky.getBoundingClientRect(); hover = [e.clientX - r.left, e.clientY - r.top]; });
   root.addEventListener('pointerleave', e => { if (e.pointerType === 'touch') { tx = ty = 0; return; } hover = null; tx = ty = 0; });
-  const target = () => { const r = root.getBoundingClientRect(); const max = root.offsetHeight - sticky.offsetHeight; return max > 10 ? Math.min(7, Math.max(0, (64 - r.top) / max * 7)) : 0; };
+  const target = () => { const r = root.getBoundingClientRect(); const max = root.offsetHeight - sticky.offsetHeight; return max > 10 ? Math.min(7, Math.max(0, (-r.top) / max * 7)) : 0; };
 
   function frame(ms) {
     if (!running) return;
@@ -313,7 +330,7 @@ export function initStage({ root, texts, manuscripts, tradColor, onOpen, label }
     const loose = 1 - sm(4.2, 5, p), sway = still ? 0 : Math.sin(clock * .22) * 2.6 * loose;
     eye[0] += sway + mx * (3 * loose + .8); eye[1] -= my * (1.6 * loose + .5);
     const vp = mul(perspective(FOV, aspect, .05, 200), lookAt(eye, at));
-    const form = still ? 1 : sm(0, 1, (clock - born - .2) / 3.2), gather = sm(4.12, 4.7, p), flow = sm(5.12, 6.02, p), morph = k < 4 ? sm(.2, .8, p - k) : 0;
+    const form = still ? 1 : sm(0, 1, (clock - born - .2) / 4), gather = sm(4.12, 4.7, p), flow = sm(5.12, 6.02, p), morph = k < 4 ? sm(.2, .8, p - k) : 0;
     const zoom = sm(5.08, 5.8, p), scale = Math.exp(mix(Math.log(scaleA), Math.log(scaleB), zoom));
     const now = p < 5.05 ? mix(T0, lastYear + 4, sm(4.5, 5.02, p)) : lastYear + 4;
 
@@ -321,11 +338,16 @@ export function initStage({ root, texts, manuscripts, tradColor, onOpen, label }
     let hit = null;
     if (hover && p > 6.7) { const x = eye[0] + (hover[0] / w - .5) * span(Math.hypot(eye[2], eye[1] - at[1])) * aspect, y = T0 + x / scale; hit = hover[1] > h * .36 && bins.find(b => y >= b.start && y < b.end && b.end - b.start === 100) || null;  }
 
-    gl.clearColor(.047, .047, .058, 1); gl.clear(gl.COLOR_BUFFER_BIT); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE);
+    const bright = CORE[k] * (k ? 1 : form) * (1 - morph) + CORE[Math.min(4, k + 1)] * morph, first = k === 0 ? 1 - morph : 0;
+    const cy = FACE[1] * first, cz = FACE[2] * first + (k === 2 ? -1.2 * morph : k === 3 ? -1.2 * (1 - morph) : 0), cup = k === 2 ? 1.95 * morph : k === 3 ? 1.95 * (1 - morph) : 0;
+    gl.disable(gl.BLEND); gl.useProgram(back.prog.p);
+    { const c = [0, 1, 3].map(r => vp[4 + r] * (cy + cup) + vp[8 + r] * cz + vp[12 + r]), u = back.prog.u;
+      gl.uniform1f(u.cx, c[0] / c[2]); gl.uniform1f(u.cyy, c[1] / c[2]); gl.uniform1f(u.ratio, aspect); gl.uniform1f(u.size, mix(wide ? 1.15 : .8, .5, sm(4.6, 5, p))); gl.uniform1f(u.power, mix(bright * 1.15, .22, gather) * (1 - sm(5.6, 6.2, p) * .6)); }
+    draw(back, 0); gl.drawArrays(gl.TRIANGLES, 0, 3); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE);
     const set = (m, vals) => { gl.useProgram(m.prog.p); gl.uniformMatrix4fv(m.prog.u.vp, false, vp); for (const [n, v] of Object.entries(vals)) if (m.prog.u[n]) gl.uniform1f(m.prog.u[n], v); };
-    if (gather < 1 || flow > 0) { const s = Math.min(4, k); lights.bufs = [shapeBufs[s], shapeBufs[Math.min(4, s + 1)], ...rest]; set(lights, { time: clock, form, bloom: 0, morph, figA: k === 0 ? 1 : 0, water: k === 1 ? morph : k === 2 ? 1 - morph : 0, gather, flow, scale, px: dpr, squash: 1, hiOn: hit ? 1 : 0, hiA: hit ? hit.start : 0, hiB: hit ? hit.end : 0 }); draw(lights, N); if (quality > .6) { gl.uniform1f(lights.prog.u.bloom, 1); gl.drawArrays(gl.POINTS, 0, N); } }
+    if (gather < 1 || flow > 0) { const s = Math.min(4, k); lights.bufs = [shapeBufs[s], shapeBufs[Math.min(4, s + 1)], ...rest]; set(lights, { time: clock, form, bloom: 0, morph, figA: k === 0 ? 1 : 0, water: k === 1 ? morph : k === 2 ? 1 - morph : 0, gather, flow, scale, px: dpr, hiOn: hit ? 1 : 0, hiA: hit ? hit.start : 0, hiB: hit ? hit.end : 0 }); draw(lights, N * (quality > .5 ? K : K >> 1)); if (quality > .6) { gl.uniform1f(lights.prog.u.bloom, 1); gl.drawArrays(gl.POINTS, 0, N); } }
     if (p > 4.4) { set(lines, { time: clock, now, scale, px: dpr, squash: mix(1, .06, zoom), fade: 1 - sm(5.2, 5.75, p), pick }); draw(lines, P.length / 4); }
-    set(core, { time: clock, px: dpr, core: mix(CORE[k] * (k ? 1 : form) * (1 - morph) + CORE[Math.min(4, k + 1)] * morph, mix(1, .34, sm(4.7, 5.1, p)), gather) }); draw(core, 3);
+    set(core, { time: clock, px: dpr, cy: cy + cup, cz, core: mix(bright, mix(1, .34, sm(4.7, 5.1, p)), gather) }); draw(core, 3);
 
     /* text over the scene */
     steps.forEach((el, j) => { const d = Math.abs(p - j), o = 1 - sm(.18, .42, d); el.style.opacity = o; el.style.transform = `translateY(${(j - p) * 60}px)`; el.firstElementChild.style.pointerEvents = o > .5 ? 'auto' : 'none'; el.inert = o < .05; });

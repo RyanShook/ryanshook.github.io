@@ -19,7 +19,6 @@ const W = 'https://en.wikipedia.org/wiki/', BG = 'https://www.biblegateway.com/p
 
 // Footnotes for the fixed text in index.html
 const FIXED = {
-  look:     { text: 'The canonical Gospels contain no physical description of Jesus.', url: W + 'Depiction_of_Jesus', publisher: 'Wikipedia, Depiction of Jesus' },
   aland:    { text: 'Greek New Testament manuscripts by century, from Aland and Aland, The Text of the New Testament (1995), page 81. The rows of the table add up to 5,197. The list of known copies has changed since then.', url: W + 'Biblical_manuscript', publisher: 'Wikipedia, Biblical manuscript' },
   birth:    { text: 'Most scholars put the birth of Jesus between 6 and 4 BC.', url: W + 'Chronology_of_Jesus', publisher: 'Wikipedia, Chronology of Jesus' },
   star:     { text: 'Matthew 2:1-2, World English Bible.', url: BG + 'Matthew+2%3A1-2', publisher: 'Bible Gateway' },
@@ -33,6 +32,7 @@ const FIXED = {
   dating:   { text: 'How scholars date the books of the Bible.', url: W + 'Dating_the_Bible', publisher: 'Wikipedia, Dating the Bible' },
   primary:  { text: 'Definition of a primary source.', url: W + 'Primary_source', publisher: 'Wikipedia, Primary source' },
   synoptic: { text: 'The shared material in Matthew, Mark and Luke.', url: W + 'Synoptic_Gospels', publisher: 'Wikipedia, Synoptic Gospels' },
+  relief:   { text: 'Land height from the Terrain Tiles data set: Mapzen; SRTM and GMTED2010 courtesy of the U.S. Geological Survey; ETOPO1 from the U.S. National Oceanic and Atmospheric Administration; EU-DEM produced using Copernicus data and information funded by the European Union. The height is drawn larger than it is so that you can see it.', url: 'https://registry.opendata.aws/terrain-tiles/', publisher: 'Registry of Open Data on AWS, Terrain Tiles' },
   naturalearth: { text: 'Coast, lakes and rivers from Natural Earth, public domain.', url: 'https://www.naturalearthdata.com/', publisher: 'Natural Earth' },
 };
 
@@ -167,7 +167,6 @@ function start({ sources, claims, events, places, manuscripts, map }) {
   } catch (e) { console.error(e); }
   if (!stage) root.classList.add('still');
   else {
-    root.querySelector('[data-total]').textContent = stage.total.toLocaleString('en-US');
     const b = root.querySelector('.motion'); b.addEventListener('click', () => { const on = stage.toggle(); b.setAttribute('aria-pressed', on); b.lastElementChild.textContent = on ? 'Play motion' : 'Pause motion'; b.setAttribute('aria-label', b.lastElementChild.textContent); });
   }
 
@@ -305,8 +304,16 @@ function drawMap(places, shapes, byId) {
   places = places.filter(p => p.lat != null && p.lon != null && (p.footnotes || []).some(f => safe(f.url)));
   const svg = document.createElementNS(NS, 'svg'); svg.setAttribute('aria-hidden', 'true');
   const add = (cls, d) => { const e = document.createElementNS(NS, 'path'); e.setAttribute('d', d); e.setAttribute('class', cls); svg.append(e); return e; };
-  const far = [add('land', shapes.far.land), add('river', shapes.far.river)];
-  const close = [add('land', shapes.near.land), add('river', shapes.near.river), add('water', shapes.near.water)];
+  // shaded land height, cut to the coast; west, south, east and north are the edges of each picture
+  const relief = (name, land, [w, s, e, n]) => {
+    const clip = document.createElementNS(NS, 'clipPath'), cut = document.createElementNS(NS, 'path'), im = document.createElementNS(NS, 'image');
+    clip.id = `${name}-land`; cut.setAttribute('d', land); clip.append(cut);
+    for (const [k, v] of Object.entries({ x: w * K, y: -n, width: (e - w) * K, height: n - s, preserveAspectRatio: 'none', 'clip-path': `url(#${clip.id})` })) im.setAttribute(k, v);
+    svg.append(clip, im); return im;
+  };
+  const far = [add('land', shapes.far.land), relief('relief-far', shapes.far.land, [-12, 20, 50, 50]), add('coast', shapes.far.land), add('river', shapes.far.river)];
+  const close = [add('land', shapes.near.land), relief('relief-near', shapes.near.land, [32.5, 29.5, 38.5, 35.5]), add('coast', shapes.near.land), add('river', shapes.near.river), add('water', shapes.near.water)];
+  new IntersectionObserver((es, o) => { if (es.some(e => e.isIntersecting)) { o.disconnect(); far[1].setAttribute('href', 'relief-far.webp'); close[1].setAttribute('href', 'relief-near.webp'); } }, { rootMargin: '1200px' }).observe(box);
   const layer = h('div'); box.replaceChildren(svg, layer);
   let view = null, goal = null, pins = [], chosen = null, moving = false;
   const xy = p => [p.lon * K, -p.lat];

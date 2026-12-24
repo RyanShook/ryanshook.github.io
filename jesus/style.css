@@ -25,13 +25,6 @@ section{padding:96px 0}
 [hidden]{display:none!important}
 
 /* nav */
-.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.nav a{text-decoration:none;font-weight:600;font-size:14px;padding:12px 14px;border-radius:99px}
-.nav a:hover{background:var(--surface)}
-.nav .mark{font-weight:700;font-size:22px;letter-spacing:-.022em;padding:0}
-.nav .mark:hover{background:none}
-.nav .mark span{color:var(--accent)}
 
 .charthead{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between;margin-bottom:20px}
 .charthead h2{font-size:24px;letter-spacing:-.02em}
@@ -150,7 +143,6 @@ footer{background:var(--ink);color:rgba(255,255,255,.65);border-top:1px solid rg
 @media (max-width:760px){
   section{padding:64px 0}
   .hero{padding:48px 0 64px}
-  .nav a:not(.mark):not(.keep){display:none}
   .plot{--label:0px}
   .row,.axis{grid-template-columns:1fr}
   .axis div{grid-column:1}
@@ -187,13 +179,13 @@ sup{line-height:0;font-size:.68em;font-weight:400;letter-spacing:0;vertical-alig
 #pop{position:fixed;inset:auto;margin:0;width:min(340px,calc(100vw - 24px));border:0;border-radius:12px;padding:16px 18px;background:var(--paper);color:var(--ink);box-shadow:0 12px 40px rgba(0,0,0,.35);font-size:15px;line-height:1.45}
 #pop a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--accent-ink);overflow-wrap:anywhere}
 .notes{columns:2;column-gap:48px;padding:0 0 0 2.2em;margin:0;font-size:14px;line-height:1.45}
-.notes li{break-inside:avoid;margin-bottom:12px;color:var(--muted);scroll-margin-top:88px}
+.notes li{break-inside:avoid;margin-bottom:12px;color:var(--muted);scroll-margin-top:24px}
 .notes li:target{color:var(--ink)}
 .notes a{color:var(--ink);overflow-wrap:anywhere}
 
 /* opening scene */
 .stage{position:relative;height:1180vh;height:1180svh;padding:0;background:#0c0c0f;color:#fff}
-.sticky{position:sticky;top:64px;height:calc(100vh - 64px);height:calc(100svh - 64px);overflow:hidden}
+.sticky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
 .stage canvas{position:absolute;inset:0;width:100%;height:100%}
 .step{position:absolute;inset:0;pointer-events:none;will-change:opacity,transform}
 .step>div{position:absolute;left:max(24px,calc(50vw - 536px));top:14vh;width:min(440px,calc(100vw - 48px));text-shadow:0 0 24px #0c0c0f,0 0 8px #0c0c0f}
@@ -202,7 +194,6 @@ sup{line-height:0;font-size:.68em;font-weight:400;letter-spacing:0;vertical-alig
 .step h2{font-size:clamp(32px,4.6vw,56px);letter-spacing:-.035em;line-height:1.02}
 .step .when{font-size:17px;font-weight:600;color:var(--accent-soft);margin-bottom:10px}
 .step p{margin-top:16px;color:rgba(255,255,255,.82);line-height:1.5}
-.step .made{font-size:15px;color:rgba(255,255,255,.72)}
 .labels,.years{position:absolute;inset:0;pointer-events:none;visibility:hidden}
 .lab{position:absolute;left:0;top:0;display:flex;align-items:center;font-size:14px;font-weight:600;line-height:1;white-space:nowrap;opacity:0;text-shadow:0 0 6px #0c0c0f,0 0 12px #0c0c0f}
 .lab button{min-height:24px;font-weight:600}
@@ -220,10 +211,10 @@ sup{line-height:0;font-size:.68em;font-weight:400;letter-spacing:0;vertical-alig
 .stage:not(.live) .motion,.stage.still .motion,.stage.still .year,.stage.still .labels,.stage.still .years,.stage.still .tip{display:none}
 .stage.still{height:auto}
 .stage.still .sticky{position:relative;top:0;height:auto;overflow:visible}
-.stage.still canvas{height:calc(100svh - 64px)}
+.stage.still canvas{height:100svh}
 .stage.still .step{position:relative;inset:auto;opacity:1!important;transform:none!important;padding:0 0 72px}
 .stage.still .step>div::before{display:none}
-.stage.still .step.first{min-height:calc(100svh - 64px)}
+.stage.still .step.first{min-height:100svh}
 .stage.still .step>div{position:relative;top:auto}
 .stage.still .step.first>div{top:14vh}
 
@@ -266,8 +257,10 @@ sup{line-height:0;font-size:.68em;font-weight:400;letter-spacing:0;vertical-alig
 .atlas{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:32px;margin-top:24px}
 .map{position:relative;height:640px;border-radius:16px;overflow:hidden;background:#0c0c0f}
 .map svg{position:absolute;inset:0;width:100%;height:100%}
-.map path{vector-effect:non-scaling-stroke;transition:opacity .4s}
-.land{fill:#2b2b31;stroke:#56565f;stroke-width:1}
+.map path,.map image{transition:opacity .4s}
+.map path{vector-effect:non-scaling-stroke}
+.land{fill:#2b2b31}
+.coast{fill:none;stroke:#8a7a70;stroke-width:1}
 .water{fill:#0c0c0f;stroke:#56565f;stroke-width:1}
 .river{fill:none;stroke:#56565f;stroke-width:1.5}
 .pin{position:absolute;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px}
@@ -293,11 +286,9 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
   .step>div{top:20px}
   .step p{margin-top:10px;font-size:16px;line-height:1.42}
   .step h1{font-size:12.2vw;width:auto;white-space:nowrap}
-  .step.first .made{position:absolute;top:calc(100svh - 64px - 20px);transform:translateY(-100%);margin:0;font-size:13px;padding-right:64px}
   .step.first>div{bottom:0}
   .step.first>div::before{display:none}
   .stage.still .step.first>div{top:20px}
-  .stage.still .step.first .made{position:relative;top:auto;transform:none;margin-top:69svh}
   .lab{font-size:12px}
   .year{bottom:14px}
   .motion{top:auto;bottom:16px;right:16px;padding:0;width:44px}.motion .tx{display:none}
@@ -315,7 +306,6 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
   .step h1{font-size:44px;width:auto}
   .step h2{font-size:28px}
   .step p{font-size:14px;line-height:1.35;margin-top:8px}
-  .step .made{font-size:12px}
   .step .when{margin-bottom:4px}
   .year{font-size:44px;bottom:8px}
 }
