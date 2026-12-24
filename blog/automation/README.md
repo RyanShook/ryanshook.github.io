@@ -18,8 +18,8 @@ weekday mornings, then emails Ryan a copy of the post and the live URL.
    leverage / unlock," no listicles.
 6. Self-reviews against the quality gate. If the post reads generic,
    rewrites the opening + takeaway with sharper specifics.
-7. Commits to `master` with message `post: <title>` and pushes. GitHub
-   Pages rebuilds and the post is live in ~30 seconds.
+7. Commits to `master` with message `post: <title>` and pushes. Cloudflare
+   rebuilds and the post is live in ~30 seconds.
 8. Emails `shoook@gmail.com` with the live URL, metadata, the full
    post rendered as plain text, and any flags from the run. Email
    is sent via AgentMail (`ryanshook@agentmail.to` → your Gmail).

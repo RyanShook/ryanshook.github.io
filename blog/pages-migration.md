@@ -1,8 +1,7 @@
 # Cloudflare Pages Migration — Parked Plan
 
 > **Out of date since December 2026.** The blog now lives in the `blog/` folder of
-> `RyanShook/ryanshook.github.io`, and one GitHub Actions workflow publishes the
-> whole site. The "two repos" steps below no longer apply as written.
+> `RyanShook/ryanshook.org`, and Cloudflare Workers publishes the whole site. The "two repos" steps below no longer apply as written.
 
 Notes for future-me if/when picking this up again. Captured 2026-05-09.
 
@@ -14,7 +13,7 @@ Move `ryanshook.org` off GitHub Pages onto Cloudflare Pages, and make both sourc
 
 - DNS for `ryanshook.org` is already on Cloudflare (proxied; `server: cloudflare` on responses).
 - Two separate public GitHub repos serve the site today via GitHub Pages:
-  - `RyanShook/ryanshook.github.io` — vanilla HTML/CSS landing page, served at apex `ryanshook.org/`.
+  - `RyanShook/ryanshook.org` — vanilla HTML/CSS landing page, served at apex `ryanshook.org/`.
     - Has `CNAME` file containing `ryanshook.org`.
     - Already has a `.wrangler/` dir from prior experimentation (no `wrangler.toml` though).
   - `RyanShook/blog` (this repo) — Jekyll + Chirpy theme, served at `ryanshook.org/blog/`.
@@ -30,7 +29,7 @@ Three options were considered:
 
 ### A. Two repos, two Pages projects, one Worker routing `/blog/*` — **recommended**
 
-- Landing-page Pages project ← `RyanShook/ryanshook.github.io` (no build; static publish from repo root).
+- Landing-page Pages project ← `RyanShook/ryanshook.org` (no build; static publish from repo root).
 - Blog Pages project ← `RyanShook/blog` (Jekyll build).
 - Cloudflare Worker on route `ryanshook.org/*` that proxies `/blog/*` to the blog project and everything else to the landing project.
 - Pros: URLs unchanged (no SEO hit / no broken inbound links); stacks stay isolated; each repo failure is contained; both go private cleanly.
@@ -50,7 +49,7 @@ Order matters: stand up the new infra alongside the old, verify on `*.pages.dev`
 
 1. **Create landing Pages project**
    - Cloudflare dashboard → Workers & Pages → Create → Pages → Connect to Git.
-   - Authorize the Cloudflare GitHub app on `RyanShook/ryanshook.github.io` (do this *before* the repo goes private — auth carries over).
+   - Authorize the Cloudflare GitHub app on `RyanShook/ryanshook.org` (do this *before* the repo goes private — auth carries over).
    - Build settings: framework preset = None; build command = (empty); build output dir = `/` (or whatever folder the static files live in).
    - Verify on the assigned `*.pages.dev` URL.
 
@@ -96,7 +95,7 @@ Order matters: stand up the new infra alongside the old, verify on `*.pages.dev`
 
 6. **Make repos private**
    - `gh repo edit RyanShook/blog --visibility private --accept-visibility-change-consequences`
-   - `gh repo edit RyanShook/ryanshook.github.io --visibility private --accept-visibility-change-consequences`
+   - `gh repo edit RyanShook/ryanshook.org --visibility private --accept-visibility-change-consequences`
    - The Cloudflare GitHub app (authorized in steps 1 and 2) keeps build access after the visibility flip.
 
 ## Gotchas to remember

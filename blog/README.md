@@ -1,16 +1,16 @@
 # Ryan Shook's Blog
 
-A modern, professional blog built with Jekyll, Chirpy theme, and Sveltia CMS. Hosted for free on GitHub Pages with a clean content management interface.
+A modern, professional blog built with Jekyll, Chirpy theme, and Sveltia CMS. Hosted on Cloudflare Workers with a clean content management interface.
 
 **🌐 Live Blog**: [ryanshook.org/blog](https://ryanshook.org/blog)
 
 ## Tech Stack
 
 - **Static Site Generator**: Jekyll with Chirpy theme
-- **Hosting**: GitHub Pages (free)
+- **Hosting**: Cloudflare Workers static assets
 - **Content Management**: Sveltia CMS (modern successor to Netlify CMS)
 - **Authentication**: Cloudflare Workers (free tier)
-- **Build Process**: GitHub Actions
+- **Build Process**: Cloudflare Workers Builds
 - **Cost**: $0/month
 
 ## Features
@@ -34,8 +34,8 @@ A modern, professional blog built with Jekyll, Chirpy theme, and Sveltia CMS. Ho
 ### For Developers
 ```bash
 # Clone and setup
-git clone https://github.com/RyanShook/ryanshook.github.io.git
-cd ryanshook.github.io/blog
+git clone https://github.com/RyanShook/ryanshook.org.git
+cd ryanshook.org/blog
 bundle install
 
 # Local development
@@ -53,7 +53,7 @@ bundle exec jekyll serve
          │                       │                       │
          ▼                       ▼                       ▼
 ┌─────────────────┐    ┌──────────────────┐    ┌─────────────────┐
-│ GitHub Repo     │───▶│ GitHub Actions   │───▶│ GitHub Pages    │
+│ GitHub Repo     │───▶│ Cloudflare Build │───▶│ Cloudflare      │
 │ (Blog Content)  │    │   (Jekyll Build) │    │   (Live Blog)   │
 └─────────────────┘    └──────────────────┘    └─────────────────┘
 ```
@@ -66,7 +66,7 @@ bundle exec jekyll serve
 3. **Create/Edit**: Rich text editor with Markdown support
 4. **Media Upload**: Upload images through the media library
 5. **Publish**: Changes automatically commit to repository
-6. **Deploy**: GitHub Actions rebuilds site (2-3 minutes)
+6. **Deploy**: Cloudflare rebuilds the site (2-3 minutes)
 
 ### Post Format
 Posts use Jekyll front matter with Chirpy theme fields:
@@ -125,7 +125,7 @@ JEKYLL_ENV=production bundle exec jekyll build
 ```
 
 ### Deployment
-This folder is part of the `ryanshook.github.io` repository. A push to its `master` branch builds and publishes the root site and the blog together. The workflow is `.github/workflows/pages-deploy.yml` at the top of the repository.
+This folder is part of the `ryanshook.org` repository. A push to its `master` branch builds and publishes the root site and the blog together. Cloudflare does this. See "Publishing" in the README at the top of the repository.
 
 ## Authentication Setup
 
@@ -152,7 +152,7 @@ This is a personal blog, but feel free to:
 - Ensure images are uploaded through the CMS media library
 - Check that image paths don't have double `/blog/` prefixes
 - Verify images are committed to the repository
-- Wait 2-3 minutes for GitHub Actions to rebuild the site
+- Wait 2-3 minutes for Cloudflare to rebuild the site
 
 **CMS changes not saving:**
 - Check browser console for authentication errors
@@ -160,7 +160,7 @@ This is a personal blog, but feel free to:
 - Try logging out and back into the CMS
 
 **Site not updating after commits:**
-- Check GitHub Actions tab for build failures
+- Check the check "Workers Builds: ryanshook-org" on the commit for build failures
 - Verify you're viewing the correct URL (ryanshook.org/blog)
 - Clear browser cache or try incognito mode
 - Allow 2-3 minutes for deployment to complete
@@ -175,4 +175,4 @@ Code: MIT License
 - **Jekyll**: [jekyllrb.com](https://jekyllrb.com)
 - **Chirpy Theme**: [github.com/cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)
 - **Sveltia CMS**: [github.com/sveltia/sveltia-cms](https://github.com/sveltia/sveltia-cms)
-- **GitHub Pages**: [pages.github.com](https://pages.github.com)
+- **Cloudflare Workers static assets**: [developers.cloudflare.com](https://developers.cloudflare.com/workers/static-assets/)
