@@ -8,7 +8,7 @@
   "kind": "life",
   "what": "Matthew and Luke say that Jesus was born here.",
   "certainty": "secure",
-  "certainty_note": "The town is known. Most critical historians doubt that the birth was here.",
+  "certainty_note": "The town is known. Some people doubt that the birth was here.",
   "source_ids": [
    "matthew",
    "luke"
@@ -507,7 +507,7 @@
   "kind": "life",
   "what": "The traditional place of the crucifixion and the burial.",
   "certainty": "traditional",
-  "certainty_note": "The site was outside the city wall at that time. Dale Allison gives it \"a fair chance\". Nobody can prove it.",
+  "certainty_note": "The site was outside the city wall at that time. Nobody can prove it.",
   "source_ids": [
    "john",
    "holy-sepulchre"

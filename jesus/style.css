@@ -137,20 +137,6 @@ section{padding:96px 0}
 .matches small{display:block;margin-top:4px}
 .matches small button{text-decoration:underline;text-underline-offset:3px;min-height:24px}
 
-/* scholars */
-.wrap>#scholar-agree{margin-top:20px}
-.panels{margin-top:48px;display:grid;grid-template-columns:4fr 1fr;gap:32px;align-items:start}
-.panels h3{display:flex;align-items:baseline;gap:12px;font-size:20px;padding-bottom:16px;border-bottom:3px solid var(--accent)}
-.panels .no h3{border-color:#8f8f99}
-.panels ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 24px;padding-top:24px}
-.panels .no ul{grid-template-columns:1fr}
-.panels strong{display:block;font-size:18px}
-.panels li button{min-height:32px;text-align:left}
-.panels li button:hover{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px}
-.panels small{font-size:14px;color:var(--accent-soft)}
-.panels .no small{color:rgba(255,255,255,.66)}
-.panels li p{margin-top:8px;font-size:16px;line-height:1.45;color:rgba(255,255,255,.82)}
-
 /* people who link Jesus to a text */
 .sub{font-size:24px;margin:0 0 20px}
 .note+.sub{margin-top:64px}
@@ -234,7 +220,6 @@ footer{background:var(--ink);color:rgba(255,255,255,.65);border-top:1px solid rg
   .quotes,.cards{grid-template-columns:minmax(0,1fr)}
   .without>div{grid-template-columns:1fr}
   .matches>div{grid-template-columns:1fr;gap:6px}
-  .panels,.panels ul{grid-template-columns:minmax(0,1fr)}
   .chain ol{flex-direction:column}.chain li{padding:0 0 20px 30px}.chain li:last-child{padding-bottom:0}
   .chain li::after{left:7px;right:auto;top:18px;bottom:2px;border-top:0;border-left:2px solid var(--christian)}.chain li:has(+.loose)::after{border-left-style:dashed}
   .sample{grid-template-columns:1fr;gap:14px;padding:20px}.sample span{padding:0 0 0 64px;position:relative}.sample i,.sample .s-g i{position:absolute;left:0;top:3px;width:48px;margin:0}.sample .s-g i{top:9px}.sample .s-d{border:0;padding:0 0 0 64px}.sample .s-d::before{content:'';position:absolute;left:22px;top:0;width:3px;height:36px;background:var(--ink)}
@@ -398,7 +383,6 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
   .row .name{pointer-events:none}.row .name>*{pointer-events:auto}
   .counts{font-size:12px}.counts th,.counts td{padding-right:8px}
 }
-@media (min-width:761px) and (max-width:1100px){.panels{grid-template-columns:3fr 1fr}.panels ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:761px) and (orientation:portrait){.step{padding-top:36px}.step.first>div,.step.short>div{top:36px}.step>div{width:min(620px,100%)}.evidence{margin-top:52svh}.step h1{width:auto;white-space:nowrap}}
 @media (max-height:520px) and (orientation:landscape){
   .step{padding-top:12px}.step.first>div,.step.short>div{top:12px}.step>div{width:44vw}

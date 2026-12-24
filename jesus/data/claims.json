@@ -3,9 +3,9 @@
   "id": "existence",
   "statement": "Jesus of Nazareth was a real person.",
   "group": "life",
-  "agreement": "near_universal",
-  "agreement_note": "Bart Ehrman says that this answer is widely accepted among scholars of all faiths.",
-  "agreement_url": "https://www.wusf.org/2012-04-01/did-jesus-exist-a-historian-makes-his-case",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
   "support": [
    {
     "source_id": "galatians",
@@ -46,53 +46,19 @@
     "url": "https://www.earlychristianwritings.com/text/peregrinus.html",
     "publisher": "Early Christian Writings",
     "quote": "the man who was crucified in Palestine because he introduced this new cult into the world"
-   },
-   {
-    "source_id": "ehrman-did-jesus-exist",
-    "relation": "states",
-    "reference": "Book",
-    "url": "https://www.wusf.org/2012-04-01/did-jesus-exist-a-historian-makes-his-case",
-    "publisher": "NPR / WUSF (Bart Ehrman interview)",
-    "quote": "Paul knew Jesus' brother, James, and he knew his closest disciple, Peter"
-   },
-   {
-    "source_id": "carrier-historicity",
-    "relation": "disputes",
-    "reference": "Book",
-    "url": "https://www.abc.net.au/news/2014-10-17/dickson-ill-eat-a-page-from-my-bible-if-jesus-didnt-exist/5820620",
-    "publisher": "ABC News, Australia (John Dickson)"
    }
   ],
-  "note": "Richard Carrier argues that Jesus was first known only through visions and scripture. This view is on the edge of scholarship.",
-  "footnotes": [
-   {
-    "field": "agreement",
-    "text": "Bart Ehrman says that this answer is widely accepted among scholars of all faiths.",
-    "url": "https://www.wusf.org/2012-04-01/did-jesus-exist-a-historian-makes-his-case",
-    "publisher": "NPR / WUSF (Bart Ehrman interview)"
-   },
-   {
-    "field": "note",
-    "text": "Richard Carrier argues that Jesus was first known only through visions and scripture. This view is on the edge of scholarship.",
-    "url": "https://en.wikipedia.org/wiki/Christ_myth_theory",
-    "publisher": "Wikipedia"
-   },
-   {
-    "field": "agreement",
-    "text": "Simon Gathercole says that nobody that we know of in the ancient world questioned whether Jesus lived.",
-    "url": "https://www.theguardian.com/world/2017/apr/14/what-is-the-historical-evidence-that-jesus-christ-lived-and-died",
-    "publisher": "The Guardian (Simon Gathercole, Cambridge)"
-   }
-  ],
+  "note": null,
+  "footnotes": [],
   "event": null
  },
  {
   "id": "birth-date",
   "statement": "Jesus was born before the death of Herod the Great, in about 6 to 4 BCE.",
   "group": "life",
-  "agreement": "majority",
-  "agreement_note": "Most scholars prefer a birth year from 6 to 4 BCE.",
-  "agreement_url": "https://en.wikipedia.org/wiki/Chronology_of_Jesus",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
   "support": [
    {
     "source_id": "matthew",
@@ -119,14 +85,8 @@
     "quote": "when Quirinius was governor of Syria"
    }
   ],
-  "note": "Luke also starts his story in the days of Herod, but he links the birth to a census under Quirinius. That census was in 6 CE, after Herod died. Most critical scholars think that Luke is in error; some defend him.",
+  "note": "Luke also starts his story in the days of Herod, but he links the birth to a census under Quirinius. That census was in 6 CE, after Herod died. So the two dates in Luke do not agree.",
   "footnotes": [
-   {
-    "field": "agreement",
-    "text": "Most scholars prefer a birth year from 6 to 4 BCE.",
-    "url": "https://en.wikipedia.org/wiki/Chronology_of_Jesus",
-    "publisher": "Wikipedia"
-   },
    {
     "field": "note",
     "text": "Luke also starts his story in the days of Herod, but he links the birth to a census under Quirinius. That census was in 6 CE, after Herod died. Most critical scholars think that Luke is in error; some defend him.",
@@ -140,9 +100,9 @@
   "id": "bethlehem",
   "statement": "Jesus was born in Bethlehem.",
   "group": "life",
-  "agreement": "disputed",
-  "agreement_note": "Most critical historians do not think that Jesus was born in Bethlehem. Matthew and Luke both say that he was.",
-  "agreement_url": "https://en.wikipedia.org/wiki/Nativity_of_Jesus",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
   "support": [
    {
     "source_id": "matthew",
@@ -163,12 +123,6 @@
   ],
   "note": "In John 7, some people object that Jesus is from Galilee and not from Bethlehem. The gospel does not answer them.",
   "footnotes": [
-   {
-    "field": "agreement",
-    "text": "Most critical historians do not think that Jesus was born in Bethlehem. Matthew and Luke both say that he was.",
-    "url": "https://en.wikipedia.org/wiki/Nativity_of_Jesus",
-    "publisher": "Wikipedia"
-   },
    {
     "field": "note",
     "text": "In John 7, some people object that Jesus is from Galilee and not from Bethlehem. The gospel does not answer them.",
@@ -279,9 +233,9 @@
   "id": "nazareth",
   "statement": "Jesus came from Nazareth in Galilee.",
   "group": "life",
-  "agreement": "near_universal",
-  "agreement_note": "The modern consensus places Jesus in Galilee.",
-  "agreement_url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
   "support": [
    {
     "source_id": "mark",
@@ -310,12 +264,6 @@
   "note": "The dig in 2009 shows that Nazareth was a small Jewish village at that time.",
   "footnotes": [
    {
-    "field": "agreement",
-    "text": "The modern consensus places Jesus in Galilee.",
-    "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
-    "publisher": "Wikipedia"
-   },
-   {
     "field": "note",
     "text": "The dig in 2009 shows that Nazareth was a small Jewish village at that time.",
     "url": "https://www.nbcnews.com/id/wbna34511072",
@@ -328,9 +276,9 @@
   "id": "brother-james",
   "statement": "Jesus had a brother named James.",
   "group": "life",
-  "agreement": "majority",
-  "agreement_note": "Simon Gathercole says that the passage in Josephus about James \"is not suspicious\". Bart Ehrman uses the words of Paul about James as strong evidence.",
-  "agreement_url": "https://www.theguardian.com/world/2017/apr/14/what-is-the-historical-evidence-that-jesus-christ-lived-and-died",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
   "support": [
    {
     "source_id": "galatians",
@@ -367,21 +315,9 @@
   "note": "Christians disagree on the word \"brother\": a full brother, a step-brother, or a cousin.",
   "footnotes": [
    {
-    "field": "agreement",
-    "text": "Simon Gathercole says that the passage in Josephus about James \"is not suspicious\". Bart Ehrman uses the words of Paul about James as strong evidence.",
-    "url": "https://www.theguardian.com/world/2017/apr/14/what-is-the-historical-evidence-that-jesus-christ-lived-and-died",
-    "publisher": "The Guardian (Simon Gathercole, Cambridge)"
-   },
-   {
     "field": "note",
     "text": "Christians disagree on the word \"brother\": a full brother, a step-brother, or a cousin.",
     "url": "https://en.wikipedia.org/wiki/Brothers_of_Jesus",
-    "publisher": "Wikipedia"
-   },
-   {
-    "field": "agreement",
-    "text": "Van Voorst says that most scholars accept the passage about James in Josephus.",
-    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
     "publisher": "Wikipedia"
    }
   ],
@@ -391,9 +327,9 @@
   "id": "baptism",
   "statement": "John the Baptist baptized Jesus.",
   "group": "ministry",
-  "agreement": "near_universal",
-  "agreement_note": "James Dunn says that the baptism and the crucifixion \"command almost universal assent\".",
-  "agreement_url": "https://en.wikipedia.org/wiki/Baptism_of_Jesus",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
   "support": [
    {
     "source_id": "mark",
@@ -426,23 +362,10 @@
     "url": "https://www.newadvent.org/fathers/0109.htm",
     "publisher": "New Advent",
     "quote": "was baptized by John"
-   },
-   {
-    "source_id": "dunn-jesus-remembered",
-    "relation": "states",
-    "reference": "Book",
-    "url": "https://en.wikipedia.org/wiki/Baptism_of_Jesus",
-    "publisher": "Wikipedia"
    }
   ],
   "note": "Josephus tells about John but does not say that he baptized Jesus.",
   "footnotes": [
-   {
-    "field": "agreement",
-    "text": "James Dunn says that the baptism and the crucifixion \"command almost universal assent\".",
-    "url": "https://en.wikipedia.org/wiki/Baptism_of_Jesus",
-    "publisher": "Wikipedia"
-   },
    {
     "field": "note",
     "text": "Josephus tells about John but does not say that he baptized Jesus.",
@@ -456,9 +379,9 @@
   "id": "kingdom",
   "statement": "Jesus taught about the Kingdom of God and used parables.",
   "group": "ministry",
-  "agreement": "majority",
-  "agreement_note": "Amy-Jill Levine says that most scholars agree that Jesus taught in parables.",
-  "agreement_url": "https://en.wikipedia.org/wiki/Historical_Jesus",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
   "support": [
    {
     "source_id": "mark",
@@ -484,30 +407,17 @@
     "publisher": "Early Christian Writings"
    }
   ],
-  "note": "Scholars agree that Jesus used the term \"Kingdom of God\". They do not agree on its meaning.",
-  "footnotes": [
-   {
-    "field": "agreement",
-    "text": "Amy-Jill Levine says that most scholars agree that Jesus taught in parables.",
-    "url": "https://en.wikipedia.org/wiki/Historical_Jesus",
-    "publisher": "Wikipedia"
-   },
-   {
-    "field": "note",
-    "text": "Scholars agree that Jesus used the term \"Kingdom of God\". They do not agree on its meaning.",
-    "url": "https://en.wikipedia.org/wiki/Kingdom_of_God_(Christianity)",
-    "publisher": "Wikipedia"
-   }
-  ],
+  "note": null,
+  "footnotes": [],
   "event": "teaching"
  },
  {
   "id": "disciples",
   "statement": "Jesus gathered followers, both men and women.",
   "group": "ministry",
-  "agreement": "majority",
-  "agreement_note": "Amy-Jill Levine says that most scholars agree on this.",
-  "agreement_url": "https://en.wikipedia.org/wiki/Historical_Jesus",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
   "support": [
    {
     "source_id": "mark",
@@ -542,30 +452,17 @@
     "quote": "James and Cephas and John, those who were reputed to be pillars"
    }
   ],
-  "note": "Some scholars ask if \"the Twelve\" was a fixed group.",
-  "footnotes": [
-   {
-    "field": "agreement",
-    "text": "Amy-Jill Levine says that most scholars agree on this.",
-    "url": "https://en.wikipedia.org/wiki/Historical_Jesus",
-    "publisher": "Wikipedia"
-   },
-   {
-    "field": "note",
-    "text": "Some scholars ask if \"the Twelve\" was a fixed group.",
-    "url": "https://en.wikipedia.org/wiki/Historical_Jesus",
-    "publisher": "Wikipedia"
-   }
-  ],
+  "note": null,
+  "footnotes": [],
   "event": "teaching"
  },
  {
   "id": "healer",
   "statement": "People in his time saw Jesus as a healer and exorcist.",
   "group": "ministry",
-  "agreement": "majority",
-  "agreement_note": "There is a scholarly consensus that people saw Jesus as a miracle-worker during his life.",
-  "agreement_url": "https://en.wikipedia.org/wiki/Miracles_of_Jesus",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
   "support": [
    {
     "source_id": "mark",
@@ -616,14 +513,8 @@
     "quote": "they were alive for quite a while, so that some of them lived even to our day"
    }
   ],
-  "note": "His opponents did not deny the reports. They said that the cause was magic or demons. Historians commonly do not judge if a miracle occurred.",
+  "note": "His opponents did not deny the reports. They said that the cause was magic or demons.",
   "footnotes": [
-   {
-    "field": "agreement",
-    "text": "There is a scholarly consensus that people saw Jesus as a miracle-worker during his life.",
-    "url": "https://en.wikipedia.org/wiki/Miracles_of_Jesus",
-    "publisher": "Wikipedia"
-   },
    {
     "field": "note",
     "text": "His opponents did not deny the reports. They said that the cause was magic or demons. Historians commonly do not judge if a miracle occurred.",
@@ -637,9 +528,9 @@
   "id": "temple",
   "statement": "Jesus caused an incident in the Temple in Jerusalem.",
   "group": "death",
-  "agreement": "majority",
-  "agreement_note": "Most scholars agree that it is \"overwhelmingly probable\" that Jesus did something in the Temple.",
-  "agreement_url": "https://en.wikipedia.org/wiki/Cleansing_of_the_Temple",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
   "support": [
    {
     "source_id": "mark",
@@ -668,12 +559,6 @@
   ],
   "note": "Mark puts the incident in the last week. John puts it near the start.",
   "footnotes": [
-   {
-    "field": "agreement",
-    "text": "Most scholars agree that it is \"overwhelmingly probable\" that Jesus did something in the Temple.",
-    "url": "https://en.wikipedia.org/wiki/Cleansing_of_the_Temple",
-    "publisher": "Wikipedia"
-   },
    {
     "field": "note",
     "text": "Mark puts the incident in the last week. John puts it near the start.",
@@ -790,9 +675,9 @@
   "id": "crucifixion",
   "statement": "Jesus was crucified under Pontius Pilate.",
   "group": "death",
-  "agreement": "near_universal",
-  "agreement_note": "The baptism and the crucifixion are the two most certain facts about Jesus.",
-  "agreement_url": "https://en.wikipedia.org/wiki/Crucifixion_of_Jesus",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
   "support": [
    {
     "source_id": "mark",
@@ -864,41 +749,19 @@
     "url": "https://halakhah.com/sanhedrin/sanhedrin_43.html",
     "publisher": "Halakhah.com (Soncino Talmud)",
     "quote": "On the eve of the Passover Yeshu was hanged."
-   },
-   {
-    "source_id": "crossan-revolutionary-biography",
-    "relation": "states",
-    "reference": "Book",
-    "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
-    "publisher": "Wikipedia"
-   },
-   {
-    "source_id": "fredriksen-king-of-the-jews",
-    "relation": "states",
-    "reference": "PBS interview",
-    "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/jesus/arrest.html",
-    "publisher": "PBS Frontline",
-    "quote": "we have to settle firmly on the historical fact that he was crucified and therefore, killed by Rome"
    }
   ],
   "note": null,
-  "footnotes": [
-   {
-    "field": "agreement",
-    "text": "The baptism and the crucifixion are the two most certain facts about Jesus.",
-    "url": "https://en.wikipedia.org/wiki/Crucifixion_of_Jesus",
-    "publisher": "Wikipedia"
-   }
-  ],
+  "footnotes": [],
   "event": "crucifixion"
  },
  {
   "id": "death-date",
   "statement": "Jesus died on a Friday in the spring of 30 or 33 CE.",
   "group": "death",
-  "agreement": "majority",
-  "agreement_note": "Most estimates are from 30 to 33 CE. Rainer Riesner says that most scholars prefer 7 April 30. Others prefer 3 April 33.",
-  "agreement_url": "https://en.wikipedia.org/wiki/Crucifixion_of_Jesus",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
   "support": [
    {
     "source_id": "luke",
@@ -915,24 +778,10 @@
     "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
     "publisher": "Wikisource",
     "quote": "during the reign of Tiberius"
-   },
-   {
-    "source_id": "humphreys-waddington",
-    "relation": "states",
-    "reference": "Nature 306",
-    "url": "https://link.springer.com/article/10.1038/306743a0",
-    "publisher": "Nature",
-    "quote": "3 April AD 33"
    }
   ],
   "note": "Pilate governed from 26 to 36 CE, so the death must be inside those years.",
   "footnotes": [
-   {
-    "field": "agreement",
-    "text": "Most estimates are from 30 to 33 CE. Rainer Riesner says that most scholars prefer 7 April 30. Others prefer 3 April 33.",
-    "url": "https://en.wikipedia.org/wiki/Crucifixion_of_Jesus",
-    "publisher": "Wikipedia"
-   },
    {
     "field": "note",
     "text": "Pilate governed from 26 to 36 CE, so the death must be inside those years.",
@@ -946,9 +795,9 @@
   "id": "burial",
   "statement": "Joseph of Arimathea buried Jesus in a tomb.",
   "group": "death",
-  "agreement": "disputed",
-  "agreement_note": "Dale Allison and James Dunn support a burial. Bart Ehrman and John Dominic Crossan doubt the role of Joseph.",
-  "agreement_url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
   "support": [
    {
     "source_id": "1-corinthians",
@@ -988,34 +837,21 @@
     "reference": "Heel bone from Jerusalem",
     "url": "https://www.foxnews.com/science/how-jesus-died-ancient-crucifixion-victim-offers-new-clues",
     "publisher": "Fox News"
-   },
-   {
-    "source_id": "crossan-revolutionary-biography",
-    "relation": "disputes",
-    "reference": "Book",
-    "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
-    "publisher": "Wikipedia"
    }
   ],
-  "note": "Ehrman doubts that Joseph of Arimathea buried Jesus.",
+  "note": "Paul says only that he was buried. Mark says that Joseph of Arimathea put him in the tomb.",
   "footnotes": [
    {
-    "field": "agreement",
-    "text": "Dale Allison and James Dunn support a burial. Bart Ehrman and John Dominic Crossan doubt the role of Joseph.",
-    "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
-    "publisher": "Wikipedia"
+    "field": "note",
+    "text": "Paul says that he was buried.",
+    "url": "https://www.biblegateway.com/passage/?version=WEB&search=1+Corinthians+15%3A4",
+    "publisher": "Bible Gateway (World English Bible)"
    },
    {
     "field": "note",
-    "text": "Ehrman doubts that Joseph of Arimathea buried Jesus.",
-    "url": "https://en.wikipedia.org/wiki/Burial_of_Jesus",
-    "publisher": "Wikipedia"
-   },
-   {
-    "field": "note",
-    "text": "Josephus says that Jews took down crucified men and buried them before sunset.",
-    "url": "https://en.wikisource.org/wiki/The_War_of_the_Jews/Book_IV",
-    "publisher": "Wikisource"
+    "text": "Mark names Joseph of Arimathea.",
+    "url": "https://www.biblegateway.com/passage/?version=WEB&search=Mark+15%3A43-46",
+    "publisher": "Bible Gateway (World English Bible)"
    }
   ],
   "event": "crucifixion"
@@ -1024,9 +860,9 @@
   "id": "empty-tomb",
   "statement": "Some women found the tomb of Jesus empty.",
   "group": "after",
-  "agreement": "disputed",
-  "agreement_note": "Schröter and Jacobi say that the empty tomb has wide support among New Testament scholars. Bart Ehrman rejects it.",
-  "agreement_url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
   "support": [
    {
     "source_id": "mark",
@@ -1067,44 +903,10 @@
     "url": "https://www.newadvent.org/fathers/01287.htm",
     "publisher": "New Advent",
     "quote": "his disciples stole him by night from the tomb"
-   },
-   {
-    "source_id": "habermas-survey",
-    "relation": "states",
-    "reference": "Survey, 2005",
-    "url": "https://www.garyhabermas.com/articles/J_Study_Historical_Jesus_3-2_2005/J_Study_Historical_Jesus_3-2_2005.htm",
-    "publisher": "Gary Habermas"
-   },
-   {
-    "source_id": "wright-resurrection",
-    "relation": "states",
-    "reference": "Book",
-    "url": "https://en.wikipedia.org/wiki/Empty_tomb",
-    "publisher": "Wikipedia"
-   },
-   {
-    "source_id": "allison-resurrection",
-    "relation": "states",
-    "reference": "Book",
-    "url": "https://en.wikipedia.org/wiki/Empty_tomb",
-    "publisher": "Wikipedia"
-   },
-   {
-    "source_id": "ludemann-resurrection",
-    "relation": "disputes",
-    "reference": "Book",
-    "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
-    "publisher": "Wikipedia"
    }
   ],
   "note": "The story that the disciples stole the body agrees that the tomb was empty, but we have it only from Christian writers.",
   "footnotes": [
-   {
-    "field": "agreement",
-    "text": "Schröter and Jacobi say that the empty tomb has wide support among New Testament scholars. Bart Ehrman rejects it.",
-    "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
-    "publisher": "Wikipedia"
-   },
    {
     "field": "note",
     "text": "The story that the disciples stole the body agrees that the tomb was empty, but we have it only from Christian writers.",
@@ -1124,9 +926,9 @@
   "id": "appearances",
   "statement": "Followers of Jesus believed that they saw him alive after his death.",
   "group": "after",
-  "agreement": "majority",
-  "agreement_note": "The view that the disciples were convinced that they saw Jesus has wide support among scholars. They disagree on the cause.",
-  "agreement_url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
   "support": [
    {
     "source_id": "1-corinthians",
@@ -1161,21 +963,6 @@
     "quote": "They came and took hold of his feet, and worshiped him."
    },
    {
-    "source_id": "sanders-historical-figure",
-    "relation": "states",
-    "reference": "Epilogue",
-    "url": "https://www.christianitytoday.com/ct/2020/april-web-only/justin-bass-bedrock-christianity-resurrection-appearances.html",
-    "publisher": "Christianity Today",
-    "quote": "What the reality was that gave rise to the experiences I do not know."
-   },
-   {
-    "source_id": "ludemann-resurrection",
-    "relation": "states",
-    "reference": "Book",
-    "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
-    "publisher": "Wikipedia"
-   },
-   {
     "source_id": "celsus",
     "relation": "disputes",
     "reference": "Against Celsus 2.55",
@@ -1184,19 +971,13 @@
     "quote": "A half-frantic woman, as you state"
    }
   ],
-  "note": "It is widely accepted that the list in 1 Corinthians 15 is older than the letter.",
+  "note": "Paul says that he received this list from others before he passed it on.",
   "footnotes": [
    {
-    "field": "agreement",
-    "text": "The view that the disciples were convinced that they saw Jesus has wide support among scholars. They disagree on the cause.",
-    "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
-    "publisher": "Wikipedia"
-   },
-   {
     "field": "note",
-    "text": "It is widely accepted that the list in 1 Corinthians 15 is older than the letter.",
-    "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
-    "publisher": "Wikipedia"
+    "text": "Paul passes on what he received.",
+    "url": "https://www.biblegateway.com/passage/?version=WEB&search=1+Corinthians+15%3A3",
+    "publisher": "Bible Gateway (World English Bible)"
    }
   ],
   "event": "resurrection"
@@ -1205,9 +986,9 @@
   "id": "resurrection",
   "statement": "God raised Jesus from the dead.",
   "group": "after",
-  "agreement": "disputed",
-  "agreement_note": "The New Testament writers state this as fact. N. T. Wright argues that history supports it. Gerd Lüdemann explains the appearances as visions in the mind.",
-  "agreement_url": "https://en.wikipedia.org/wiki/Empty_tomb",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
   "support": [
    {
     "source_id": "1-corinthians",
@@ -1250,20 +1031,6 @@
     "quote": "after His resurrection also He was still possessed of flesh"
    },
    {
-    "source_id": "wright-resurrection",
-    "relation": "states",
-    "reference": "Book",
-    "url": "https://en.wikipedia.org/wiki/Empty_tomb",
-    "publisher": "Wikipedia"
-   },
-   {
-    "source_id": "ludemann-resurrection",
-    "relation": "disputes",
-    "reference": "Book",
-    "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
-    "publisher": "Wikipedia"
-   },
-   {
     "source_id": "celsus",
     "relation": "disputes",
     "reference": "Against Celsus 2.55",
@@ -1280,19 +1047,13 @@
     "quote": "was raised again by God from the dead"
    }
   ],
-  "note": "E. P. Sanders accepts that the experiences occurred, and says that he does not know what caused them.",
+  "note": "Paul says that most of the 500 people who saw Jesus were still alive when he wrote.",
   "footnotes": [
    {
-    "field": "agreement",
-    "text": "The New Testament writers state this as fact. N. T. Wright argues that history supports it. Gerd Lüdemann explains the appearances as visions in the mind.",
-    "url": "https://en.wikipedia.org/wiki/Empty_tomb",
-    "publisher": "Wikipedia"
-   },
-   {
     "field": "note",
-    "text": "E. P. Sanders accepts that the experiences occurred, and says that he does not know what caused them.",
-    "url": "https://www.christianitytoday.com/ct/2020/april-web-only/justin-bass-bedrock-christianity-resurrection-appearances.html",
-    "publisher": "Christianity Today"
+    "text": "Paul writes about more than five hundred people.",
+    "url": "https://www.biblegateway.com/passage/?version=WEB&search=1+Corinthians+15%3A6",
+    "publisher": "Bible Gateway (World English Bible)"
    }
   ],
   "event": "resurrection"
@@ -1404,9 +1165,9 @@
   "id": "rome-64",
   "statement": "There were Christians in Rome by 64 CE, and Nero punished them.",
   "group": "after",
-  "agreement": "majority",
-  "agreement_note": "Scholars agree that the passage in Tacitus is genuine.",
-  "agreement_url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
   "support": [
    {
     "source_id": "tacitus-annals",
@@ -1435,12 +1196,6 @@
   ],
   "note": "The great fire began on 18-19 July 64 CE.",
   "footnotes": [
-   {
-    "field": "agreement",
-    "text": "Scholars agree that the passage in Tacitus is genuine.",
-    "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
-    "publisher": "Wikipedia"
-   },
    {
     "field": "note",
     "text": "The great fire began on 18-19 July 64 CE.",
@@ -1651,7 +1406,7 @@
     "quote": "Jesus came into Galilee"
    }
   ],
-  "note": "Most scholars use Luke 3:1, the fifteenth year of Tiberius, to get about 27 to 29 CE.",
+  "note": "Luke puts the start in the fifteenth year of Tiberius. This gives about 27 to 29 CE.",
   "footnotes": [
    {
     "field": "note",

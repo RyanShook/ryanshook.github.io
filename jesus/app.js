@@ -7,11 +7,10 @@ const CAT = {
   roman:           { label: 'Greek and Roman', trad: 'roman' },
   manuscript:      { label: 'Manuscript', trad: 'physical' },
   archaeology:     { label: 'Archaeology', trad: 'physical' },
-  scholarship:     { label: 'Modern scholarship', trad: 'physical' },
 };
-const TRAD = { christian: 'Christian', jewish: 'Jewish', roman: 'Greek and Roman', physical: 'Objects and studies' };
+const TRAD = { christian: 'Christian', jewish: 'Jewish', roman: 'Greek and Roman', physical: 'Objects and copies' };
 const RGB = { christian: [1, .37, .17], jewish: [.24, .56, .95], roman: [0, .70, .56] };
-const TYPE = { new_testament: 'New Testament', early_christian: 'Early Christian writer', jewish: 'Jewish writer', roman: 'Greek or Roman writer', manuscript: 'Manuscript', archaeology: 'Object or place', scholarship: 'Modern scholar' };
+const TYPE = { new_testament: 'New Testament', early_christian: 'Early Christian writer', jewish: 'Jewish writer', roman: 'Greek or Roman writer', manuscript: 'Manuscript', archaeology: 'Object or place' };
 // The main statement of each event comes first and is open
 const EVENTS = {
   birth: ['birth-date', 'nazareth', 'bethlehem', 'david', 'virgin-conception'],
@@ -20,9 +19,9 @@ const EVENTS = {
   crucifixion: ['crucifixion', 'death-date', 'temple', 'last-supper', 'jewish-leaders', 'burial'],
   resurrection: ['appearances', 'empty-tomb', 'resurrection', 'worship', 'james-death', 'rome-64'],
 };
-const NOTES = { top: 'Opening', birth: 'His birth', baptism: 'His baptism', teaching: 'His teaching', crucifixion: 'His crucifixion', resurrection: 'The resurrection', writers: 'The writers and the copies', 'timeline-section': 'The full timeline', close: 'How close the writers were', outside: 'Writers who were not followers', matches: 'The Bible and other evidence', scholars: 'What scholars say', objections: 'Objections', map: 'Places', copies: 'When the evidence was found', library: 'All sources' };
+const NOTES = { top: 'Opening', birth: 'His birth', baptism: 'His baptism', teaching: 'His teaching', crucifixion: 'His crucifixion', resurrection: 'The resurrection', writers: 'The writers and the copies', 'timeline-section': 'The full timeline', close: 'How close the writers were', outside: 'Writers who were not followers', matches: 'The Bible and other evidence', objections: 'Objections', map: 'Places', copies: 'When the evidence was found', library: 'All sources' };
 const DEATH = [30, 33];
-const LEVEL = { met_jesus: 'The writer met Jesus', met_apostles: 'The text says that the writer met or heard people who knew Jesus', tradition: 'Early tradition or scholars link the writer to an apostle', knew_their_students: 'The writer knew someone who knew the apostles', unknown: 'We do not know if the writer met an apostle' };
+const LEVEL = { met_jesus: 'The writer met Jesus', met_apostles: 'The text says that the writer met or heard people who knew Jesus', tradition: 'A later writer, or a clue in the text, links the writer to an apostle', knew_their_students: 'The writer knew someone who knew the apostles', unknown: 'We do not know if the writer met an apostle' };
 // Links from one person to the next. The last item is a text. A tradition link comes from a later writer.
 const CHAINS = [
   { id: 'galatians', people: ['Jesus', 'Peter and James', 'Paul'], text: 'His letters', how: 'Paul says that he met Peter and James.' },
@@ -43,12 +42,13 @@ const FIXED = {
   star:     { text: 'Matthew 2:1-2, World English Bible.', url: BG + 'Matthew+2%3A1-2', publisher: 'Bible Gateway' },
   ministry: { text: 'Scholars estimate that he began to preach in about AD 27 to 29.', url: W + 'Chronology_of_Jesus', publisher: 'Wikipedia, Chronology of Jesus' },
   mark19:   { text: 'Mark 1:9, World English Bible.', url: BG + 'Mark+1%3A9', publisher: 'Bible Gateway' },
-  assent:   { text: 'The baptism by John and the crucifixion under Pilate have almost universal assent among scholars.', url: W + 'Historicity_of_Jesus', publisher: 'Wikipedia, Historicity of Jesus' },
+  johnbap:  { text: 'Josephus, Antiquities 18.116-119, translated by William Whiston.', url: 'https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII', publisher: 'Wikisource' },
   death:    { text: 'Scholars give a range of AD 30 to 36. Methods that use astronomy point to AD 30 or AD 33.', url: W + 'Chronology_of_Jesus', publisher: 'Wikipedia, Chronology of Jesus' },
   tacitus:  { text: 'Tacitus, Annals 15.44, translated by Church and Brodribb.', url: 'https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15', publisher: 'Wikisource' },
   cor:      { text: '1 Corinthians 15:3-8, World English Bible.', url: BG + '1+Corinthians+15%3A3-8', publisher: 'Bible Gateway' },
   cordate:  { text: 'Estimated at AD 50 to 60.', url: 'https://www.earlychristianwritings.com/1corinthians.html', publisher: 'Early Christian Writings' },
-  levine:   { text: 'Amy-Jill Levine says that most scholars agree that Jesus gathered followers and taught in parables.', url: W + 'Historical_Jesus', publisher: 'Wikipedia, Historical Jesus' },
+  mark4:    { text: 'Mark 4:1-2, World English Bible.', url: BG + 'Mark+4%3A1-2', publisher: 'Bible Gateway' },
+  cor1:     { text: '1 Corinthians 1:23, World English Bible.', url: BG + '1+Corinthians+1%3A23', publisher: 'Bible Gateway' },
   lost:     { text: 'The original manuscripts of the New Testament books are not known to have survived.', url: W + 'Biblical_manuscript', publisher: 'Wikipedia, Biblical manuscript' },
   hand:     { text: 'Brent Nongbri says that handwriting alone cannot give a precise date. This is why each copy has a range of years.', url: 'https://www.cambridge.org/core/journals/new-testament-studies/article/palaeography-precision-and-publicity-further-thoughts-on-pryliii457-p52/1D4E56BF0E9D4DDDA313D0C2754E2F28', publisher: 'Cambridge University Press, New Testament Studies' },
   relief:   { text: 'Land height from the Terrain Tiles data set: Mapzen; SRTM and GMTED2010 courtesy of the U.S. Geological Survey; ETOPO1 from the U.S. National Oceanic and Atmospheric Administration; EU-DEM produced using Copernicus data and information funded by the European Union. The height is drawn larger than it is so that you can see it.', url: 'https://registry.opendata.aws/terrain-tiles/', publisher: 'Registry of Open Data on AWS, Terrain Tiles' },
@@ -174,7 +174,7 @@ const N = rows => rows.reduce((s, m) => s + m.papyri + m.majuscules + m.minuscul
 const era = (v, k) => typeof v === 'string' ? (/quote|url|^id$|_id$/.test(k) ? v : v.replace(/(\d+s?(?:(?:-| to | or |\/)\d+)*) CE\b/g, 'AD $1').replace(/\bBCE\b/g, 'BC')) : Array.isArray(v) ? v.map(x => era(x, k)) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([a, b]) => [a, era(b, a)])) : v;
 
 /* ---------- page ---------- */
-function start({ sources, claims, events, places, manuscripts, map, sayings, objections, matches, scholars, sections, key_facts }) {
+function start({ sources, claims, events, places, manuscripts, map, sayings, objections, matches, sections, key_facts }) {
   sources = sources.filter(s => CAT[s.category]);
   // A value with no source is not shown.
   for (const s of sources) {
@@ -182,7 +182,6 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
     if (!quoteNotes(s).length) s.quote = null;
     if (!saysNotes(s).length) s.summary = null;
     if (s.earliest_manuscript && !copyNotes(s).length) s.earliest_manuscript = null;
-    if (s.scholar_view && !cite(s, 'scholar_view').length) s.scholar_view = null;
     s.disputes = (s.disputes || []).filter(d => safe(d.url));
   }
   const byId = new Map(sources.map(s => [s.id, s]));
@@ -231,7 +230,7 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
     const about = sections.find(x => x.id === name), found = matches.filter(m => m.event === name);
     const line = (k, field) => about && about[field] && cite(about, field).length ? [h('dt', {}, k), h('dd', {}, about[field], sup(cite(about, field)))] : [];
     $(name).firstElementChild.append(h('div', { class: 'evidence' },
-      h('dl', { class: 'sum' }, line('Outside the Bible', 'outside_evidence'), line('How we know the date', 'date_reason'), line('What we cannot show', 'limit')),
+      h('dl', { class: 'sum' }, line('Outside the Bible', 'outside_evidence'), line('How we know the date', 'date_reason')),
       own.map((c, i) => statement(c, i === 0)),
       found.length > 0 && fold(`found-${name}`, 'Names, places and events that we can check', h('span', { class: 'agree' }, `${found.length} ${found.length === 1 ? 'comparison' : 'comparisons'}`),
         found.map(m => h('div', { class: 'q' }, h('p', {}, h('strong', {}, `${m.bible_ref}: `), quoted(m.bible_quote || m.bible), sup(matchNotes(m))), h('p', { class: 'found' }, verdict(m), m.outside, sup(foundNotes(m))), h('small', {}, matchFrom(m)))), false),
@@ -322,16 +321,6 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
     h('p', {}, m.bible, sup(matchNotes(m)), h('small', {}, `${m.bible_ref}${m.bible_quote ? `: ${quoted(m.bible_quote)}` : ''}`)),
     h('p', {}, verdict(m), m.outside, sup(foundNotes(m)), h('small', {}, matchFrom(m))))));
 
-  /* what scholars of different beliefs say */
-  begin('scholars');
-  scholars = scholars.filter(x => ['belief', 'view'].every(f => cite(x, f).length));
-  $('scholars').hidden = !scholars.length;
-  const panel = yes => { const list = scholars.filter(x => x.says_jesus_lived === yes); return h('div', { class: yes ? 'yes' : 'no' }, h('h3', {}, yes ? 'They say that Jesus lived' : 'They say that he did not'),
-    h('ul', {}, list.map(x => h('li', {}, h('strong', {}, byId.has(x.source_id) ? h('button', { type: 'button', on: () => open(x.source_id) }, x.name) : x.name), h('small', {}, x.belief, sup(cite(x, 'belief').slice(0, 1))), h('p', {}, x.view, sup(cite(x, 'view'))))))); };
-  const lived = [objections.find(o => o.id === 'myth'), claimAt.get('existence')].filter(Boolean).flatMap((x, i) => cite(x, i ? 'agreement' : 'answer').slice(0, 1));
-  $('scholar-agree').replaceChildren(...(lived.length ? [h('p', {}, 'No. Almost all scholars of the period agree that Jesus lived.', sup(lived))] : []));
-  $('scholar-list').replaceChildren(panel(true), panel(false));
-
   /* objections */
   begin('objections');
   objections = objections.filter(o => o.footnotes?.some(f => safe(f.url)));
@@ -384,7 +373,6 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
       h('h2', { id: 'dlg-title' }, s.title), h('p', { class: 'by' }, s.author || 'Author unknown'),
       s.quote && h('blockquote', {}, quoted(s.quote), sup(quoteNotes(s))),
       s.summary && h('p', {}, s.summary, sup(saysNotes(s))),
-      s.scholar_view && block('What scholars conclude', h('p', {}, s.scholar_view, sup(cite(s, 'scholar_view')))),
       h('dl', {}, row('Reference', s.reference, quoteNotes(s)), row('Written', range(s.date_start, s.date_end) + (s.date_note ? `. ${s.date_note}` : ''), dateNotes(s)),
         row('Type', CAT[s.category].label), row('Language', s.language, saysNotes(s)), row('Translation', s.translation, quoteNotes(s)),
         row('Link to Jesus', s.link && linkNotes(s).length && `${s.link.how}${s.link.certainty ? ` (${s.link.certainty})` : ''}`, linkNotes(s)),
@@ -472,7 +460,7 @@ function drawMap(places, shapes, byId) {
 }
 
 const load = f => fetch(`data/${f}.json`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
-const FILES = ['sources', 'claims', 'events', 'places', 'manuscripts', 'map', 'sayings', 'objections', 'matches', 'scholars', 'sections', 'key_facts'];
+const FILES = ['sources', 'claims', 'events', 'places', 'manuscripts', 'map', 'sayings', 'objections', 'matches', 'sections', 'key_facts'];
 Promise.all(FILES.map(load))
   .then(data => start(Object.fromEntries(FILES.map((f, i) => [f, f === 'map' ? data[i] : era(data[i], f)]))))
   .catch(e => { console.error(e); $('stage').classList.add('flat'); $('timeline').replaceChildren(h('p', { class: 'fail' }, 'The source data did not load. Reload the page to try again.')); });

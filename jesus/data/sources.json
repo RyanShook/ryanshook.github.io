@@ -22,7 +22,6 @@
   "featured": false,
   "url": "https://www.biblegateway.com/passage/?search=1+Thessalonians+2%3A14-15&version=WEB",
   "summary": "Paul says that Jesus was killed, that God raised him from the dead, and that believers wait for him.",
-  "scholar_view": "Scholars agree that Paul wrote this letter. It is usually dated to about 50 or 51 CE.",
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Papyrus 46",
@@ -58,12 +57,6 @@
     "text": "Text: 1 Thessalonians 2:14-15",
     "url": "https://www.biblegateway.com/passage/?search=1+Thessalonians+2%3A14-15&version=WEB",
     "publisher": "Bible Gateway (World English Bible)"
-   },
-   {
-    "field": "scholar_view",
-    "text": "Scholars agree that Paul wrote this letter. It is usually dated to about 50 or 51 CE.",
-    "url": "https://www.earlychristianwritings.com/1thessalonians.html",
-    "publisher": "Early Christian Writings"
    },
    {
     "field": "dispute",
@@ -136,7 +129,6 @@
   "featured": true,
   "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
   "summary": "Paul says that he stayed with Peter for fifteen days and met James, the brother of the Lord.",
-  "scholar_view": "Paul was in contact with people who knew Jesus within a few years of the crucifixion.",
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Papyrus 46",
@@ -167,12 +159,6 @@
     "text": "Text: Galatians 1:18-19",
     "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
     "publisher": "Bible Gateway (World English Bible)"
-   },
-   {
-    "field": "scholar_view",
-    "text": "Paul was in contact with people who knew Jesus within a few years of the crucifixion.",
-    "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
-    "publisher": "Wikipedia"
    },
    {
     "field": "earliest_manuscript",
@@ -239,7 +225,6 @@
   "featured": true,
   "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A3-8&version=WEB",
   "summary": "Paul repeats a tradition that he received: Christ died, was buried, was raised, and appeared to named people and groups. Paul adds himself to the list.",
-  "scholar_view": "Many scholars think that this tradition is older than the letter and began in the first years after the crucifixion.",
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Papyrus 46",
@@ -270,12 +255,6 @@
     "text": "Text: 1 Corinthians 15:3-8",
     "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A3-8&version=WEB",
     "publisher": "Bible Gateway (World English Bible)"
-   },
-   {
-    "field": "scholar_view",
-    "text": "Many scholars think that this tradition is older than the letter and began in the first years after the crucifixion.",
-    "url": "https://en.wikipedia.org/wiki/Empty_tomb",
-    "publisher": "Wikipedia"
    },
    {
     "field": "earliest_manuscript",
@@ -342,7 +321,6 @@
   "featured": false,
   "url": "https://www.biblegateway.com/passage/?search=Romans+1%3A3-4&version=WEB",
   "summary": "Paul says that Jesus was a descendant of David and was declared Son of God by the resurrection.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Papyrus 46",
@@ -439,7 +417,6 @@
   "featured": false,
   "url": "https://www.biblegateway.com/passage/?search=Philippians+2%3A6-8&version=WEB",
   "summary": "A poetic passage says that Jesus existed in the form of God, became human, and died on a cross.",
-  "scholar_view": "Bart Ehrman suggests that this passage is an early Christian poem that is older than the letter.",
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Papyrus 46",
@@ -470,12 +447,6 @@
     "text": "Text: Philippians 2:6-8",
     "url": "https://www.biblegateway.com/passage/?search=Philippians+2%3A6-8&version=WEB",
     "publisher": "Bible Gateway (World English Bible)"
-   },
-   {
-    "field": "scholar_view",
-    "text": "Bart Ehrman suggests that this passage is an early Christian poem that is older than the letter.",
-    "url": "https://en.wikipedia.org/wiki/Epistle_to_the_Philippians",
-    "publisher": "Wikipedia"
    },
    {
     "field": "earliest_manuscript",
@@ -542,7 +513,6 @@
   "featured": false,
   "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A43-46&version=WEB",
   "summary": "The shortest gospel. It tells of the baptism, teaching, healings, temple incident, crucifixion, burial and empty tomb.",
-  "scholar_view": "The author is not known with certainty. Marilyn Mellowes says that we will never know the real identity of the writer.",
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Papyrus 137",
@@ -581,12 +551,6 @@
     "publisher": "Bible Gateway (World English Bible)"
    },
    {
-    "field": "scholar_view",
-    "text": "The author is not known with certainty. Marilyn Mellowes says that we will never know the real identity of the writer.",
-    "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/story/mmfour.html",
-    "publisher": "PBS Frontline (Marilyn Mellowes)"
-   },
-   {
     "field": "earliest_manuscript",
     "text": "Papyrus 137: date",
     "url": "https://en.wikipedia.org/wiki/Papyrus_137",
@@ -623,7 +587,7 @@
   "category": "new_testament",
   "date_start": 80,
   "date_end": 100,
-  "date_note": "Estimated at 80 to 100 CE. N. T. Wright and John Wenham argue for an earlier date.",
+  "date_note": "Estimated at 80 to 100 CE. Some prefer an earlier date.",
   "date_url": "https://www.earlychristianwritings.com/matthew.html",
   "gap_years": [
    50,
@@ -638,7 +602,6 @@
   "featured": false,
   "url": "https://www.biblegateway.com/passage/?search=Matthew+28%3A11-15&version=WEB",
   "summary": "It tells of the birth in Bethlehem, the teaching of Jesus, his death and his resurrection. It also reports a rival story that the disciples stole the body.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Papyrus 104",
@@ -652,7 +615,7 @@
   },
   "disputes": [
    {
-    "text": "N. T. Wright and John Wenham argue for a date in the 40s or 50s.",
+    "text": "Some date it to the 40s or 50s.",
     "url": "https://en.wikipedia.org/wiki/Gospel_of_Matthew"
    }
   ],
@@ -739,7 +702,6 @@
   "featured": false,
   "url": "https://www.biblegateway.com/passage/?search=Luke+3%3A1-3&version=WEB",
   "summary": "The author says that the account comes from eyewitness reports. It links the story of Jesus to named rulers.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Papyrus 4",
@@ -840,7 +802,6 @@
   "featured": false,
   "url": "https://www.biblegateway.com/passage/?search=Acts+2%3A32&version=WEB",
   "summary": "It tells of the first followers after the death of Jesus. Their speeches say that he was killed and that God raised him.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Papyrus 29",
@@ -936,7 +897,6 @@
   "featured": false,
   "url": "https://www.biblegateway.com/passage/?search=John+19%3A19&version=WEB",
   "summary": "It gives a different order and style from the other gospels, and it names places in Jerusalem such as Bethesda and Siloam.",
-  "scholar_view": "There is no agreement on who the beloved disciple was. Many scholars still accept the tradition that John the apostle wrote it.",
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Papyrus 52",
@@ -973,12 +933,6 @@
     "text": "Text: John 19:19",
     "url": "https://www.biblegateway.com/passage/?search=John+19%3A19&version=WEB",
     "publisher": "Bible Gateway (World English Bible)"
-   },
-   {
-    "field": "scholar_view",
-    "text": "There is no agreement on who the beloved disciple was. Many scholars still accept the tradition that John the apostle wrote it.",
-    "url": "https://en.wikipedia.org/wiki/Gospel_of_John",
-    "publisher": "Wikipedia"
    },
    {
     "field": "earliest_manuscript",
@@ -1038,7 +992,6 @@
   "featured": false,
   "url": "https://www.biblegateway.com/passage/?search=Hebrews+5%3A7&version=WEB",
   "summary": "The author says that Jesus came from the tribe of Judah and prayed with tears before his death.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Papyrus 46",
@@ -1129,7 +1082,6 @@
   "featured": false,
   "url": "https://www.biblegateway.com/passage/?search=1+Peter+2%3A21-24&version=WEB",
   "summary": "The letter describes the suffering of Jesus as an example to follow.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Papyrus 72",
@@ -1143,7 +1095,7 @@
   },
   "disputes": [
    {
-    "text": "Bart Ehrman and others reject Peter as the author. Other scholars accept him.",
+    "text": "Many people doubt that Peter wrote it. Others accept him.",
     "url": "https://en.wikipedia.org/wiki/First_Epistle_of_Peter"
    }
   ],
@@ -1231,7 +1183,6 @@
   "featured": false,
   "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A13&version=WEB",
   "summary": "The letter names Pontius Pilate as the governor before whom Jesus gave testimony.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Papyrus 133",
@@ -1317,7 +1268,6 @@
   "featured": false,
   "url": "https://www.newadvent.org/fathers/1010.htm",
   "summary": "The letter says that the apostles preached because the resurrection made them sure. It also mentions the deaths of Peter and Paul.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Codex Alexandrinus",
@@ -1426,7 +1376,6 @@
   "featured": false,
   "url": "https://www.newadvent.org/fathers/0714.htm",
   "summary": "An early church manual. It gives prayers for the shared meal and calls Jesus the servant of God.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -1496,7 +1445,6 @@
   "featured": false,
   "url": "https://www.newadvent.org/fathers/0106.htm",
   "summary": "Ignatius says that Jesus was a descendant of David, was the son of Mary, was crucified under Pilate, and was raised.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -1572,7 +1520,6 @@
   "featured": false,
   "url": "https://www.newadvent.org/fathers/0109.htm",
   "summary": "Ignatius says that Jesus was born of a virgin, was baptized by John, and was nailed to the cross.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Berlin papyrus fragment",
@@ -1669,7 +1616,6 @@
   "featured": false,
   "url": "https://www.newadvent.org/fathers/250103.htm",
   "summary": "Papias says that Mark wrote down what Peter taught, and that Matthew collected the sayings of Jesus.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -1745,7 +1691,6 @@
   "featured": false,
   "url": "https://www.newadvent.org/fathers/250104.htm",
   "summary": "Quadratus says that some people whom Jesus healed or raised lived into his own time.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -1815,7 +1760,6 @@
   "featured": false,
   "url": "https://www.newadvent.org/fathers/0126.htm",
   "summary": "Justin says that Jesus healed the sick, and he points his readers to a record made under Pilate.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Parisinus graecus 450",
@@ -1890,7 +1834,6 @@
   "featured": false,
   "url": "https://www.newadvent.org/fathers/01287.htm",
   "summary": "Justin reports what he says Jewish opponents taught: that the disciples stole the body and deceived people.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Parisinus graecus 450",
@@ -1965,7 +1908,6 @@
   "featured": false,
   "url": "https://www.newadvent.org/fathers/0103301.htm",
   "summary": "Irenaeus names Matthew, Mark, Luke and John as the authors of the four gospels.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Papyrus Oxyrhynchus 405",
@@ -2046,7 +1988,6 @@
   "featured": false,
   "url": "https://www.earlychristianwritings.com/text/thomas-lambdin.html",
   "summary": "A list of sayings of Jesus with no story of his life or death. Some sayings match the New Testament gospels.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Papyrus Oxyrhynchus 1",
@@ -2131,7 +2072,6 @@
   "featured": false,
   "url": "https://www.newadvent.org/fathers/1001.htm",
   "summary": "An account of the trial, crucifixion and resurrection. It describes soldiers at the tomb who see the resurrection.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Akhmim codex",
@@ -2141,7 +2081,7 @@
   },
   "disputes": [
    {
-    "text": "John Dominic Crossan thinks that it contains an older story of the crucifixion. Craig Evans thinks that it is a second-century reply to critics.",
+    "text": "It is not certain if it contains an older story of the crucifixion.",
     "url": "https://en.wikipedia.org/wiki/Gospel_of_Peter"
    }
   ],
@@ -2217,7 +2157,6 @@
   "featured": false,
   "url": "https://www.earlychristianwritings.com/text/egerton.html",
   "summary": "A small part of an unknown gospel. Jesus heals a leper and answers a question about payments to kings.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Egerton Papyrus 2",
@@ -2292,7 +2231,6 @@
   "featured": false,
   "url": "https://www.newadvent.org/fathers/250102.htm",
   "summary": "Hegesippus tells how James, the brother of Jesus, was killed in Jerusalem.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -2356,7 +2294,6 @@
   "featured": true,
   "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
   "summary": "The surviving text says that Jesus was a teacher, did wonderful works, was condemned to the cross by Pilate, and appeared alive on the third day. It also says that he was the Christ.",
-  "scholar_view": "The main view is that Josephus wrote something short about Jesus and that a Christian changed it later.",
   "status": "disputed",
   "earliest_manuscript": {
    "name": "Ambrosianus 370 (F 128)",
@@ -2370,15 +2307,11 @@
   },
   "disputes": [
    {
-    "text": "Louis Feldman counted 52 scholars from 1937 to 1980: 4 accepted all of it, 6 accepted most of it, 29 found added words, and 13 rejected all of it.",
-    "url": "https://earlychristianwritings.com/testimonium.html"
-   },
-   {
     "text": "Origen, who wrote before Eusebius, says that Josephus \"did not believe in Jesus as the Christ\". This does not agree with the text that we have.",
     "url": "https://earlychristianwritings.com/testimonium.html"
    },
    {
-    "text": "T. C. Schmidt (2025) argues that Josephus wrote all of it.",
+    "text": "A few people think that Josephus wrote all of it.",
     "url": "https://hrcak.srce.hr/file/501953"
    }
   ],
@@ -2418,12 +2351,6 @@
     "text": "The oldest Greek copy is from the eleventh century.",
     "url": "https://earlychristianwritings.com/testimonium.html",
     "publisher": "Early Christian Writings (Peter Kirby)"
-   },
-   {
-    "field": "scholar_view",
-    "text": "The main view is that Josephus wrote something short about Jesus and that a Christian changed it later.",
-    "url": "https://hrcak.srce.hr/file/501953",
-    "publisher": "Hrčak open-access journal (review of T. C. Schmidt)"
    },
    {
     "field": "dispute",
@@ -2492,7 +2419,6 @@
   "featured": true,
   "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
   "summary": "Josephus says that the high priest Ananus had James, the brother of Jesus who was called Christ, stoned.",
-  "scholar_view": "Simon Gathercole says that this passage \"is not suspicious\". Most scholars accept it.",
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Ambrosianus 370 (F 128)",
@@ -2506,12 +2432,8 @@
   },
   "disputes": [
    {
-    "text": "Richard Carrier argues that the words \"who was called Christ\" came from a note in the margin.",
+    "text": "A few people think that the words \"who was called Christ\" came from a note in the margin.",
     "url": "https://en.wikipedia.org/wiki/Christ_myth_theory"
-   },
-   {
-    "text": "Peter Kirby is inclined to reject both passages in Josephus.",
-    "url": "https://earlychristianwritings.com/testimonium.html"
    }
   ],
   "footnotes": [
@@ -2532,12 +2454,6 @@
     "text": "Text: Antiquities 20.200",
     "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
     "publisher": "Wikisource"
-   },
-   {
-    "field": "scholar_view",
-    "text": "Simon Gathercole says that this passage \"is not suspicious\". Most scholars accept it.",
-    "url": "https://www.theguardian.com/world/2017/apr/14/what-is-the-historical-evidence-that-jesus-christ-lived-and-died",
-    "publisher": "The Guardian (Simon Gathercole, Cambridge)"
    },
    {
     "field": "dispute",
@@ -2568,12 +2484,6 @@
     "text": "Josephus gives a report about a high priest, not about Christian belief. A Christian source is not needed to explain it. This is our reading.",
     "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
     "publisher": "Wikisource"
-   },
-   {
-    "field": "scholar_view",
-    "text": "Van Voorst says that most scholars accept it.",
-    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
-    "publisher": "Wikipedia"
    }
   ],
   "viewpoint": "neutral",
@@ -2618,7 +2528,6 @@
   "featured": false,
   "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
   "summary": "Josephus says that John the Baptist preached to crowds and that Herod Antipas killed him. It does not name Jesus.",
-  "scholar_view": "Most scholars accept this passage as genuine.",
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Ambrosianus 370 (F 128)",
@@ -2649,12 +2558,6 @@
     "text": "Text: Antiquities 18.116-119",
     "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
     "publisher": "Wikisource"
-   },
-   {
-    "field": "scholar_view",
-    "text": "Most scholars accept this passage as genuine.",
-    "url": "https://en.wikipedia.org/wiki/Baptism_of_Jesus",
-    "publisher": "Wikipedia"
    },
    {
     "field": "earliest_manuscript",
@@ -2702,7 +2605,7 @@
   "category": "jewish",
   "date_start": 200,
   "date_end": 400,
-  "date_note": "Peter Schäfer places the Talmud passages about Jesus in the third and fourth centuries CE.",
+  "date_note": "The Talmud passages about Jesus are dated to the third and fourth centuries CE.",
   "date_url": "https://en.wikipedia.org/wiki/Jesus_in_the_Talmud",
   "gap_years": [
    170,
@@ -2717,7 +2620,6 @@
   "featured": false,
   "url": "https://halakhah.com/sanhedrin/sanhedrin_43.html",
   "summary": "The passage says that Yeshu was executed on the eve of Passover for sorcery and for leading Israel astray.",
-  "scholar_view": null,
   "status": "disputed",
   "earliest_manuscript": null,
   "disputes": [
@@ -2760,7 +2662,7 @@
   ],
   "viewpoint": "opponent",
   "independence": "possibly repeats Christians",
-  "independence_note": "Peter Kirby thinks that the passage is an answer to the Christian story.",
+  "independence_note": "The passage may be an answer to the Christian story.",
   "link": {
    "level": "outside",
    "person": null,
@@ -2797,7 +2699,6 @@
   "featured": false,
   "url": "http://www.earlyjewishwritings.com/text/philo/book40.html",
   "summary": "Philo describes Pilate as a harsh governor of Judaea. The text does not mention Jesus.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -2875,7 +2776,6 @@
   "featured": true,
   "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
   "summary": "Tacitus says that Pilate executed Christus under Tiberius, and that Nero punished Christians in Rome after the great fire.",
-  "scholar_view": "Scholars agree that the passage is genuine and useful as an independent Roman source.",
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Second Medicean manuscript",
@@ -2889,11 +2789,11 @@
   },
   "disputes": [
    {
-    "text": "Robert Van Voorst thinks that Tacitus most likely learned this from Christians, directly or indirectly.",
+    "text": "Tacitus may have learned this from Christians, directly or indirectly.",
     "url": "https://www.earlychristianwritings.com/tacitus.html"
    },
    {
-    "text": "Maurice Goguel thinks that Tacitus used a written source that was not Christian.",
+    "text": "He may also have used a written source that was not Christian.",
     "url": "https://www.earlychristianwritings.com/tacitus.html"
    },
    {
@@ -2919,12 +2819,6 @@
     "text": "Text: Annals 15.44",
     "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
     "publisher": "Wikisource"
-   },
-   {
-    "field": "scholar_view",
-    "text": "Scholars agree that the passage is genuine and useful as an independent Roman source.",
-    "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
-    "publisher": "Wikipedia"
    },
    {
     "field": "earliest_manuscript",
@@ -3005,7 +2899,6 @@
   "featured": true,
   "url": "https://www.gutenberg.org/files/2811/2811-h/2811-h.htm",
   "summary": "Pliny says that Christians met before dawn and prayed to Christ as to a god. It says nothing about the life of Jesus.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -3083,7 +2976,6 @@
   "featured": false,
   "url": "https://www.gutenberg.org/files/6400/6400-h/6400-h.htm",
   "summary": "Suetonius says that Claudius expelled Jews from Rome because of disturbances linked to a person named Chrestus.",
-  "scholar_view": "Most scholars accept the passage as genuine. They do not agree that Chrestus means Jesus.",
   "status": "disputed",
   "earliest_manuscript": {
    "name": "Manuscript from Tours (Paris)",
@@ -3121,12 +3013,6 @@
     "text": "Text: Claudius 25.4",
     "url": "https://www.gutenberg.org/files/6400/6400-h/6400-h.htm",
     "publisher": "Project Gutenberg"
-   },
-   {
-    "field": "scholar_view",
-    "text": "Most scholars accept the passage as genuine. They do not agree that Chrestus means Jesus.",
-    "url": "https://en.wikipedia.org/wiki/Suetonius_on_Christians",
-    "publisher": "Wikipedia"
    },
    {
     "field": "earliest_manuscript",
@@ -3189,7 +3075,6 @@
   "featured": false,
   "url": "https://www.gutenberg.org/files/6400/6400-h/6400-h.htm",
   "summary": "Suetonius says that Nero punished Christians. It does not name Jesus.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Manuscript from Tours (Paris)",
@@ -3278,7 +3163,6 @@
   "featured": true,
   "url": "https://www.newadvent.org/fathers/0863.htm",
   "summary": "The letter compares a \"wise king\" killed by the Jews with Socrates and Pythagoras. It does not give the name Jesus.",
-  "scholar_view": null,
   "status": "disputed",
   "earliest_manuscript": {
    "name": "British Library Add. 14658",
@@ -3372,7 +3256,6 @@
   "featured": true,
   "url": "https://www.earlychristianwritings.com/text/peregrinus.html",
   "summary": "Lucian mocks Christians. He says that they worship a man who was crucified in Palestine and live by his laws.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -3444,7 +3327,6 @@
   "featured": false,
   "url": "https://www.newadvent.org/fathers/04161.htm",
   "summary": "Celsus attacks Christianity. He says that Jesus was the son of a poor woman and a soldier, learned magic in Egypt, and called himself a god.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Vaticanus graecus 386",
@@ -3533,7 +3415,6 @@
   "featured": false,
   "url": "https://www.newadvent.org/fathers/0614.htm",
   "summary": "Africanus says that Thallus called a darkness an eclipse. Africanus links this darkness to the death of Jesus.",
-  "scholar_view": null,
   "status": "disputed",
   "earliest_manuscript": null,
   "disputes": [
@@ -3616,7 +3497,6 @@
   "featured": false,
   "url": "https://www.newadvent.org/fathers/04162.htm",
   "summary": "Origen says that Phlegon credited Jesus with knowledge of the future.",
-  "scholar_view": null,
   "status": "disputed",
   "earliest_manuscript": null,
   "disputes": [
@@ -3699,7 +3579,6 @@
   "featured": false,
   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P52",
   "summary": "A small fragment of the trial of Jesus before Pilate. It is generally accepted as the oldest known piece of a New Testament text.",
-  "scholar_view": "Brent Nongbri says that handwriting alone cannot give a precise date.",
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -3727,12 +3606,6 @@
     "text": "Text: John 18:31-33, 37-38",
     "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P52",
     "publisher": "Center for the Study of New Testament Manuscripts"
-   },
-   {
-    "field": "scholar_view",
-    "text": "Brent Nongbri says that handwriting alone cannot give a precise date.",
-    "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/palaeography-precision-and-publicity-further-thoughts-on-pryliii457-p52/1D4E56BF0E9D4DDDA313D0C2754E2F28",
-    "publisher": "New Testament Studies (Cambridge)"
    }
   ],
   "short_title": "Papyrus 52"
@@ -3760,7 +3633,6 @@
   "featured": false,
   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P104",
   "summary": "A small fragment of Matthew from the second century.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -3802,7 +3674,6 @@
   "featured": false,
   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P90",
   "summary": "A fragment of the trial of Jesus before Pilate.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -3844,7 +3715,6 @@
   "featured": false,
   "url": "https://en.wikipedia.org/wiki/Papyrus_137",
   "summary": "The oldest known copy of Mark. It includes the start of the baptism story.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [
@@ -3897,7 +3767,6 @@
   "featured": false,
   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
   "summary": "The oldest large collection of the letters of Paul.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -3940,7 +3809,6 @@
   "featured": false,
   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P66",
   "summary": "A large part of a copy of John. Parts of it are in Switzerland, Ireland and Germany.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -3967,7 +3835,7 @@
   "category": "manuscript",
   "date_start": 175,
   "date_end": 399,
-  "date_note": "The first editors said 175-225 CE. Brent Nongbri says that the fourth century is as likely.",
+  "date_note": "The first editors said 175-225 CE. The fourth century is as likely.",
   "date_url": "https://en.wikipedia.org/wiki/Papyrus_75",
   "gap_years": [
    145,
@@ -3982,7 +3850,6 @@
   "featured": false,
   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P75",
   "summary": "Large parts of Luke and John in one book. The text is close to Codex Vaticanus.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -4030,7 +3897,6 @@
   "featured": false,
   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P45",
   "summary": "Parts of all four gospels and Acts in one book.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -4073,7 +3939,6 @@
   "featured": false,
   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_03",
   "summary": "One of the oldest and most complete copies of the Greek Bible.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -4115,7 +3980,6 @@
   "featured": false,
   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_01",
   "summary": "A large Greek Bible with the full New Testament.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -4154,7 +4018,6 @@
   "featured": false,
   "url": "https://artsandculture.google.com/asset/latin-dedicatory-inscription-mentioning-pontius-pilate-the-procurator-of-judea/SgGV0ad7K8m3BQ",
   "summary": "A stone inscription from the time of Pilate that gives his name and his title, prefect of Judea.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -4200,7 +4063,6 @@
   "featured": false,
   "url": "https://artsandculture.google.com/asset/elaborate-ossuary-of-joseph-son-of-caiaphas/yAGAzBvDJz2-Kg",
   "summary": "A decorated bone box from a tomb in Jerusalem where the name Caiaphas was found.",
-  "scholar_view": "The Israel Museum says that the name and the rich decoration suggest that this is the Caiaphas of the New Testament.",
   "status": "disputed",
   "earliest_manuscript": null,
   "disputes": [
@@ -4233,12 +4095,6 @@
     "text": "Some scholars doubt that this is the high priest named in the gospels.",
     "url": "https://en.wikipedia.org/wiki/Caiaphas_ossuary",
     "publisher": "Wikipedia"
-   },
-   {
-    "field": "scholar_view",
-    "text": "The Israel Museum says that the name and the rich decoration suggest that this is the Caiaphas of the New Testament.",
-    "url": "https://artsandculture.google.com/asset/elaborate-ossuary-of-joseph-son-of-caiaphas/yAGAzBvDJz2-Kg",
-    "publisher": "Israel Museum (Google Arts & Culture)"
    }
   ]
  },
@@ -4262,7 +4118,6 @@
   "featured": false,
   "url": "https://www.foxnews.com/science/how-jesus-died-ancient-crucifixion-victim-offers-new-clues",
   "summary": "The heel bone of a crucified man with the nail still in it. The man was buried in a family tomb.",
-  "scholar_view": "James Dunn uses this find as evidence that a crucified person could receive a burial.",
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -4278,12 +4133,6 @@
     "text": "Report on the find",
     "url": "https://www.foxnews.com/science/how-jesus-died-ancient-crucifixion-victim-offers-new-clues",
     "publisher": "Fox News"
-   },
-   {
-    "field": "scholar_view",
-    "text": "James Dunn uses this find as evidence that a crucified person could receive a burial.",
-    "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
-    "publisher": "Wikipedia"
    }
   ]
  },
@@ -4307,7 +4156,6 @@
   "featured": false,
   "url": "https://www.nbcnews.com/id/wbna34511072",
   "summary": "Remains of a simple Jewish home. The finds show that Nazareth was a small village in the time of Jesus.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -4347,7 +4195,6 @@
   "featured": false,
   "url": "https://en.wikipedia.org/wiki/Pool_of_Siloam",
   "summary": "The stepped pool from the Second Temple period. John 9 says that Jesus sent a blind man to wash at Siloam.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -4386,7 +4233,6 @@
   "featured": false,
   "url": "https://en.wikipedia.org/wiki/Pool_of_Bethesda",
   "summary": "A double pool in Jerusalem that fits the pool described in John 5.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -4431,7 +4277,6 @@
   "featured": false,
   "url": "https://en.wikipedia.org/wiki/Magdala",
   "summary": "A synagogue in Galilee from the time of Jesus.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -4470,7 +4315,6 @@
   "featured": false,
   "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee_Boat",
   "summary": "A fishing boat from about the time of Jesus. It has no known link to him.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -4509,7 +4353,6 @@
   "featured": false,
   "url": "https://haaimagehosting.omeka.fas.harvard.edu/items/show/1296",
   "summary": "A scratched drawing that mocks a man who worships a crucified figure with the head of a donkey.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -4554,7 +4397,6 @@
   "featured": false,
   "url": "https://www.christianitytoday.com/2025/01/megiddo-mosaic-church-floor-archaeology-god-jesus-christ-bible-museum/",
   "summary": "A church floor with an inscription that calls Jesus Christ God.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [
@@ -4610,7 +4452,6 @@
   "featured": false,
   "url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
   "summary": "A rock-cut tomb honored as the tomb of Jesus since the fourth century.",
-  "scholar_view": "The tests show that the shrine is from the time of Constantine. They do not show who was buried there.",
   "status": "accepted",
   "earliest_manuscript": null,
   "disputes": [],
@@ -4624,12 +4465,6 @@
    {
     "field": "summary",
     "text": "Text: Jerusalem",
-    "url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
-    "publisher": "Wikipedia"
-   },
-   {
-    "field": "scholar_view",
-    "text": "The tests show that the shrine is from the time of Constantine. They do not show who was buried there.",
     "url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
     "publisher": "Wikipedia"
    },
@@ -4662,7 +4497,6 @@
   "featured": false,
   "url": "https://en.wikipedia.org/wiki/James_Ossuary",
   "summary": "A bone box with an inscription that names James, Joseph and Yeshua (Jesus).",
-  "scholar_view": null,
   "status": "disputed",
   "earliest_manuscript": null,
   "disputes": [
@@ -4728,7 +4562,6 @@
   "featured": false,
   "url": "https://en.wikipedia.org/wiki/Nazareth_Inscription",
   "summary": "An order from a Caesar against people who disturb graves. It does not mention Jesus.",
-  "scholar_view": null,
   "status": "disputed",
   "earliest_manuscript": null,
   "disputes": [
@@ -4778,7 +4611,6 @@
   "featured": false,
   "url": "https://www.nature.com/articles/337611a0",
   "summary": "A linen cloth with the image of a crucified man. Some people think that it is the burial cloth of Jesus.",
-  "scholar_view": null,
   "status": "disputed",
   "earliest_manuscript": null,
   "disputes": [
@@ -4809,716 +4641,6 @@
   ]
  },
  {
-  "id": "schweitzer-quest",
-  "title": "The Quest of the Historical Jesus",
-  "author": "Albert Schweitzer",
-  "kind": "secondary",
-  "category": "scholarship",
-  "date_start": 1906,
-  "date_end": 1906,
-  "date_note": "Published in 1906.",
-  "date_url": "https://www.gutenberg.org/ebooks/45422",
-  "gap_years": null,
-  "language": "English",
-  "reference": "Full text, English translation",
-  "quote": null,
-  "translation": null,
-  "quote_rights": null,
-  "quote_checked": false,
-  "featured": false,
-  "url": "https://www.gutenberg.org/ebooks/45422",
-  "summary": "A survey of earlier attempts to write the life of Jesus.",
-  "scholar_view": null,
-  "status": "accepted",
-  "earliest_manuscript": null,
-  "disputes": [],
-  "footnotes": [
-   {
-    "field": "date",
-    "text": "Published in 1906.",
-    "url": "https://www.gutenberg.org/ebooks/45422",
-    "publisher": "Project Gutenberg"
-   },
-   {
-    "field": "summary",
-    "text": "Text: Full text, English translation",
-    "url": "https://www.gutenberg.org/ebooks/45422",
-    "publisher": "Project Gutenberg"
-   }
-  ],
-  "short_title": "Schweitzer 1906"
- },
- {
-  "id": "habermas-survey",
-  "title": "Resurrection Research from 1975 to the Present",
-  "author": "Gary Habermas",
-  "kind": "secondary",
-  "category": "scholarship",
-  "date_start": 2005,
-  "date_end": 2005,
-  "date_note": "Published in 2005.",
-  "date_url": "https://www.garyhabermas.com/articles/J_Study_Historical_Jesus_3-2_2005/J_Study_Historical_Jesus_3-2_2005.htm",
-  "gap_years": null,
-  "language": "English",
-  "reference": "Journal for the Study of the Historical Jesus 3.2",
-  "quote": "approximately 75% favor one or more of these arguments for the empty tomb",
-  "translation": "Original English",
-  "quote_rights": "short quotation",
-  "quote_checked": true,
-  "featured": false,
-  "url": "https://www.garyhabermas.com/articles/J_Study_Historical_Jesus_3-2_2005/J_Study_Historical_Jesus_3-2_2005.htm",
-  "summary": "A survey of what scholars wrote about the resurrection. Habermas says that about 75 percent of the scholars he surveyed on this subject favor one or more arguments for the empty tomb. He is a Christian apologist.",
-  "scholar_view": null,
-  "status": "accepted",
-  "earliest_manuscript": null,
-  "disputes": [],
-  "footnotes": [
-   {
-    "field": "date",
-    "text": "Published in 2005.",
-    "url": "https://www.garyhabermas.com/articles/J_Study_Historical_Jesus_3-2_2005/J_Study_Historical_Jesus_3-2_2005.htm",
-    "publisher": "Gary Habermas"
-   },
-   {
-    "field": "quote",
-    "text": "Journal for the Study of the Historical Jesus 3.2. Original English",
-    "url": "https://www.garyhabermas.com/articles/J_Study_Historical_Jesus_3-2_2005/J_Study_Historical_Jesus_3-2_2005.htm",
-    "publisher": "Gary Habermas"
-   },
-   {
-    "field": "summary",
-    "text": "Text: Journal for the Study of the Historical Jesus 3.2",
-    "url": "https://www.garyhabermas.com/articles/J_Study_Historical_Jesus_3-2_2005/J_Study_Historical_Jesus_3-2_2005.htm",
-    "publisher": "Gary Habermas"
-   }
-  ],
-  "short_title": "Habermas 2005"
- },
- {
-  "id": "sanders-historical-figure",
-  "title": "The Historical Figure of Jesus",
-  "author": "E. P. Sanders",
-  "kind": "secondary",
-  "category": "scholarship",
-  "date_start": 1993,
-  "date_end": 1993,
-  "date_note": "Published in 1993.",
-  "date_url": "https://openlibrary.org/works/OL2933075W",
-  "gap_years": null,
-  "language": "English",
-  "reference": "Epilogue",
-  "quote": "What the reality was that gave rise to the experiences I do not know.",
-  "translation": "Original English",
-  "quote_rights": "short quotation",
-  "quote_checked": true,
-  "featured": false,
-  "url": "https://www.christianitytoday.com/ct/2020/april-web-only/justin-bass-bedrock-christianity-resurrection-appearances.html",
-  "summary": "Sanders says that the followers of Jesus had resurrection experiences, but that he does not know what caused them.",
-  "scholar_view": null,
-  "status": "accepted",
-  "earliest_manuscript": null,
-  "disputes": [],
-  "footnotes": [
-   {
-    "field": "date",
-    "text": "Published in 1993.",
-    "url": "https://openlibrary.org/works/OL2933075W",
-    "publisher": "Open Library"
-   },
-   {
-    "field": "quote",
-    "text": "Epilogue. Original English",
-    "url": "https://www.christianitytoday.com/ct/2020/april-web-only/justin-bass-bedrock-christianity-resurrection-appearances.html",
-    "publisher": "Christianity Today"
-   },
-   {
-    "field": "summary",
-    "text": "Text: Epilogue",
-    "url": "https://www.christianitytoday.com/ct/2020/april-web-only/justin-bass-bedrock-christianity-resurrection-appearances.html",
-    "publisher": "Christianity Today"
-   }
-  ],
-  "short_title": "Sanders 1993"
- },
- {
-  "id": "dunn-jesus-remembered",
-  "title": "Jesus Remembered",
-  "author": "James D. G. Dunn",
-  "kind": "secondary",
-  "category": "scholarship",
-  "date_start": 2003,
-  "date_end": 2003,
-  "date_note": "Published in 2003.",
-  "date_url": "https://openlibrary.org/works/OL2683922W",
-  "gap_years": null,
-  "language": "English",
-  "reference": "Book",
-  "quote": "command almost universal assent",
-  "translation": "Original English",
-  "quote_rights": "short quotation",
-  "quote_checked": true,
-  "featured": false,
-  "url": "https://en.wikipedia.org/wiki/Baptism_of_Jesus",
-  "summary": "Dunn says that the baptism and the crucifixion of Jesus are facts that almost all scholars accept.",
-  "scholar_view": null,
-  "status": "accepted",
-  "earliest_manuscript": null,
-  "disputes": [],
-  "footnotes": [
-   {
-    "field": "date",
-    "text": "Published in 2003.",
-    "url": "https://openlibrary.org/works/OL2683922W",
-    "publisher": "Open Library"
-   },
-   {
-    "field": "quote",
-    "text": "Book. Original English",
-    "url": "https://en.wikipedia.org/wiki/Baptism_of_Jesus",
-    "publisher": "Wikipedia"
-   },
-   {
-    "field": "summary",
-    "text": "Text: Book",
-    "url": "https://en.wikipedia.org/wiki/Baptism_of_Jesus",
-    "publisher": "Wikipedia"
-   }
-  ]
- },
- {
-  "id": "ehrman-did-jesus-exist",
-  "title": "Did Jesus Exist?",
-  "author": "Bart D. Ehrman",
-  "kind": "secondary",
-  "category": "scholarship",
-  "date_start": 2012,
-  "date_end": 2012,
-  "date_note": "Published in 2012.",
-  "date_url": "https://openlibrary.org/works/OL16643975W",
-  "gap_years": null,
-  "language": "English",
-  "reference": "Book",
-  "quote": null,
-  "translation": null,
-  "quote_rights": null,
-  "quote_checked": false,
-  "featured": false,
-  "url": "https://en.wikipedia.org/wiki/Christ_myth_theory",
-  "summary": "Ehrman, who is not a Christian, argues against the claim that Jesus never lived.",
-  "scholar_view": null,
-  "status": "accepted",
-  "earliest_manuscript": null,
-  "disputes": [],
-  "footnotes": [
-   {
-    "field": "date",
-    "text": "Published in 2012.",
-    "url": "https://openlibrary.org/works/OL16643975W",
-    "publisher": "Open Library"
-   },
-   {
-    "field": "summary",
-    "text": "Ehrman, who is not a Christian, argues against the claim that Jesus never lived.",
-    "url": "https://www.wusf.org/2012-04-01/did-jesus-exist-a-historian-makes-his-case",
-    "publisher": "NPR / WUSF (Bart Ehrman interview)"
-   }
-  ]
- },
- {
-  "id": "wright-resurrection",
-  "title": "The Resurrection of the Son of God",
-  "author": "N. T. Wright",
-  "kind": "secondary",
-  "category": "scholarship",
-  "date_start": 2003,
-  "date_end": 2003,
-  "date_note": "Published in 2003.",
-  "date_url": "https://openlibrary.org/works/OL1981296W",
-  "gap_years": null,
-  "language": "English",
-  "reference": "Book",
-  "quote": null,
-  "translation": null,
-  "quote_rights": null,
-  "quote_checked": false,
-  "featured": false,
-  "url": "https://en.wikipedia.org/wiki/Empty_tomb",
-  "summary": "Wright argues that the empty tomb and the bodily appearances of Jesus best explain the start of Christianity.",
-  "scholar_view": null,
-  "status": "accepted",
-  "earliest_manuscript": null,
-  "disputes": [],
-  "footnotes": [
-   {
-    "field": "date",
-    "text": "Published in 2003.",
-    "url": "https://openlibrary.org/works/OL1981296W",
-    "publisher": "Open Library"
-   },
-   {
-    "field": "summary",
-    "text": "Text: Book",
-    "url": "https://en.wikipedia.org/wiki/Empty_tomb",
-    "publisher": "Wikipedia"
-   }
-  ],
-  "short_title": "Wright 2003"
- },
- {
-  "id": "allison-resurrection",
-  "title": "The Resurrection of Jesus",
-  "author": "Dale C. Allison Jr.",
-  "kind": "secondary",
-  "category": "scholarship",
-  "date_start": 2021,
-  "date_end": 2021,
-  "date_note": "Published in 2021.",
-  "date_url": "https://openlibrary.org/works/OL26417971W",
-  "gap_years": null,
-  "language": "English",
-  "reference": "Book",
-  "quote": null,
-  "translation": null,
-  "quote_rights": null,
-  "quote_checked": false,
-  "featured": false,
-  "url": "https://en.wikipedia.org/wiki/Empty_tomb",
-  "summary": "Allison argues for an empty tomb that was followed by visions of Jesus. He also accepts the resurrection.",
-  "scholar_view": null,
-  "status": "accepted",
-  "earliest_manuscript": null,
-  "disputes": [],
-  "footnotes": [
-   {
-    "field": "date",
-    "text": "Published in 2021.",
-    "url": "https://openlibrary.org/works/OL26417971W",
-    "publisher": "Open Library"
-   },
-   {
-    "field": "summary",
-    "text": "Text: Book",
-    "url": "https://en.wikipedia.org/wiki/Empty_tomb",
-    "publisher": "Wikipedia"
-   }
-  ],
-  "short_title": "Allison 2021"
- },
- {
-  "id": "vermes-jesus-the-jew",
-  "title": "Jesus the Jew",
-  "author": "Geza Vermes",
-  "kind": "secondary",
-  "category": "scholarship",
-  "date_start": 1973,
-  "date_end": 1973,
-  "date_note": "Published in 1973.",
-  "date_url": "https://openlibrary.org/works/OL1932315W",
-  "gap_years": null,
-  "language": "English",
-  "reference": "Book",
-  "quote": null,
-  "translation": null,
-  "quote_rights": null,
-  "quote_checked": false,
-  "featured": false,
-  "url": "https://en.wikipedia.org/wiki/Historical_Jesus",
-  "summary": "Vermes studies Jesus inside the Judaism of his time. He accepts the crucifixion as a historical event.",
-  "scholar_view": null,
-  "status": "accepted",
-  "earliest_manuscript": null,
-  "disputes": [],
-  "footnotes": [
-   {
-    "field": "date",
-    "text": "Published in 1973.",
-    "url": "https://openlibrary.org/works/OL1932315W",
-    "publisher": "Open Library"
-   },
-   {
-    "field": "summary",
-    "text": "Text: Book",
-    "url": "https://en.wikipedia.org/wiki/Historical_Jesus",
-    "publisher": "Wikipedia"
-   }
-  ]
- },
- {
-  "id": "meier-marginal-jew",
-  "title": "A Marginal Jew, Volume 1",
-  "author": "John P. Meier",
-  "kind": "secondary",
-  "category": "scholarship",
-  "date_start": 1991,
-  "date_end": 1991,
-  "date_note": "Published in 1991.",
-  "date_url": "https://openlibrary.org/works/OL4080880W",
-  "gap_years": null,
-  "language": "English",
-  "reference": "Book",
-  "quote": null,
-  "translation": null,
-  "quote_rights": null,
-  "quote_checked": false,
-  "featured": false,
-  "url": "https://yalebooks.yale.edu/book/9780300140187/a-marginal-jew-rethinking-the-historical-jesus-volume-i/",
-  "summary": "The first volume of a long study of what historians can say about Jesus.",
-  "scholar_view": null,
-  "status": "accepted",
-  "earliest_manuscript": null,
-  "disputes": [],
-  "footnotes": [
-   {
-    "field": "date",
-    "text": "Published in 1991.",
-    "url": "https://openlibrary.org/works/OL4080880W",
-    "publisher": "Open Library"
-   },
-   {
-    "field": "summary",
-    "text": "Text: Book",
-    "url": "https://yalebooks.yale.edu/book/9780300140187/a-marginal-jew-rethinking-the-historical-jesus-volume-i/",
-    "publisher": "Yale University Press"
-   }
-  ]
- },
- {
-  "id": "van-voorst-outside-nt",
-  "title": "Jesus Outside the New Testament",
-  "author": "Robert E. Van Voorst",
-  "kind": "secondary",
-  "category": "scholarship",
-  "date_start": 2000,
-  "date_end": 2000,
-  "date_note": "Published in 2000.",
-  "date_url": "https://openlibrary.org/works/OL8417481W",
-  "gap_years": null,
-  "language": "English",
-  "reference": "Book",
-  "quote": null,
-  "translation": null,
-  "quote_rights": null,
-  "quote_checked": false,
-  "featured": false,
-  "url": "https://www.eerdmans.com/9780802843685/jesus-outside-the-new-testament/",
-  "summary": "A study of the ancient evidence for Jesus outside the New Testament.",
-  "scholar_view": null,
-  "status": "accepted",
-  "earliest_manuscript": null,
-  "disputes": [],
-  "footnotes": [
-   {
-    "field": "date",
-    "text": "Published in 2000.",
-    "url": "https://openlibrary.org/works/OL8417481W",
-    "publisher": "Open Library"
-   },
-   {
-    "field": "summary",
-    "text": "Text: Book",
-    "url": "https://www.eerdmans.com/9780802843685/jesus-outside-the-new-testament/",
-    "publisher": "Eerdmans"
-   }
-  ],
-  "short_title": "Van Voorst 2000"
- },
- {
-  "id": "fredriksen-king-of-the-jews",
-  "title": "Jesus of Nazareth, King of the Jews",
-  "author": "Paula Fredriksen",
-  "kind": "secondary",
-  "category": "scholarship",
-  "date_start": 1999,
-  "date_end": 1999,
-  "date_note": "Published in 1999.",
-  "date_url": "https://openlibrary.org/works/OL4984436W",
-  "gap_years": null,
-  "language": "English",
-  "reference": "Book",
-  "quote": null,
-  "translation": null,
-  "quote_rights": null,
-  "quote_checked": false,
-  "featured": false,
-  "url": "https://en.wikipedia.org/wiki/Historical_Jesus",
-  "summary": "Fredriksen accepts the crucifixion as history. She thinks that the prediction of it by Jesus is a later Christian story.",
-  "scholar_view": null,
-  "status": "accepted",
-  "earliest_manuscript": null,
-  "disputes": [],
-  "footnotes": [
-   {
-    "field": "date",
-    "text": "Published in 1999.",
-    "url": "https://openlibrary.org/works/OL4984436W",
-    "publisher": "Open Library"
-   },
-   {
-    "field": "summary",
-    "text": "Fredriksen accepts the crucifixion as history. She thinks that the prediction of it by Jesus is a later Christian story.",
-    "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/jesus/arrest.html",
-    "publisher": "PBS Frontline"
-   }
-  ],
-  "short_title": "Fredriksen 1999"
- },
- {
-  "id": "crossan-revolutionary-biography",
-  "title": "Jesus: A Revolutionary Biography",
-  "author": "John Dominic Crossan",
-  "kind": "secondary",
-  "category": "scholarship",
-  "date_start": 1994,
-  "date_end": 1994,
-  "date_note": "Published in 1994.",
-  "date_url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
-  "gap_years": null,
-  "language": "English",
-  "reference": "Book",
-  "quote": "That he was crucified is as sure as anything historical can ever be",
-  "translation": "Original English",
-  "quote_rights": "short quotation",
-  "quote_checked": true,
-  "featured": false,
-  "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
-  "summary": "Crossan accepts the crucifixion as certain. He thinks that the followers of Jesus did not know what happened to the body.",
-  "scholar_view": null,
-  "status": "accepted",
-  "earliest_manuscript": null,
-  "disputes": [],
-  "footnotes": [
-   {
-    "field": "date",
-    "text": "Published in 1994.",
-    "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
-    "publisher": "Wikipedia"
-   },
-   {
-    "field": "quote",
-    "text": "Book. Original English",
-    "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
-    "publisher": "Wikipedia"
-   },
-   {
-    "field": "summary",
-    "text": "Text: Book",
-    "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
-    "publisher": "Wikipedia"
-   }
-  ],
-  "short_title": "Crossan 1994"
- },
- {
-  "id": "ludemann-resurrection",
-  "title": "The Resurrection of Christ",
-  "author": "Gerd Lüdemann",
-  "kind": "secondary",
-  "category": "scholarship",
-  "date_start": 2004,
-  "date_end": 2004,
-  "date_note": "Published in 2004.",
-  "date_url": "https://openlibrary.org/works/OL8241977W",
-  "gap_years": null,
-  "language": "English",
-  "reference": "Book",
-  "quote": null,
-  "translation": null,
-  "quote_rights": null,
-  "quote_checked": false,
-  "featured": false,
-  "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
-  "summary": "Lüdemann thinks that the appearances were visions in the minds of the disciples and that the tomb was not really empty.",
-  "scholar_view": null,
-  "status": "accepted",
-  "earliest_manuscript": null,
-  "disputes": [],
-  "footnotes": [
-   {
-    "field": "date",
-    "text": "Published in 2004.",
-    "url": "https://openlibrary.org/works/OL8241977W",
-    "publisher": "Open Library"
-   },
-   {
-    "field": "summary",
-    "text": "Text: Book",
-    "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
-    "publisher": "Wikipedia"
-   }
-  ],
-  "short_title": "Lüdemann 2004"
- },
- {
-  "id": "carrier-historicity",
-  "title": "On the Historicity of Jesus",
-  "author": "Richard Carrier",
-  "kind": "secondary",
-  "category": "scholarship",
-  "date_start": 2014,
-  "date_end": 2014,
-  "date_note": "Published in 2014.",
-  "date_url": "https://openlibrary.org/works/OL20716323W",
-  "gap_years": null,
-  "language": "English",
-  "reference": "Book",
-  "quote": null,
-  "translation": null,
-  "quote_rights": null,
-  "quote_checked": false,
-  "featured": false,
-  "url": "https://en.wikipedia.org/wiki/Christ_myth_theory",
-  "summary": "Carrier argues that Jesus probably did not exist. Almost all scholars reject this view.",
-  "scholar_view": null,
-  "status": "accepted",
-  "earliest_manuscript": null,
-  "disputes": [],
-  "footnotes": [
-   {
-    "field": "date",
-    "text": "Published in 2014.",
-    "url": "https://openlibrary.org/works/OL20716323W",
-    "publisher": "Open Library"
-   },
-   {
-    "field": "summary",
-    "text": "Text: Book",
-    "url": "https://en.wikipedia.org/wiki/Christ_myth_theory",
-    "publisher": "Wikipedia"
-   },
-   {
-    "field": "summary",
-    "text": "John Dickson describes his argument.",
-    "url": "https://www.abc.net.au/news/2014-10-17/dickson-ill-eat-a-page-from-my-bible-if-jesus-didnt-exist/5820620",
-    "publisher": "ABC News, Australia (John Dickson)"
-   }
-  ],
-  "short_title": "Carrier 2014"
- },
- {
-  "id": "schmidt-josephus",
-  "title": "Josephus and Jesus: New Evidence for the One Called Christ",
-  "author": "T. C. Schmidt",
-  "kind": "secondary",
-  "category": "scholarship",
-  "date_start": 2025,
-  "date_end": 2025,
-  "date_note": "Published in 2025.",
-  "date_url": "https://paleojudaica.blogspot.com/2025/06/schmidt-josephus-and-jesus-oup-open.html",
-  "gap_years": null,
-  "language": "English",
-  "reference": "Open access book, Oxford University Press",
-  "quote": null,
-  "translation": null,
-  "quote_rights": null,
-  "quote_checked": false,
-  "featured": false,
-  "url": "https://josephusandjesus.com",
-  "summary": "Schmidt argues that Josephus wrote the disputed passage about Jesus.",
-  "scholar_view": null,
-  "status": "accepted",
-  "earliest_manuscript": null,
-  "disputes": [],
-  "footnotes": [
-   {
-    "field": "date",
-    "text": "Published in 2025.",
-    "url": "https://paleojudaica.blogspot.com/2025/06/schmidt-josephus-and-jesus-oup-open.html",
-    "publisher": "PaleoJudaica"
-   },
-   {
-    "field": "summary",
-    "text": "Text: Open access book, Oxford University Press",
-    "url": "https://josephusandjesus.com",
-    "publisher": "T. C. Schmidt"
-   }
-  ],
-  "short_title": "Schmidt 2025"
- },
- {
-  "id": "humphreys-waddington",
-  "title": "Dating the Crucifixion",
-  "author": "Colin Humphreys and W. G. Waddington",
-  "kind": "secondary",
-  "category": "scholarship",
-  "date_start": 1983,
-  "date_end": 1983,
-  "date_note": "Published in 1983.",
-  "date_url": "https://link.springer.com/article/10.1038/306743a0",
-  "gap_years": null,
-  "language": "English",
-  "reference": "Nature 306, 743-746",
-  "quote": "The evidence points to Friday 3 April AD 33 as the date when Jesus Christ died.",
-  "translation": "Original English",
-  "quote_rights": "short quotation",
-  "quote_checked": true,
-  "featured": false,
-  "url": "https://link.springer.com/article/10.1038/306743a0",
-  "summary": "The authors use astronomy to date the death of Jesus to Friday, 3 April 33.",
-  "scholar_view": null,
-  "status": "accepted",
-  "earliest_manuscript": null,
-  "disputes": [],
-  "footnotes": [
-   {
-    "field": "date",
-    "text": "Published in 1983.",
-    "url": "https://link.springer.com/article/10.1038/306743a0",
-    "publisher": "Nature"
-   },
-   {
-    "field": "quote",
-    "text": "Nature 306, 743-746. Original English",
-    "url": "https://link.springer.com/article/10.1038/306743a0",
-    "publisher": "Nature"
-   },
-   {
-    "field": "summary",
-    "text": "Text: Nature 306, 743-746",
-    "url": "https://link.springer.com/article/10.1038/306743a0",
-    "publisher": "Nature"
-   }
-  ]
- },
- {
-  "id": "schafer-talmud",
-  "title": "Jesus in the Talmud",
-  "author": "Peter Schäfer",
-  "kind": "secondary",
-  "category": "scholarship",
-  "date_start": 2007,
-  "date_end": 2007,
-  "date_note": "Published in 2007.",
-  "date_url": "https://openlibrary.org/works/OL12053095W",
-  "gap_years": null,
-  "language": "English",
-  "reference": "Book",
-  "quote": null,
-  "translation": null,
-  "quote_rights": null,
-  "quote_checked": false,
-  "featured": false,
-  "url": "https://en.wikipedia.org/wiki/Jesus_in_the_Talmud",
-  "summary": "Schäfer thinks that the Talmud passages are replies to the gospel stories, not independent reports.",
-  "scholar_view": null,
-  "status": "accepted",
-  "earliest_manuscript": null,
-  "disputes": [],
-  "footnotes": [
-   {
-    "field": "date",
-    "text": "Published in 2007.",
-    "url": "https://openlibrary.org/works/OL12053095W",
-    "publisher": "Open Library"
-   },
-   {
-    "field": "summary",
-    "text": "Text: Book",
-    "url": "https://en.wikipedia.org/wiki/Jesus_in_the_Talmud",
-    "publisher": "Wikipedia"
-   }
-  ]
- },
- {
   "id": "polycarp",
   "title": "Letter to the Philippians",
   "author": "Polycarp of Smyrna",
@@ -5541,7 +4663,6 @@
   "featured": false,
   "url": "https://www.newadvent.org/fathers/0136.htm",
   "summary": "Polycarp says that Jesus died and that God raised him. He names Paul and \"the rest of the apostles\" as examples.",
-  "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Vaticanus graecus 859",

@@ -112,7 +112,7 @@
   "id": "gospels-copy",
   "objection": "The Gospels copy each other, so they are one source.",
   "answer": "Matthew and Luke do use Mark, so they do not count as three full witnesses. But Paul wrote before Mark, and John, Josephus and Tacitus also report his death.",
-  "limit": "Scholars disagree on how independent John is, and Tacitus may repeat Christians.",
+  "limit": "We do not know how independent John is, and Tacitus may repeat Christians.",
   "source_ids": [
    "mark",
    "matthew",
@@ -152,9 +152,10 @@
  {
   "id": "gospels-late",
   "objection": "The Gospels were written too late to trust.",
-  "answer": "The Gospel of Mark came about 40 years after his death. Simon Gathercole says that people who saw the events could still be alive.",
-  "limit": "Forty years is enough time for stories to change. Scholars do not accept every detail.",
+  "answer": "The Gospel of Mark came about 40 years after his death, and the letters of Paul came earlier. Paul says that most of the 500 people who saw Jesus were still alive when he wrote.",
+  "limit": "Forty years is enough time for stories to change.",
   "source_ids": [
+   "1-corinthians",
    "mark",
    "matthew",
    "luke",
@@ -163,15 +164,9 @@
   "footnotes": [
    {
     "field": "answer",
-    "text": "Gathercole dates the Gospels from about 40 years after his death.",
-    "url": "https://www.theguardian.com/world/2017/apr/14/what-is-the-historical-evidence-that-jesus-christ-lived-and-died",
-    "publisher": "The Guardian (Simon Gathercole, Cambridge)"
-   },
-   {
-    "field": "answer",
-    "text": "He says that they appeared within the lifetimes of many eyewitnesses.",
-    "url": "https://www.theguardian.com/world/2017/apr/14/what-is-the-historical-evidence-that-jesus-christ-lived-and-died",
-    "publisher": "The Guardian (Simon Gathercole, Cambridge)"
+    "text": "Paul writes about more than five hundred people.",
+    "url": "https://www.biblegateway.com/passage/?version=WEB&search=1+Corinthians+15%3A6",
+    "publisher": "Bible Gateway (World English Bible)"
    },
    {
     "field": "limit",
@@ -184,12 +179,11 @@
  {
   "id": "josephus-changed",
   "objection": "Christians changed what Josephus wrote about Jesus.",
-  "answer": "Most scholars agree that they did, in one passage. But a second passage names James as the brother of Jesus, and most scholars accept it.",
-  "limit": "A few writers reject both passages, and our oldest Greek copy is from the eleventh century.",
+  "answer": "They did, in one passage. But a second passage names James as the brother of Jesus, and it is a report about a high priest, not about Christian belief.",
+  "limit": "A few people reject both passages, and our oldest Greek copy is from the eleventh century.",
   "source_ids": [
    "josephus-testimonium",
-   "josephus-james",
-   "schmidt-josephus"
+   "josephus-james"
   ],
   "footnotes": [
    {
@@ -299,43 +293,30 @@
  {
   "id": "myth",
   "objection": "Jesus was a myth, like the pagan gods.",
-  "answer": "Almost all scholars of the period reject this, and some of its strongest critics are atheists. A brother whom Paul met does not fit a figure who never lived on earth.",
-  "limit": "A few writers, such as Richard Carrier and Robert Price, still hold it.",
+  "answer": "Paul met James, the brother of Jesus. Josephus, who was not a Christian, also names James as his brother. A man with a brother whom people met does not fit a figure who never lived on earth.",
+  "limit": "This answer depends on the letters of Paul and on one short passage in Josephus.",
   "source_ids": [
    "galatians",
-   "carrier-historicity",
-   "ehrman-did-jesus-exist"
+   "josephus-james"
   ],
   "footnotes": [
    {
     "field": "answer",
-    "text": "Virtually all mainstream scholars of antiquity reject it.",
-    "url": "https://en.wikipedia.org/wiki/Christ_myth_theory",
-    "publisher": "Wikipedia"
-   },
-   {
-    "field": "answer",
-    "text": "Two main critics, Maurice Casey and Bart Ehrman, are atheists.",
-    "url": "https://www.theguardian.com/world/2017/apr/14/what-is-the-historical-evidence-that-jesus-christ-lived-and-died",
-    "publisher": "The Guardian (Simon Gathercole, Cambridge)"
-   },
-   {
-    "field": "answer",
     "text": "Paul met James, the brother of the Lord.",
-    "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
+    "url": "https://www.biblegateway.com/passage/?version=WEB&search=Galatians+1%3A18-19",
     "publisher": "Bible Gateway (World English Bible)"
    },
    {
-    "field": "limit",
-    "text": "Carrier has published the argument with peer review.",
-    "url": "https://www.abc.net.au/news/2014-10-17/dickson-ill-eat-a-page-from-my-bible-if-jesus-didnt-exist/5820620",
-    "publisher": "ABC News, Australia (John Dickson)"
+    "field": "answer",
+    "text": "Josephus names James as the brother of Jesus.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
+    "publisher": "Wikisource"
    },
    {
     "field": "limit",
-    "text": "Price thinks that Jesus did not exist.",
-    "url": "https://en.wikipedia.org/wiki/Robert_M._Price",
-    "publisher": "Wikipedia"
+    "text": "The passage is Antiquities 20.200.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
+    "publisher": "Wikisource"
    }
   ]
  },
