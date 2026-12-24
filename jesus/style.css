@@ -138,10 +138,10 @@ section{padding:96px 0}
 .matches small button{text-decoration:underline;text-underline-offset:3px;min-height:24px}
 
 /* scholars */
-.panels{display:grid;grid-template-columns:4fr 1fr;gap:32px;align-items:start}
+.wrap>#scholar-agree{margin-top:20px}
+.panels{margin-top:48px;display:grid;grid-template-columns:4fr 1fr;gap:32px;align-items:start}
 .panels h3{display:flex;align-items:baseline;gap:12px;font-size:20px;padding-bottom:16px;border-bottom:3px solid var(--accent)}
 .panels .no h3{border-color:#8f8f99}
-.panels h3 b{font-size:64px;letter-spacing:-.05em;line-height:1}
 .panels ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 24px;padding-top:24px}
 .panels .no ul{grid-template-columns:1fr}
 .panels strong{display:block;font-size:18px}

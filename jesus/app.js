@@ -326,8 +326,10 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
   begin('scholars');
   scholars = scholars.filter(x => ['belief', 'view'].every(f => cite(x, f).length));
   $('scholars').hidden = !scholars.length;
-  const panel = yes => { const list = scholars.filter(x => x.says_jesus_lived === yes); return h('div', { class: yes ? 'yes' : 'no' }, h('h3', {}, h('b', {}, list.length), yes ? 'say that Jesus lived' : 'say that he did not'),
+  const panel = yes => { const list = scholars.filter(x => x.says_jesus_lived === yes); return h('div', { class: yes ? 'yes' : 'no' }, h('h3', {}, yes ? 'They say that Jesus lived' : 'They say that he did not'),
     h('ul', {}, list.map(x => h('li', {}, h('strong', {}, byId.has(x.source_id) ? h('button', { type: 'button', on: () => open(x.source_id) }, x.name) : x.name), h('small', {}, x.belief, sup(cite(x, 'belief').slice(0, 1))), h('p', {}, x.view, sup(cite(x, 'view'))))))); };
+  const lived = [objections.find(o => o.id === 'myth'), claimAt.get('existence')].filter(Boolean).flatMap((x, i) => cite(x, i ? 'agreement' : 'answer').slice(0, 1));
+  $('scholar-agree').replaceChildren(...(lived.length ? [h('p', {}, 'No. Almost all scholars of the period agree that Jesus lived.', sup(lived))] : []));
   $('scholar-list').replaceChildren(panel(true), panel(false));
 
   /* objections */
