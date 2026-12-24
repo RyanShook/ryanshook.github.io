@@ -14,7 +14,7 @@ const RGB = { christian: [1, .37, .17], jewish: [.24, .56, .95], roman: [0, .70,
 const TYPE = { new_testament: 'New Testament', early_christian: 'Early Christian writer', jewish: 'Jewish writer', roman: 'Greek or Roman writer', manuscript: 'Manuscript', archaeology: 'Object or place' };
 // The main statement of each event comes first and is open
 const EVENTS = {
-  birth: ['birth-date', 'nazareth', 'bethlehem', 'david', 'virgin-conception'],
+  birth: ['birth-date', 'nazareth', 'bethlehem', 'david', 'virgin-conception', 'star', 'egypt'],
   baptism: ['baptism'],
   teaching: ['disciples', 'kingdom', 'healer', 'brother-james'],
   crucifixion: ['crucifixion', 'death-date', 'temple', 'last-supper', 'jewish-leaders', 'burial'],
@@ -31,6 +31,8 @@ const WITNESSES = [
 ];
 const KEY = ['existence', 'crucifixion', 'brother-james', 'baptism', 'appearances'];
 const DEATH = [30, 33];
+// Late texts and pictures that show what Christians believed. They are not evidence for the event.
+const LATE = new Set(['infancy-james', 'ascension-isaiah', 'odes-solomon', 'eusebius-nativity', 'jerome-bethlehem', 'priscilla-mary', 'dura-church', 'frankfurt-amulet']);
 const LEVEL = { met_jesus: 'The writer met Jesus', met_apostles: 'The text says that the writer met or heard people who knew Jesus', tradition: 'A later writer, or a clue in the text, links the writer to an apostle', knew_their_students: 'The writer knew someone who knew the apostles', unknown: 'We do not know if the writer met an apostle' };
 // Links from one person to the next. The last item is a text. A tradition link comes from a later writer.
 const CHAINS = [
@@ -204,6 +206,9 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
   const trad = s => CAT[s.category].trad;
   const byDate = (a, b) => (a.date_start ?? 9999) - (b.date_start ?? 9999) || (a.date_end ?? 9999) - (b.date_end ?? 9999);
   const texts = sources.filter(s => s.kind === 'primary' && known(s) && RGB[trad(s)]).sort(byDate);
+  // Objects, and texts that do not name Jesus, support the setting only
+  const setting = s => trad(s) === 'physical' || s.independence === 'does not mention Jesus';
+  const counts = u => { const s = byId.get(u.source_id); return s && !LATE.has(s.id) && !setting(s); };
   const TR = ['christian', 'jewish', 'roman', 'physical'];
 
 
@@ -214,7 +219,7 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
     return h('div', { class: 'q', style: color(s), 'data-src': s.id },
       h('span', { class: 'type' }, TYPE[s.category]), h('button', { type: 'button', on: () => open(s.id) }, s.short_title || s.title),
       q ? h('blockquote', {}, quoted(q), sup(n)) : u.reference && u.reference !== s.reference && safe(n[0]?.url) && s.kind === 'primary' && RGB[trad(s)] ? h('p', {}, h('a', { href: n[0].url, target: '_blank', rel: 'noopener' }, `Read ${u.reference}`), sup(n)) : h('p', {}, s.summary, sup(n)),
-      h('small', {}, [u.reference || s.reference, `${s.kind === 'primary' && RGB[trad(s)] ? 'written ' : ''}${range(s.date_start, s.date_end)}`].filter(Boolean).join(', '), sup(dateNotes(s).slice(0, 1)), u.relation !== 'states' && `. ${u.relation === 'implies' ? 'Indirect support.' : 'Disagrees.'}`));
+      h('small', {}, [u.reference || s.reference, `${s.kind === 'primary' && RGB[trad(s)] ? 'written ' : ''}${range(s.date_start, s.date_end)}`].filter(Boolean).join(', '), sup(dateNotes(s).slice(0, 1)), LATE.has(s.id) ? '. This shows later belief only.' : setting(s) ? '. This supports the setting only.' : u.relation !== 'states' && `. ${u.relation === 'implies' ? 'Indirect support.' : 'Disagrees.'}`));
   };
   // A heading that opens and closes the text below it
   function fold(id, title, under, kids, isOpen, cls = 'claim') {
@@ -225,10 +230,10 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
   }
   const matchNotes = m => [{ url: m.bible_url, text: `${m.bible_ref}, World English Bible.`, publisher: 'Bible Gateway' }];
   const foundNotes = m => m.footnotes.filter(f => f.field !== 'bible');
-  const MATCH = { direct: 'Agrees', indirect: 'Fits, but does not prove it', possible: 'Possible, but not certain', conflict: 'Does not agree' }, COUNT = { direct: 'agree', indirect: 'fit, but do not prove it', possible: 'is possible, but not certain', conflict: 'does not agree' };
+  const MATCH = { direct: 'Agrees', indirect: 'Fits, but does not prove it', possible: 'Possible, but not certain', conflict: 'Does not agree' }, COUNT = { direct: 'agree', indirect: 'fit, but do not prove it', possible: 'possible, but not certain', conflict: 'does not agree' };
   const verdict = m => h('span', { class: `verdict ${m.strength}` }, MATCH[m.strength]);
   // The sources that the reader left out. Each part of the page that shows sources adds a function to `redo`.
-  const out = new Set(), redo = [], stands = c => c.support.filter(u => byId.has(u.source_id) && !out.has(u.source_id) && u.relation !== 'disputes').length;
+  const out = new Set(), redo = [], stands = c => c.support.filter(u => counts(u) && !out.has(u.source_id) && u.relation !== 'disputes').length;
   const live = make => { const e = h('span', { class: 'agree' }); const f = () => { e.textContent = make(); }; redo.push(f); f(); return e; };
   function apply() {
     document.querySelectorAll('[data-src]').forEach(e => { e.hidden = out.has(e.dataset.src); });
@@ -238,15 +243,17 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
   }
   const leave = (ids, yes) => { ids.forEach(i => yes ? out.add(i) : out.delete(i)); apply(); };
   $('picked-reset').addEventListener('click', () => { out.clear(); apply(); });
-  const sourceCount = list => { if (!list.length) return 'No source is left in your selection'; const no = list.filter(u => u.relation === 'disputes').length; return `${list.length} ${list.length === 1 ? 'source' : 'sources'}${no ? `, ${no} ${no === 1 ? 'disagrees' : 'disagree'}` : ''}`; };
+  const sourceCount = list => { if (!list.length) return 'No source is left in your selection'; const main = list.filter(counts), no = main.filter(u => u.relation === 'disputes').length, late = list.filter(u => LATE.has(u.source_id)).length, back = list.length - main.length - late; return [`${main.length} ${main.length === 1 ? 'source' : 'sources'}${no ? `, ${no} ${no === 1 ? 'disagrees' : 'disagree'}` : ''}`, back && `${back} for the setting`, late && `${late} for later belief`].filter(Boolean).join(', '); };
   const matchFrom = m => { const s = byId.get(m.outside_source_id); return s ? h('button', { type: 'button', on: () => open(s.id) }, s.short_title || s.title) : m.outside_name; };
   matches = matches.filter(m => m.footnotes?.some(f => f.field !== 'bible' && safe(f.url)) && safe(m.bible_url));
+  // a long list of cards shows the first ones, and a button opens the others
+  const shorten = list => { if (list.length < 6) return list; const n = list.length - 4, box = h('div', { hidden: true }, list.slice(4)), b = h('button', { class: 'chip showmore', type: 'button', 'aria-expanded': 'false', on: () => { box.hidden = !box.hidden; b.setAttribute('aria-expanded', String(!box.hidden)); b.textContent = box.hidden ? `Show ${n} more` : 'Show fewer'; } }, `Show ${n} more`); return [...list.slice(0, 4), box, b]; };
   function statement(c, first) {
-    const support = c.support.filter(u => byId.has(u.source_id)).sort((a, b) => TR.indexOf(trad(byId.get(a.source_id))) - TR.indexOf(trad(byId.get(b.source_id))) || byDate(byId.get(a.source_id), byId.get(b.source_id)));
+    const place = u => LATE.has(u.source_id) ? 2 : counts(u) ? 0 : 1, support = c.support.filter(u => byId.has(u.source_id)).sort((a, b) => place(a) - place(b) || TR.indexOf(trad(byId.get(a.source_id))) - TR.indexOf(trad(byId.get(b.source_id))) || byDate(byId.get(a.source_id), byId.get(b.source_id)));
     const why = cite(c, 'agreement', c.agreement_url, c.agreement_note), extra = cite(c, 'note');
     return fold(`claim-${c.id}`, c.statement,
       live(() => sourceCount(support.filter(u => !out.has(u.source_id)))),
-      [why.length && c.agreement_note ? h('p', {}, c.agreement_note, sup(why)) : null, c.note && extra.length ? h('p', {}, c.note, sup(extra)) : null, support.map(u => card(byId.get(u.source_id), u))].flat().filter(Boolean), first);
+      [why.length && c.agreement_note ? h('p', {}, c.agreement_note, sup(why)) : null, c.note && extra.length ? h('p', {}, c.note, sup(extra)) : null, shorten(support.map(u => card(byId.get(u.source_id), u)))].flat(3).filter(Boolean), first);
   }
   begin('top', document.querySelector('.step.first'));
   const claimAt = new Map(claims.map(c => [c.id, c]));
@@ -274,7 +281,7 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
     const pick = (label, ids) => h('button', { class: 'chip', type: 'button', on: () => { out.clear(); leave(ids, true); } }, label);
     $('witnesses').firstElementChild.append(h('div', { class: 'evidence' },
       h('div', { class: 'tally' }, h('h3', {}, 'What your selection supports'), KEY.map(i => claimAt.get(i)).filter(Boolean).map(c => { const n = h('b'); const e = h('p', {}, n, h('span', {}, c.statement)); redo.push(() => { const k = stands(c); n.textContent = k; e.classList.toggle('none', !k); }); return e; }),
-        h('p', { class: 'small' }, 'The number is how many of your sources support the statement.')),
+        h('p', { class: 'small' }, 'The number is how many of your texts support the statement. Objects are not counted.')),
       h('div', { class: 'chips' }, pick('Use all', []), pick('No Gospels', gospels), pick('No Christian writers', christian)),
       set('followers', 'Writers who followed Jesus', people.filter(side)), set('others', 'Writers who did not', people.filter(w => !side(w)))), notesLink('witnesses'), h('div', { class: 'turn', 'data-shape': 'jesus' }));
   }
@@ -289,7 +296,7 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
       h('dl', { class: 'sum' }, line('Outside the Bible', 'outside_evidence'), line('How we know the date', 'date_reason')),
       own.map((c, i) => statement(c, i === 0)),
       found.length > 0 && fold(`found-${name}`, 'Names, places and events that we can check', h('span', { class: 'agree' }, `${found.length} ${found.length === 1 ? 'comparison' : 'comparisons'}`),
-        found.map(m => h('div', { class: 'q' }, h('p', {}, h('strong', {}, `${m.bible_ref}: `), quoted(m.bible_quote || m.bible), sup(matchNotes(m))), h('p', { class: 'found' }, verdict(m), m.outside, sup(foundNotes(m))), h('small', {}, matchFrom(m)))), false),
+        found.map(m => h('div', { class: 'q' }, h('p', {}, h('strong', {}, `${m.bible_ref}: `), quoted(m.bible_quote || m.bible), sup(matchNotes(m))), h('p', { class: 'found' }, verdict(m), m.outside, sup(foundNotes(m)), m.note && cite(m, 'note').length ? [' ', m.note] : null), h('small', {}, matchFrom(m)))), false),
       words.length > 0 && fold(`words-${name}`, 'His words in the Gospels', h('span', { class: 'agree' }, `${words.length} quotes`),
         words.map(q => h('div', { class: 'q', style: '--c:var(--christian)' }, h('blockquote', {}, quoted(q.quote), sup(q.footnotes)), h('small', {}, q.reference))), false)), notesLink(name));
   }
@@ -352,7 +359,7 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
   /* writers who were not followers */
   begin('outside');
   const others = texts.filter(s => ['jewish', 'roman'].includes(trad(s)) && s.gap_years);
-  const facts = claims.map(c => ({ c, by: c.support.filter(u => others.some(s => s.id === u.source_id) && u.relation !== 'disputes') })).filter(f => f.by.length).sort((a, b) => b.by.length - a.by.length);
+  const facts = claims.map(c => ({ c, by: c.support.filter(u => others.some(s => s.id === u.source_id) && counts(u) && u.relation !== 'disputes') })).filter(f => f.by.length).sort((a, b) => b.by.length - a.by.length);
   $('matrix').replaceChildren(h('dl', { class: 'without' }, facts.map(({ c, by }) => { const b = h('b'), row = h('div', {}, h('dt', {}, c.statement),
     h('dd', {}, b, by.map(u => { const s = byId.get(u.source_id); return h('button', { class: 'chip', type: 'button', 'data-src': s.id, on: () => open(s.id) }, h('span', { class: 'dot', style: color(s) }), s.short_title || s.title, u.relation === 'implies' && h('small', {}, 'indirect'), s.independence === 'disputed' && h('small', {}, 'text was changed')); })));
     redo.push(() => { const now = by.filter(u => !out.has(u.source_id)), n = now.filter(u => u.relation === 'states').length, k = now.length - n;
@@ -378,7 +385,7 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
   $('match-key').replaceChildren(...Object.keys(MATCH).map(k => [k, matches.filter(m => m.strength === k).length]).filter(x => x[1]).map(([k, n]) => h('span', {}, h('b', {}, n), COUNT[k])));
   $('match-list').replaceChildren(...[...matches].sort((a, b) => ORDER.indexOf(a.kind) - ORDER.indexOf(b.kind)).map(m => h('div', {}, h('p', { class: 'kind' }, KIND[m.kind]),
     h('p', {}, m.bible, sup(matchNotes(m)), h('small', {}, `${m.bible_ref}${m.bible_quote ? `: ${quoted(m.bible_quote)}` : ''}`)),
-    h('p', {}, verdict(m), m.outside, sup(foundNotes(m)), h('small', {}, matchFrom(m))))));
+    h('p', {}, verdict(m), m.outside, sup(foundNotes(m)), m.note && cite(m, 'note').length ? [' ', m.note] : null, h('small', {}, matchFrom(m))))));
 
   /* objections */
   begin('objections');
@@ -430,7 +437,7 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
     dlg.replaceChildren(...[
       h('button', { class: 'close', type: 'button', 'aria-label': 'Close', on: () => dlg.close() }, '×'),
       h('h2', { id: 'dlg-title' }, s.title), s.author || s.kind === 'primary' && RGB[trad(s)] ? h('p', { class: 'by' }, s.author || 'Author unknown') : null,
-      s.status === 'disputed' && h('p', { class: 'flag' }, 'Disputed. Read the open questions below.'),
+      s.status === 'disputed' && h('p', { class: 'flag' }, 'Disputed. Read the open questions below.'), LATE.has(s.id) && h('p', { class: 'flag' }, 'This shows what Christians believed later. It is not evidence for the event.'),
       s.quote && h('blockquote', {}, quoted(s.quote), sup(quoteNotes(s))),
       s.summary && h('p', {}, s.summary, sup(saysNotes(s))),
       h('dl', {}, row('Who wrote it', s.credibility?.who, trust(s, 'who')), row('Why it counts', s.credibility?.trust, trust(s, 'trust')), row('Be careful', s.credibility?.caution, trust(s, 'caution')), row('Reference', s.reference, quoteNotes(s)), row(RGB[trad(s)] ? 'Written' : 'Made', range(s.date_start, s.date_end) + (s.date_note ? `. ${s.date_note}` : ''), dateNotes(s)),

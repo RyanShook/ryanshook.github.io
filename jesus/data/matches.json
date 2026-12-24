@@ -357,6 +357,12 @@
     "text": "Archaeologists found a house in Nazareth from his time. So the village existed.",
     "url": "https://www.nbcnews.com/id/wbna34511072",
     "publisher": "NBC News"
+   },
+   {
+    "field": "note",
+    "text": "A stone from Caesarea, about 300 years later, also names Nazareth.",
+    "url": "https://www.ministrymagazine.org/archive/1975/12/nazareth-attested-in-caesarea-fragments",
+    "publisher": "Ministry Magazine"
    }
   ]
  },
@@ -387,7 +393,7 @@
    },
    {
     "field": "note",
-    "text": "Most critical scholars think that Luke is in error.",
+    "text": "The two dates do not agree.",
     "url": "https://en.wikipedia.org/wiki/Census_of_Quirinius",
     "publisher": "Wikipedia"
    }
@@ -523,7 +529,7 @@
    },
    {
     "field": "outside",
-    "text": "Rome took Jerusalem in 70 CE and burned the Temple. Many scholars think that Mark wrote after this or near this time.",
+    "text": "Rome took Jerusalem in 70 CE and burned the Temple. Mark may have written after this or near this time.",
     "url": "https://www.livius.org/articles/person/titus/",
     "publisher": "Livius"
    },
@@ -776,5 +782,209 @@
    }
   ],
   "added": "2026-12-24"
+ },
+ {
+  "id": "herod-king",
+  "kind": "person",
+  "event": "birth",
+  "bible": "Jesus was born in the days of King Herod.",
+  "bible_ref": "Matthew 2:1",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A1&version=WEB",
+  "bible_quote": "in the days of King Herod",
+  "outside": "Josephus tells the life of King Herod in detail. He says that Herod ruled as king for 37 years after Rome named him.",
+  "outside_source_id": "josephus-herod",
+  "outside_name": null,
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Jesus was born in the days of King Herod.",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A1&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Josephus tells the life of King Herod in detail. He says that Herod ruled as king for 37 years after Rome named him.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVII",
+    "publisher": "Wikisource"
+   }
+  ],
+  "added": "2026-12-24",
+  "set": 4
+ },
+ {
+  "id": "archelaus",
+  "kind": "person",
+  "event": "birth",
+  "bible": "After Herod, his son Archelaus ruled Judea.",
+  "bible_ref": "Matthew 2:22",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A22&version=WEB",
+  "bible_quote": "Archelaus was reigning over Judea in the place of his father, Herod",
+  "outside": "Josephus says that the emperor gave Archelaus half of the land of Herod, with Judea in it.",
+  "outside_source_id": "josephus-herod",
+  "outside_name": null,
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "After Herod, his son Archelaus ruled Judea.",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A22&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Josephus says that the emperor gave Archelaus half of the land of Herod, with Judea in it.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVII",
+    "publisher": "Wikisource"
+   }
+  ],
+  "added": "2026-12-24",
+  "set": 4
+ },
+ {
+  "id": "quirinius",
+  "kind": "person",
+  "event": "birth",
+  "bible": "Quirinius was governor of Syria and took a census.",
+  "bible_ref": "Luke 2:1-5",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Luke+2%3A1-5&version=WEB",
+  "bible_quote": "Quirinius was governor of Syria",
+  "outside": "A Roman officer says on his tombstone that he took a census in Syria for Quirinius.",
+  "outside_source_id": "secundus-stone",
+  "outside_name": null,
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Quirinius was governor of Syria and took a census.",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A1-5&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "A Roman officer says on his tombstone that he took a census in Syria for Quirinius.",
+    "url": "https://armyofromanpalestine.com/0201",
+    "publisher": "Army of Roman Palestine"
+   },
+   {
+    "field": "note",
+    "text": "This supports the man and his census. It does not support the date in Luke.",
+    "url": "https://en.wikipedia.org/wiki/Census_of_Quirinius",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "added": "2026-12-24",
+  "set": 4
+ },
+ {
+  "id": "census-home",
+  "kind": "custom",
+  "event": "birth",
+  "bible": "People went to their own towns for the census.",
+  "bible_ref": "Luke 2:1-5",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Luke+2%3A1-5&version=WEB",
+  "bible_quote": "to enroll themselves, everyone to his own city",
+  "outside": "In 104 CE a Roman governor of Egypt told people to return home for a census.",
+  "outside_source_id": "egypt-census-order",
+  "outside_name": null,
+  "strength": "indirect",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "People went to their own towns for the census.",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A1-5&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "In 104 CE a Roman governor of Egypt told people to return home for a census.",
+    "url": "https://droitromain.univ-grenoble-alpes.fr/Anglica/Aegypti29_johnson.htm",
+    "publisher": "University of Grenoble, Roman law library"
+   },
+   {
+    "field": "note",
+    "text": "The order is from Egypt and about 100 years later. It does not speak of the town of an ancestor.",
+    "url": "https://droitromain.univ-grenoble-alpes.fr/Anglica/Aegypti29_johnson.htm",
+    "publisher": "University of Grenoble, Roman law library"
+   }
+  ],
+  "added": "2026-12-24",
+  "set": 4
+ },
+ {
+  "id": "children-killed",
+  "kind": "event",
+  "event": "birth",
+  "bible": "Herod killed the young boys of Bethlehem.",
+  "bible_ref": "Matthew 2:16",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A16&version=WEB",
+  "bible_quote": "killed all the male children who were in Bethlehem",
+  "outside": "Josephus does not report this. He does say that Herod was cruel to all and killed his own sons.",
+  "outside_source_id": "josephus-herod",
+  "outside_name": null,
+  "strength": "possible",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Herod killed the young boys of Bethlehem.",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A16&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Josephus does not report this. He does say that Herod was cruel to all and killed his own sons.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVII",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "note",
+    "text": "No other gospel, and not Josephus, has the story. Many people doubt it.",
+    "url": "https://en.wikipedia.org/wiki/Massacre_of_the_Innocents",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "Josephus tells of the murder of three sons of Herod, but not of this event.",
+    "url": "https://en.wikipedia.org/wiki/Massacre_of_the_Innocents",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "added": "2026-12-24",
+  "set": 4
+ },
+ {
+  "id": "bethlehem-town",
+  "kind": "place",
+  "event": "birth",
+  "bible": "Jesus was born in Bethlehem of Judea.",
+  "bible_ref": "Matthew 2:1",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A1&version=WEB",
+  "bible_quote": "Bethlehem of Judea",
+  "outside": "A clay seal shows that Bethlehem was a town centuries before Jesus.",
+  "outside_source_id": "bethlehem-seal",
+  "outside_name": null,
+  "strength": "indirect",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Jesus was born in Bethlehem of Judea.",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A1&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "A clay seal shows that Bethlehem was a town centuries before Jesus.",
+    "url": "https://en.wikipedia.org/wiki/Bethlehem",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "One dig found no remains in Bethlehem from the time of Herod. This does not prove that the town was empty.",
+    "url": "https://archive.archaeology.org/0511/abstracts/jesus.html",
+    "publisher": "Archaeology Magazine"
+   }
+  ],
+  "added": "2026-12-24",
+  "set": 4
  }
 ]

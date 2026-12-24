@@ -2,7 +2,7 @@
  {
   "id": "birth",
   "title": "Birth",
-  "outside_evidence": "No writer outside the church reported his birth at that time. Celsus wrote about it much later, and he argued against the Christian story.",
+  "outside_evidence": "No writer outside the church reported his birth at that time. Outside evidence supports the setting: King Herod, his son Archelaus, Quirinius and his census, and Nazareth.",
   "date_reason": "Matthew and Luke put the birth in the days of King Herod, who is usually said to have died in 4 BCE.",
   "claim_ids": [
    "birth-date",
@@ -11,7 +11,9 @@
    "david",
    "nazareth",
    "mother-mary",
-   "birth-story-critic"
+   "birth-story-critic",
+   "star",
+   "egypt"
   ],
   "source_ids": [
    "matthew",
@@ -29,7 +31,24 @@
    "origen-cave",
    "ignatius-ephesians",
    "africanus-family",
-   "aristides"
+   "aristides",
+   "papyrus-4",
+   "papyrus-1",
+   "secundus-stone",
+   "egypt-census-order",
+   "caesarea-nazareth",
+   "bethlehem-seal",
+   "priscilla-mary",
+   "josephus-herod",
+   "irenaeus-birth-year",
+   "clement-birth-year",
+   "tertullian-census",
+   "infancy-james",
+   "justin-apology",
+   "eusebius-nativity",
+   "jerome-bethlehem",
+   "odes-solomon",
+   "ascension-isaiah"
   ],
   "event_ids": [
    "herod-dies",
@@ -45,7 +64,13 @@
    "nazareth",
    "census",
    "judas-galilean",
-   "james-family"
+   "james-family",
+   "herod-king",
+   "archelaus",
+   "quirinius",
+   "census-home",
+   "children-killed",
+   "bethlehem-town"
   ],
   "footnotes": [
    {
@@ -65,6 +90,18 @@
     "text": "Most scholars prefer 6 to 4 BCE.",
     "url": "https://en.wikipedia.org/wiki/Chronology_of_Jesus",
     "publisher": "Wikipedia"
+   },
+   {
+    "field": "outside_evidence",
+    "text": "Josephus names Herod and Archelaus.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVII",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "outside_evidence",
+    "text": "A tombstone names Quirinius and his census.",
+    "url": "https://armyofromanpalestine.com/0201",
+    "publisher": "Army of Roman Palestine"
    }
   ]
  },

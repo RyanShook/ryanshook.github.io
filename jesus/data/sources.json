@@ -886,7 +886,7 @@
    "held_by": "National Library of France, Paris",
    "contains": "Parts of Luke",
    "image_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P4",
-   "note": "Papyrus 75 has a large part of Luke."
+   "note": "It has the lines where Mary gives birth. Papyrus 75 has a large part of Luke."
   },
   "disputes": [
    {
@@ -936,6 +936,12 @@
     "text": "Papyrus 4: place",
     "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P4",
     "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 4 has Luke 2:6-7.",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_4",
+    "publisher": "Wikipedia"
    }
   ],
   "viewpoint": "follower",
@@ -7210,5 +7216,1146 @@
   ],
   "added": "2026-12-24",
   "short_title": "Alexander bone box"
+ },
+ {
+  "id": "papyrus-4",
+  "title": "Papyrus 4",
+  "author": "Unknown copyist",
+  "kind": "primary",
+  "category": "manuscript",
+  "date_start": 150,
+  "date_end": 399,
+  "date_note": "Third century CE by one catalogue. Published estimates run from the late second century to the fourth.",
+  "date_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P4",
+  "gap_years": [
+   120,
+   369
+  ],
+  "language": "Greek",
+  "reference": "Parts of Luke 1 to 6",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Papyrus_4",
+  "summary": "It has parts of Luke 1 and the lines where Mary gives birth (Luke 2:6-7).",
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Third century CE by one catalogue. Published estimates run from the late second century to the fourth.",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P4",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Parts of Luke 1 to 6",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_4",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "held_by",
+    "text": "National Library of France, Paris",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P4",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "date",
+    "text": "Opinions differ on its age.",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_4",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "held_by": "National Library of France, Paris",
+  "added": "2026-12-24",
+  "set": 4
+ },
+ {
+  "id": "papyrus-1",
+  "title": "Papyrus 1",
+  "author": "Unknown copyist",
+  "kind": "primary",
+  "category": "manuscript",
+  "date_start": 200,
+  "date_end": 299,
+  "date_note": "Third century CE.",
+  "date_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P1",
+  "gap_years": [
+   170,
+   269
+  ],
+  "language": "Greek",
+  "reference": "Matthew 1:1-9, 12, 14-20",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Papyrus_1",
+  "summary": "One leaf from Egypt. It has the family line of Jesus and the start of the birth story in Matthew.",
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Third century CE.",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P1",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Matthew 1:1-9, 12, 14-20",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_1",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "held_by",
+    "text": "University of Pennsylvania",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P1",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   }
+  ],
+  "held_by": "University of Pennsylvania",
+  "added": "2026-12-24",
+  "set": 4
+ },
+ {
+  "id": "infancy-james",
+  "title": "Infancy Gospel of James",
+  "author": "The text names James. The real author is unknown",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 140,
+  "date_end": 170,
+  "date_note": "Estimated at 140 to 170 CE.",
+  "date_url": "https://www.earlychristianwritings.com/infancyjames.html",
+  "gap_years": [
+   110,
+   140
+  ],
+  "language": "Greek",
+  "reference": "Infancy Gospel of James 18",
+  "quote": "And he found a cave there, and led her into it",
+  "translation": "Alexander Walker, Ante-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/0847.htm",
+  "summary": "A later story about Mary and the birth. It adds a cave near Bethlehem and a midwife. It shows what some Christians believed, not what happened.",
+  "status": "disputed",
+  "earliest_manuscript": {
+   "name": "Papyrus Bodmer 5",
+   "date_start": 200,
+   "date_end": 399,
+   "url": "https://en.wikipedia.org/wiki/Gospel_of_James"
+  },
+  "disputes": [
+   {
+    "text": "The author claims to be James, but the real author is unknown.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_James"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 140 to 170 CE.",
+    "url": "https://www.earlychristianwritings.com/infancyjames.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "quote",
+    "text": "Infancy Gospel of James 18. Alexander Walker, Ante-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/0847.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Infancy Gospel of James 18",
+    "url": "https://www.newadvent.org/fathers/0847.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus Bodmer 5",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_James",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "independence",
+    "text": "It uses Matthew and Luke. The cave is not in them, and Justin also knew it.",
+    "url": "https://www.earlychristianwritings.com/infancyjames.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "dispute",
+    "text": "The author claims to be James, but the real author is unknown.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_James",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "link": {
+   "level": "unknown",
+   "person": null,
+   "how": "The text claims to be by James, but it was written long after he died.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "The text claims to be by James, but it was written long after he died.",
+     "url": "https://www.earlychristianwritings.com/infancyjames.html",
+     "publisher": "Early Christian Writings"
+    }
+   ]
+  },
+  "viewpoint": "follower",
+  "independence": "repeats Christians",
+  "independence_note": "It uses Matthew and Luke. The cave is not in them, and Justin also knew it.",
+  "added": "2026-12-24",
+  "set": 4,
+  "short_title": "Infancy Gospel of James"
+ },
+ {
+  "id": "ascension-isaiah",
+  "title": "Ascension of Isaiah",
+  "author": "Unknown. The text names Isaiah",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 70,
+  "date_end": 200,
+  "date_note": "Estimates run from 70 to 200 CE.",
+  "date_url": "https://en.wikipedia.org/wiki/Ascension_of_Isaiah",
+  "gap_years": [
+   40,
+   170
+  ],
+  "language": "Greek, Ethiopic",
+  "reference": "Ascension of Isaiah 11",
+  "quote": "a woman of the family of David the prophet, named Mary, and Virgin",
+  "translation": "R. H. Charles",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.earlychristianwritings.com/text/ascension.html",
+  "summary": "A Christian vision with a birth story. It names Mary, Joseph, Bethlehem and Nazareth. It is a vision, not a report.",
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimates run from 70 to 200 CE.",
+    "url": "https://en.wikipedia.org/wiki/Ascension_of_Isaiah",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Ascension of Isaiah 11. R. H. Charles",
+    "url": "https://www.earlychristianwritings.com/text/ascension.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Ascension of Isaiah 11",
+    "url": "https://www.earlychristianwritings.com/text/ascension.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "date",
+    "text": "Another list says 150 to 200 CE.",
+    "url": "https://www.earlychristianwritings.com/ascension.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "independence",
+    "text": "It agrees with Matthew on some points, for example that Joseph wanted to leave Mary. It may use Matthew. This is our reading.",
+    "url": "https://www.earlychristianwritings.com/text/ascension.html",
+    "publisher": "Early Christian Writings"
+   }
+  ],
+  "link": {
+   "level": "unknown",
+   "person": null,
+   "how": "The author is unknown. We know of no link to an apostle.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "The author is unknown. We know of no link to an apostle.",
+     "url": "https://en.wikipedia.org/wiki/Ascension_of_Isaiah",
+     "publisher": "Wikipedia"
+    }
+   ]
+  },
+  "viewpoint": "follower",
+  "independence": "unknown",
+  "independence_note": "It agrees with Matthew on some points, for example that Joseph wanted to leave Mary. It may use Matthew. This is our reading.",
+  "added": "2026-12-24",
+  "set": 4
+ },
+ {
+  "id": "odes-solomon",
+  "title": "Odes of Solomon, Ode 19",
+  "author": "Unknown",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 100,
+  "date_end": 200,
+  "date_note": "Estimated at 100 to 200 CE. It could also be from the first or third century.",
+  "date_url": "https://www.earlychristianwritings.com/odes.html",
+  "gap_years": [
+   70,
+   170
+  ],
+  "language": "Syriac",
+  "reference": "Ode 19",
+  "quote": "So the Virgin became a mother with great mercies",
+  "translation": "James Charlesworth",
+  "quote_rights": "may be in copyright; keep it short",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.earlychristianwritings.com/text/odes.html",
+  "summary": "An early Christian song about a virgin who has a son. It does not name Jesus or Mary in these lines.",
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 100 to 200 CE. It could also be from the first or third century.",
+    "url": "https://www.earlychristianwritings.com/odes.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "quote",
+    "text": "Ode 19. James Charlesworth",
+    "url": "https://www.earlychristianwritings.com/text/odes.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Ode 19",
+    "url": "https://www.earlychristianwritings.com/text/odes.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "independence",
+    "text": "It is a song, and it gives no place or date. It is weak evidence for an event.",
+    "url": "https://www.earlychristianwritings.com/text/odes.html",
+    "publisher": "Early Christian Writings"
+   }
+  ],
+  "link": {
+   "level": "unknown",
+   "person": null,
+   "how": "The author is unknown. We know of no link to an apostle.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "The author is unknown. We know of no link to an apostle.",
+     "url": "https://en.wikipedia.org/wiki/Odes_of_Solomon",
+     "publisher": "Wikipedia"
+    }
+   ]
+  },
+  "viewpoint": "follower",
+  "independence": "unknown",
+  "independence_note": "It is a song, and it gives no place or date. It is weak evidence for an event.",
+  "added": "2026-12-24",
+  "set": 4,
+  "short_title": "Odes of Solomon"
+ },
+ {
+  "id": "irenaeus-birth-year",
+  "title": "Against Heresies, on the year of the birth",
+  "author": "Irenaeus of Lyons",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 174,
+  "date_end": 189,
+  "date_note": "Another estimate is 175 to 185 CE.",
+  "date_url": "https://www.earlychristianwritings.com/irenaeus.html",
+  "gap_years": [
+   144,
+   159
+  ],
+  "language": "Greek",
+  "reference": "Against Heresies 3.21.3",
+  "quote": "our Lord was born about the forty-first year of the reign of Augustus",
+  "translation": "Roberts and Rambaut, Ante-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/0103321.htm",
+  "summary": "Irenaeus gives a year for the birth. If he counts from 43 BCE, the year is about 3 BCE. This is our calculation.",
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Another estimate is 175 to 185 CE.",
+    "url": "https://www.earlychristianwritings.com/irenaeus.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "quote",
+    "text": "Against Heresies 3.21.3. Roberts and Rambaut, Ante-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/0103321.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Against Heresies 3.21.3",
+    "url": "https://www.newadvent.org/fathers/0103321.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "independence",
+    "text": "He does not say how he knows the year. It does not agree with the usual date for the death of Herod, 4 BCE.",
+    "url": "https://www.newadvent.org/fathers/0103321.htm",
+    "publisher": "New Advent"
+   }
+  ],
+  "link": {
+   "level": "knew_their_students",
+   "person": "Polycarp",
+   "how": "Irenaeus says that he saw Polycarp in his early youth.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Irenaeus says that he saw Polycarp in his early youth.",
+     "url": "https://www.newadvent.org/fathers/0103303.htm",
+     "publisher": "New Advent"
+    }
+   ]
+  },
+  "viewpoint": "follower",
+  "independence": "unknown",
+  "independence_note": "He does not say how he knows the year. It does not agree with the usual date for the death of Herod, 4 BCE.",
+  "added": "2026-12-24",
+  "set": 4,
+  "short_title": "Irenaeus, birth year"
+ },
+ {
+  "id": "clement-birth-year",
+  "title": "Stromata, on the year of the birth",
+  "author": "Clement of Alexandria",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 182,
+  "date_end": 202,
+  "date_note": "Estimated at 182 to 202 CE.",
+  "date_url": "https://www.earlychristianwritings.com/clement.html",
+  "gap_years": [
+   152,
+   172
+  ],
+  "language": "Greek",
+  "reference": "Stromata 1.21",
+  "quote": "And our Lord was born in the twenty-eighth year, when first the census was ordered to be taken in the reign of Augustus.",
+  "translation": "William Wilson, Ante-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/02101.htm",
+  "summary": "Clement gives a year, and says that some people also gave a day. His count points to about 3 or 2 BCE. This is our calculation.",
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 182 to 202 CE.",
+    "url": "https://www.earlychristianwritings.com/clement.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "quote",
+    "text": "Stromata 1.21. William Wilson, Ante-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/02101.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Stromata 1.21",
+    "url": "https://www.newadvent.org/fathers/02101.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "He counts 194 years from the birth to the death of the emperor Commodus.",
+    "url": "https://www.newadvent.org/fathers/02101.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "independence",
+    "text": "He uses Luke as his proof.",
+    "url": "https://www.newadvent.org/fathers/02101.htm",
+    "publisher": "New Advent"
+   }
+  ],
+  "link": {
+   "level": "unknown",
+   "person": null,
+   "how": "We found no statement in this text that he met a student of an apostle.",
+   "certainty": "our reading",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "We found no statement in this text that he met a student of an apostle.",
+     "url": "https://www.newadvent.org/fathers/02101.htm",
+     "publisher": "New Advent"
+    }
+   ]
+  },
+  "viewpoint": "follower",
+  "independence": "repeats Christians",
+  "independence_note": "He uses Luke as his proof.",
+  "added": "2026-12-24",
+  "set": 4,
+  "short_title": "Clement, birth year"
+ },
+ {
+  "id": "tertullian-census",
+  "title": "Against Marcion, on the census",
+  "author": "Tertullian of Carthage",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 197,
+  "date_end": 220,
+  "date_note": "The works of Tertullian are dated to 197 to 220 CE.",
+  "date_url": "https://www.earlychristianwritings.com/tertullian.html",
+  "gap_years": [
+   167,
+   190
+  ],
+  "language": "Latin",
+  "reference": "Against Marcion 4.19",
+  "quote": "at this very time a census had been taken in Judæa by Sentius Saturninus",
+  "translation": "Peter Holmes, Ante-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/03124.htm",
+  "summary": "Tertullian joins the birth to a census by Saturninus, not by Quirinius. Saturninus governed Syria while Herod was king, so this date fits Matthew better.",
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [
+   {
+    "text": "We found no other ancient writer who reports this census.",
+    "url": "https://en.wikipedia.org/wiki/Census_of_Quirinius"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "The works of Tertullian are dated to 197 to 220 CE.",
+    "url": "https://www.earlychristianwritings.com/tertullian.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "quote",
+    "text": "Against Marcion 4.19. Peter Holmes, Ante-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/03124.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Against Marcion 4.19",
+    "url": "https://www.newadvent.org/fathers/03124.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "dispute",
+    "text": "We found no other ancient writer who reports this census.",
+    "url": "https://en.wikipedia.org/wiki/Census_of_Quirinius",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "Josephus names Saturninus as president of Syria in the time of Herod.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVI",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "independence",
+    "text": "The name Saturninus is not in Luke, so he did not get it there. He does not name his source.",
+    "url": "https://www.newadvent.org/fathers/03124.htm",
+    "publisher": "New Advent"
+   }
+  ],
+  "link": {
+   "level": "unknown",
+   "person": null,
+   "how": "Tertullian does not say that he met an apostle or a student of one.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Tertullian does not say that he met an apostle or a student of one.",
+     "url": "https://www.newadvent.org/fathers/03124.htm",
+     "publisher": "New Advent"
+    }
+   ]
+  },
+  "viewpoint": "follower",
+  "independence": "unknown",
+  "independence_note": "The name Saturninus is not in Luke, so he did not get it there. He does not name his source.",
+  "added": "2026-12-24",
+  "set": 4,
+  "short_title": "Tertullian on the census"
+ },
+ {
+  "id": "eusebius-nativity",
+  "title": "Life of Constantine, on the church at Bethlehem",
+  "author": "Eusebius of Caesarea",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 337,
+  "date_end": 339,
+  "date_note": "He did not finish it before he died in 339 CE. The start year is our estimate.",
+  "date_url": "https://en.wikipedia.org/wiki/Life_of_Constantine",
+  "gap_years": [
+   307,
+   309
+  ],
+  "language": "Greek",
+  "reference": "Life of Constantine 3.43",
+  "quote": "one at the grotto which had been the scene of the Saviour's birth",
+  "translation": "E. C. Richardson, Nicene and Post-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/25023.htm",
+  "summary": "Eusebius says that Helena, the mother of the emperor, built a church at the cave in Bethlehem. The church there today is on the same site.",
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "He did not finish it before he died in 339 CE. The start year is our estimate.",
+    "url": "https://en.wikipedia.org/wiki/Life_of_Constantine",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Life of Constantine 3.43. E. C. Richardson, Nicene and Post-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/25023.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Life of Constantine 3.43",
+    "url": "https://www.newadvent.org/fathers/25023.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "The first church was on the site of the present one. A visitor named it in 333.",
+    "url": "https://en.wikipedia.org/wiki/Church_of_the_Nativity",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "independence",
+    "text": "He repeats the church tradition. Origen named the cave about 90 years earlier.",
+    "url": "https://www.newadvent.org/fathers/04161.htm",
+    "publisher": "New Advent"
+   }
+  ],
+  "link": {
+   "level": "unknown",
+   "person": null,
+   "how": "He wrote about 300 years after the crucifixion. He reports a tradition about the place.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "He wrote about 300 years after the crucifixion. He reports a tradition about the place.",
+     "url": "https://www.newadvent.org/fathers/25023.htm",
+     "publisher": "New Advent"
+    }
+   ]
+  },
+  "viewpoint": "follower",
+  "independence": "repeats Christians",
+  "independence_note": "He repeats the church tradition. Origen named the cave about 90 years earlier.",
+  "added": "2026-12-24",
+  "set": 4,
+  "short_title": "Eusebius on Bethlehem"
+ },
+ {
+  "id": "jerome-bethlehem",
+  "title": "Letter 58, on Bethlehem",
+  "author": "Jerome",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 386,
+  "date_end": 420,
+  "date_note": "He lived in Bethlehem in his last years and died in 420 CE. The start year is our estimate.",
+  "date_url": "https://en.wikipedia.org/wiki/Jerome",
+  "gap_years": [
+   356,
+   390
+  ],
+  "language": "Latin",
+  "reference": "Letter 58.3",
+  "quote": "in the very cave where the infant Christ had uttered His earliest cry lamentation was made for the paramour of Venus",
+  "translation": "W. H. Fremantle, Nicene and Post-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/3001058.htm",
+  "summary": "Jerome lived in Bethlehem. He says that pagans had used the cave for the god Adonis before the church was built.",
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "He lived in Bethlehem in his last years and died in 420 CE. The start year is our estimate.",
+    "url": "https://en.wikipedia.org/wiki/Jerome",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Letter 58.3. W. H. Fremantle, Nicene and Post-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/3001058.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Letter 58.3",
+    "url": "https://www.newadvent.org/fathers/3001058.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "independence",
+    "text": "He repeats the tradition of the place. Some readers can say that the pagan use came first. Jerome does not test this. This is our reading.",
+    "url": "https://www.newadvent.org/fathers/3001058.htm",
+    "publisher": "New Advent"
+   }
+  ],
+  "link": {
+   "level": "unknown",
+   "person": null,
+   "how": "He wrote more than 350 years after the crucifixion.",
+   "certainty": "our reading",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "He wrote more than 350 years after the crucifixion.",
+     "url": "https://en.wikipedia.org/wiki/Jerome",
+     "publisher": "Wikipedia"
+    }
+   ]
+  },
+  "viewpoint": "follower",
+  "independence": "repeats Christians",
+  "independence_note": "He repeats the tradition of the place. Some readers can say that the pagan use came first. Jerome does not test this. This is our reading.",
+  "added": "2026-12-24",
+  "set": 4,
+  "short_title": "Jerome on Bethlehem"
+ },
+ {
+  "id": "josephus-herod",
+  "title": "Antiquities, on the death of King Herod",
+  "author": "Flavius Josephus",
+  "kind": "primary",
+  "category": "jewish",
+  "date_start": 93,
+  "date_end": 94,
+  "date_note": "Finished about 93 or 94 CE.",
+  "date_url": "https://josephusandjesus.com",
+  "gap_years": [
+   63,
+   64
+  ],
+  "language": "Greek",
+  "reference": "Antiquities 17.8.1",
+  "quote": "having reigned, since he had procured Antigonus to be slain, thirty-four years; but since he had been declared king by the Romans, thirty-seven",
+  "translation": "William Whiston",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVII",
+  "summary": "Josephus tells of the last days of Herod and an eclipse of the moon before he died. These facts give the date of his death, and so the latest date for the birth in Matthew.",
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Finished about 93 or 94 CE.",
+    "url": "https://josephusandjesus.com",
+    "publisher": "T. C. Schmidt"
+   },
+   {
+    "field": "quote",
+    "text": "Antiquities 17.8.1. William Whiston",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVII",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Antiquities 17.8.1",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVII",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "summary",
+    "text": "He reports the eclipse.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVII",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "independence",
+    "text": "It confirms the rulers in the birth story, not the birth.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVII",
+    "publisher": "Wikisource"
+   }
+  ],
+  "link": {
+   "level": "outside",
+   "person": null,
+   "how": "Josephus was not a Christian. This text does not name Jesus.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Josephus was not a Christian. This text does not name Jesus.",
+     "url": "https://earlychristianwritings.com/testimonium.html",
+     "publisher": "Early Christian Writings"
+    }
+   ]
+  },
+  "viewpoint": "neutral",
+  "independence": "does not mention Jesus",
+  "independence_note": "It confirms the rulers in the birth story, not the birth.",
+  "credibility": {
+   "who": "Josephus was a Jewish priest and a general in Galilee. Later he became a Roman citizen.",
+   "trust": "He was born in 37 CE, and he knew Jerusalem before it fell. He was not a Christian.",
+   "caution": "He wrote for Roman patrons. Christians copied his books and changed one passage about Jesus.",
+   "footnotes": [
+    {
+     "field": "credibility.who",
+     "text": "He was a priest by birth and a general in Galilee.",
+     "url": "https://www.earlychristianwritings.com/josephus.html",
+     "publisher": "Early Christian Writings"
+    },
+    {
+     "field": "credibility.trust",
+     "text": "He says that he was born in the first year of the emperor Gaius.",
+     "url": "https://en.wikisource.org/wiki/The_Life_of_Flavius_Josephus",
+     "publisher": "Wikisource"
+    },
+    {
+     "field": "credibility.trust",
+     "text": "Origen says that he did not accept Jesus as the Christ.",
+     "url": "https://earlychristianwritings.com/testimonium.html",
+     "publisher": "Early Christian Writings"
+    },
+    {
+     "field": "credibility.caution",
+     "text": "He received a pension from Roman emperors.",
+     "url": "https://www.earlychristianwritings.com/josephus.html",
+     "publisher": "Early Christian Writings"
+    },
+    {
+     "field": "credibility.caution",
+     "text": "A Christian changed one passage.",
+     "url": "https://hrcak.srce.hr/file/501953",
+     "publisher": "Hrčak open-access journal (review of T. C. Schmidt)"
+    }
+   ]
+  },
+  "added": "2026-12-24",
+  "set": 4,
+  "short_title": "Josephus on Herod"
+ },
+ {
+  "id": "secundus-stone",
+  "title": "Tombstone of Aemilius Secundus",
+  "author": "Archaeological find",
+  "kind": "primary",
+  "category": "archaeology",
+  "date_start": 9,
+  "date_end": 50,
+  "date_note": "First century CE. One catalogue says 9 to 50 CE.",
+  "date_url": "https://armyofromanpalestine.com/0201",
+  "gap_years": null,
+  "language": "Latin",
+  "reference": "Found in Beirut before 1674",
+  "quote": "At the command of Quirinius, I carried out a census of the district of Apamea involving 117,000 citizens.",
+  "translation": "Fred Baxter",
+  "quote_rights": "short quotation; the translation may be in copyright",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://armyofromanpalestine.com/0201",
+  "summary": "A Roman officer says that he counted the people of a city in Syria for Quirinius. So the governor that Luke names was real, and he did take a census.",
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [
+   {
+    "text": "The stone does not name Judaea or Jesus. It does not solve the problem of the date in Luke.",
+    "url": "https://armyofromanpalestine.com/0201"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "First century CE. One catalogue says 9 to 50 CE.",
+    "url": "https://armyofromanpalestine.com/0201",
+    "publisher": "Army of Roman Palestine"
+   },
+   {
+    "field": "quote",
+    "text": "Found in Beirut before 1674. Fred Baxter",
+    "url": "https://armyofromanpalestine.com/0201",
+    "publisher": "Army of Roman Palestine"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Found in Beirut before 1674",
+    "url": "https://armyofromanpalestine.com/0201",
+    "publisher": "Army of Roman Palestine"
+   },
+   {
+    "field": "dispute",
+    "text": "The stone does not name Judaea or Jesus. It does not solve the problem of the date in Luke.",
+    "url": "https://armyofromanpalestine.com/0201",
+    "publisher": "Army of Roman Palestine"
+   },
+   {
+    "field": "held_by",
+    "text": "National Archaeological Museum, Venice",
+    "url": "https://en.wikipedia.org/wiki/Stele_of_Quintus_Aemilius_Secundus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "held_by": "National Archaeological Museum, Venice",
+  "added": "2026-12-24",
+  "set": 4,
+  "short_title": "Stone of Secundus"
+ },
+ {
+  "id": "egypt-census-order",
+  "title": "Census order of Vibius Maximus",
+  "author": "Archaeological find",
+  "kind": "primary",
+  "category": "archaeology",
+  "date_start": 104,
+  "date_end": 104,
+  "date_note": "104 CE.",
+  "date_url": "https://droitromain.univ-grenoble-alpes.fr/Anglica/Aegypti29_johnson.htm",
+  "gap_years": null,
+  "language": "Greek",
+  "reference": "Papyrus from Egypt, British Library 904",
+  "quote": "to order all persons absent from their homes for any reason whatsoever to return to their homes",
+  "translation": "Johnson, Coleman-Norton and Bourne, 1961",
+  "quote_rights": "short quotation; the translation may be in copyright",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://droitromain.univ-grenoble-alpes.fr/Anglica/Aegypti29_johnson.htm",
+  "summary": "A Roman governor tells people to go home for a census. Luke tells of a similar journey.",
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [
+   {
+    "text": "It is from Egypt and about 100 years later. It sends people to their own homes, not to the town of an ancestor.",
+    "url": "https://droitromain.univ-grenoble-alpes.fr/Anglica/Aegypti29_johnson.htm"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "104 CE.",
+    "url": "https://droitromain.univ-grenoble-alpes.fr/Anglica/Aegypti29_johnson.htm",
+    "publisher": "University of Grenoble, Roman law library"
+   },
+   {
+    "field": "quote",
+    "text": "Papyrus from Egypt, British Library 904. Johnson, Coleman-Norton and Bourne, 1961",
+    "url": "https://droitromain.univ-grenoble-alpes.fr/Anglica/Aegypti29_johnson.htm",
+    "publisher": "University of Grenoble, Roman law library"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Papyrus from Egypt, British Library 904",
+    "url": "https://droitromain.univ-grenoble-alpes.fr/Anglica/Aegypti29_johnson.htm",
+    "publisher": "University of Grenoble, Roman law library"
+   },
+   {
+    "field": "dispute",
+    "text": "It is from Egypt and about 100 years later. It sends people to their own homes, not to the town of an ancestor.",
+    "url": "https://droitromain.univ-grenoble-alpes.fr/Anglica/Aegypti29_johnson.htm",
+    "publisher": "University of Grenoble, Roman law library"
+   }
+  ],
+  "added": "2026-12-24",
+  "set": 4,
+  "short_title": "Census order, Egypt"
+ },
+ {
+  "id": "caesarea-nazareth",
+  "title": "Caesarea stone that names Nazareth",
+  "author": "Archaeological find",
+  "kind": "primary",
+  "category": "archaeology",
+  "date_start": 250,
+  "date_end": 399,
+  "date_note": "The synagogue is from the late third or early fourth century CE. The range is our estimate.",
+  "date_url": "https://www.ministrymagazine.org/archive/1975/12/nazareth-attested-in-caesarea-fragments",
+  "gap_years": null,
+  "language": "Hebrew",
+  "reference": "Found at Caesarea in 1962",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://www.ministrymagazine.org/archive/1975/12/nazareth-attested-in-caesarea-fragments",
+  "summary": "A stone list of Jewish priests and their towns. It is the first text outside Christian books that names Nazareth.",
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [
+   {
+    "text": "It is about 300 years later than Jesus. The house in Nazareth is the stronger evidence.",
+    "url": "https://www.ministrymagazine.org/archive/1975/12/nazareth-attested-in-caesarea-fragments"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "The synagogue is from the late third or early fourth century CE. The range is our estimate.",
+    "url": "https://www.ministrymagazine.org/archive/1975/12/nazareth-attested-in-caesarea-fragments",
+    "publisher": "Ministry Magazine"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Found at Caesarea in 1962",
+    "url": "https://www.ministrymagazine.org/archive/1975/12/nazareth-attested-in-caesarea-fragments",
+    "publisher": "Ministry Magazine"
+   },
+   {
+    "field": "dispute",
+    "text": "It is about 300 years later than Jesus. The house in Nazareth is the stronger evidence.",
+    "url": "https://www.ministrymagazine.org/archive/1975/12/nazareth-attested-in-caesarea-fragments",
+    "publisher": "Ministry Magazine"
+   },
+   {
+    "field": "summary",
+    "text": "It is the first non-Christian text that names Nazareth.",
+    "url": "https://en.wikipedia.org/wiki/Nazareth",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "added": "2026-12-24",
+  "set": 4,
+  "short_title": "Nazareth stone"
+ },
+ {
+  "id": "bethlehem-seal",
+  "title": "Bethlehem seal",
+  "author": "Archaeological find",
+  "kind": "primary",
+  "category": "archaeology",
+  "date_start": -800,
+  "date_end": -600,
+  "date_note": "Eighth or seventh century BCE.",
+  "date_url": "https://en.wikipedia.org/wiki/Bethlehem",
+  "gap_years": null,
+  "language": "Hebrew",
+  "reference": "Found in Jerusalem in 2012",
+  "quote": "From the town of Bethlehem to the King",
+  "translation": "Published translation",
+  "quote_rights": "short quotation",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Bethlehem",
+  "summary": "A small clay seal with the name Bethlehem. It shows that the town existed centuries before Jesus.",
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [
+   {
+    "text": "One dig in Bethlehem found no remains from the time of Herod.",
+    "url": "https://archive.archaeology.org/0511/abstracts/jesus.html"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Eighth or seventh century BCE.",
+    "url": "https://en.wikipedia.org/wiki/Bethlehem",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Found in Jerusalem in 2012. Published translation",
+    "url": "https://en.wikipedia.org/wiki/Bethlehem",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Found in Jerusalem in 2012",
+    "url": "https://en.wikipedia.org/wiki/Bethlehem",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "One dig in Bethlehem found no remains from the time of Herod.",
+    "url": "https://archive.archaeology.org/0511/abstracts/jesus.html",
+    "publisher": "Archaeology Magazine"
+   }
+  ],
+  "added": "2026-12-24",
+  "set": 4
+ },
+ {
+  "id": "priscilla-mary",
+  "title": "Painting of Mary and child, Catacomb of Priscilla",
+  "author": "Archaeological find",
+  "kind": "primary",
+  "category": "archaeology",
+  "date_start": 200,
+  "date_end": 250,
+  "date_note": "First half of the third century CE, probably 230 to 240.",
+  "date_url": "https://en.wikipedia.org/wiki/Catacomb_of_Priscilla",
+  "gap_years": null,
+  "language": null,
+  "reference": "Rome",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Catacomb_of_Priscilla",
+  "summary": "A wall painting of Mary with the child Jesus. It shows what Christians believed, about 200 years after Jesus.",
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "First half of the third century CE, probably 230 to 240.",
+    "url": "https://en.wikipedia.org/wiki/Catacomb_of_Priscilla",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Rome",
+    "url": "https://en.wikipedia.org/wiki/Catacomb_of_Priscilla",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "added": "2026-12-24",
+  "set": 4,
+  "short_title": "Mary in the catacomb"
  }
 ]
