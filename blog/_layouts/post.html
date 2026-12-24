@@ -1,0 +1,174 @@
+---
+layout: default
+panel_includes:
+  - toc
+tail_includes:
+  - related-posts
+  - post-nav
+script_includes:
+  - comment
+---
+
+{% include lang.html %}
+
+{% include toc-status.html %}
+
+<article class="px-1" data-toc="{{ enable_toc }}">
+  <header>
+    <h1 data-toc-skip>{{ page.title }}</h1>
+    {% if page.description %}
+      <p class="post-desc fw-light mb-4">{{ page.description }}</p>
+    {% endif %}
+
+    <div class="post-meta text-muted">
+      <!-- published date -->
+      <span>
+        {{ site.data.locales[lang].post.posted }}
+        {% include datetime.html date=page.date tooltip=true lang=lang %}
+      </span>
+
+      <!-- lastmod date -->
+      {% if page.last_modified_at and page.last_modified_at != page.date %}
+        <span>
+          {{ site.data.locales[lang].post.updated }}
+          {% include datetime.html date=page.last_modified_at tooltip=true lang=lang %}
+        </span>
+      {% endif %}
+
+      {% if page.image %}
+        {% capture src %}src="{{ page.image.path | default: page.image }}"{% endcapture %}
+        {% capture class %}class="preview-img{% if page.image.no_bg %}{{ ' no-bg' }}{% endif %}"{% endcapture %}
+        {% capture alt %}alt="{{ page.image.alt | xml_escape | default: "Preview Image" }}"{% endcapture %}
+
+        {% if page.image.lqip %}
+          {%- capture lqip -%}lqip="{{ page.image.lqip }}"{%- endcapture -%}
+        {% endif %}
+
+        <div class="mt-3 mb-3">
+          <img {{ src }} {{ class }} {{ alt }} w="1200" h="630" {{ lqip }}>
+{% comment %} Image alt text lives only in the img alt attribute, for accessibility and SEO. It is never rendered as visible text or a caption under a photo. {% endcomment %}
+        </div>
+      {% endif %}
+
+      <div class="d-flex justify-content-between">
+        <span>
+          {% if page.author %}
+            {% assign authors = page.author %}
+          {% elsif page.authors %}
+            {% assign authors = page.authors %}
+          {% endif %}
+
+          {{ site.data.locales[lang].post.written_by }}
+
+          <em>
+            {% if authors %}
+              {% for author in authors %}
+                {% if site.data.authors[author].url -%}
+                  <a href="{{ site.data.authors[author].url }}">{{ site.data.authors[author].name }}</a>
+                {%- else -%}
+                  {{ site.data.authors[author].name }}
+                {%- endif %}
+                {% unless forloop.last %}{{ '</em>, <em>' }}{% endunless %}
+              {% endfor %}
+            {% else %}
+              <a href="{{ site.social.links[0] }}">{{ site.social.name }}</a>
+            {% endif %}
+          </em>
+        </span>
+
+        <div>
+          {% if site.pageviews.provider and site.analytics[site.pageviews.provider].id %}
+            <span>
+              <em id="pageviews">
+                <i class="fas fa-spinner fa-spin small"></i>
+              </em>
+              {{ site.data.locales[lang].post.pageview_measure }}
+            </span>
+          {% endif %}
+
+          {% include read-time.html content=content prompt=true lang=lang %}
+        </div>
+      </div>
+    </div>
+  </header>
+
+  {% if enable_toc %}
+    {%- comment -%}
+      Mobile-only inline Contents — replaces Chirpy's <dialog id="toc-popup">
+      modal. Sits below the header image, just before the body. The right
+      rail still renders the same TOC on desktop via panel_includes: toc;
+      we mirror its DOM nodes into #rs-toc-mobile-nav so this list
+      stays in sync without re-running tocbot.
+    {%- endcomment -%}
+    <details class="rs-toc-mobile">
+      <summary>{{- site.data.locales[lang].panel.toc | default: 'Contents' -}}</summary>
+      <nav id="rs-toc-mobile-nav" aria-label="Contents"></nav>
+    </details>
+  {% endif %}
+
+  <div class="content">
+    {{ content }}
+  </div>
+
+  <div class="post-tail-wrapper text-muted">
+    {% if page.categories.size > 0 %}
+      <div class="post-meta mb-3">
+        <i class="far fa-folder-open fa-fw me-1"></i>
+        {% for category in page.categories %}
+          <a href="{{ site.baseurl }}/categories/{{ category | slugify | url_encode }}/">{{ category }}</a>
+          {%- unless forloop.last -%},{%- endunless -%}
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    {% if page.tags.size > 0 %}
+      <div class="post-tags">
+        <i class="fa fa-tags fa-fw me-1"></i>
+        {% for tag in page.tags %}
+          <a
+            href="{{ site.baseurl }}/tags/{{ tag | slugify | url_encode }}/"
+            class="post-tag no-text-decoration"
+          >
+            {{- tag -}}
+          </a>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    <div class="post-tail-bottom d-flex justify-content-end align-items-center mt-5 pb-2">
+      {% include post-sharing.html lang=lang %}
+    </div>
+  </div>
+</article>
+
+{% if enable_toc %}
+  {%- comment -%}
+    Block comments only inside this script — the layout: compress
+    pipeline collapses newlines, which would turn // line comments
+    into a single comment that swallows the rest of the script.
+  {%- endcomment -%}
+  <script>
+    (function () {
+      var sync = function () {
+        var src = document.getElementById('toc');
+        var dst = document.getElementById('rs-toc-mobile-nav');
+        if (!src || !dst || !src.children.length) { return false; }
+        while (dst.firstChild) { dst.removeChild(dst.firstChild); }
+        for (var i = 0; i < src.children.length; i++) {
+          dst.appendChild(src.children[i].cloneNode(true));
+        }
+        return true;
+      };
+      var attempts = 0;
+      var tick = function () {
+        if (sync() || ++attempts > 40) { return; }
+        setTimeout(tick, 100);
+      };
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', tick);
+      } else {
+        tick();
+      }
+    })();
+  </script>
+{% endif %}

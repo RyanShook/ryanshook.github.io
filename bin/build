@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# Build all of ryanshook.org into _site/: the static root site plus the Jekyll blog.
+# The publish workflow runs this same script.
+#
+# First time only:  (cd blog && bundle install)
+# Then:             bin/build
+# Preview:          python3 -m http.server 4173 -d _site
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+rm -rf _site
+mkdir _site
+
+# Root site: copy every top-level file and folder as it is. The glob skips dotfiles.
+for path in *; do
+  case "$path" in
+    blog | bin | _*) continue ;;
+  esac
+  cp -R "$path" _site/
+done
+find _site -name '.*' -type f -delete
+
+# Blog: _config.yml sets baseurl "/blog", so it must be served from _site/blog.
+(cd blog && JEKYLL_ENV=production bundle exec jekyll build -d ../_site/blog)
+
+# GitHub Pages only uses a 404 page at the top level of the site.
+if [ ! -e _site/404.html ]; then
+  cp _site/blog/404.html _site/404.html
+fi
