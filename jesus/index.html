@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who was Jesus? The historical sources | Ryan Shook</title>
+<link rel="canonical" href="https://ryanshook.org/jesus/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="description" content="Explore the ancient sources about Jesus of Nazareth: who wrote them, when, what they say, and where scholars disagree.">
+<meta name="theme-color" content="#18181b">
+<meta property="og:title" content="Who was Jesus? The historical sources">
+<meta property="og:description" content="Explore the ancient sources about Jesus of Nazareth: who wrote them, when, what they say, and where scholars disagree.">
+<meta property="og:url" content="https://ryanshook.org/jesus/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ryan Shook">
+<meta property="og:image" content="https://ryanshook.org/jesus/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@ryanshook">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Who was Jesus? The historical sources","author":{"@type":"Person","name":"Ryan Shook","url":"https://ryanshook.org"},"mainEntityOfPage":"https://ryanshook.org/jesus/","about":{"@type":"Person","name":"Jesus of Nazareth"}}
+</script>
+<style>
+:root{
+  --ink:#18181b; --muted:#63636b; --line:#e4e4e7; --surface:#f4f4f5; --paper:#fff;
+  --accent:#fc5f2b; --accent-soft:#feaf95; --accent-ink:#b83a0d;
+  --christian:#fc5f2b; --jewish:#257de0; --roman:#00a888; --physical:#71717a;
+  --sans:'Inter Tight',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+.dark{--jewish:#338ced;--physical:#a1a1aa}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.6 var(--sans);letter-spacing:-.011em;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-weight:700;letter-spacing:-.024em;line-height:1.12;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,45px)}
+button,input{font:inherit;color:inherit;letter-spacing:inherit}
+button{cursor:pointer;background:none;border:0;padding:0;text-align:left}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.gray{background:var(--surface)}
+.dark{background:var(--ink);color:#fff}
+.intro{max-width:640px;margin:16px 0 48px;color:var(--muted);font-size:18px}
+.dark .intro{color:rgba(255,255,255,.74)}
+[hidden]{display:none!important}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav a{text-decoration:none;font-weight:600;font-size:14px;padding:12px 14px;border-radius:99px}
+.nav a:hover{background:var(--surface)}
+.nav .mark{font-weight:700;font-size:22px;letter-spacing:-.022em;padding:0}
+.nav .mark:hover{background:none}
+.nav .mark span{color:var(--accent)}
+
+/* hero */
+.hero{padding:72px 0 88px}
+.hero h1{font-size:clamp(46px,9vw,112px);letter-spacing:-.045em;line-height:.95}
+.hero .lede{max-width:600px;margin:24px 0 56px;font-size:20px;line-height:1.5;color:rgba(255,255,255,.78)}
+.charthead{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between;margin-bottom:20px}
+.charthead h2{font-size:24px;letter-spacing:-.02em}
+.charthead p{color:rgba(255,255,255,.7);font-size:15px;margin-top:4px}
+
+/* chips and legend */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:99px;font-size:14px;font-weight:600;background:var(--paper)}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.dark .chip{background:none;border-color:rgba(255,255,255,.28)}
+.dark .chip:hover{border-color:#fff}
+.dark .chip[aria-pressed=true]{background:#fff;color:var(--ink);border-color:#fff}
+.dot{flex:none;width:10px;height:10px;border-radius:50%;background:var(--c)}
+
+/* range charts */
+.plot{position:relative;--label:270px}
+.row,.axis{display:grid;grid-template-columns:var(--label) 1fr;align-items:center}
+.row{width:100%;min-height:44px;border-radius:8px}
+.row:hover{background:rgba(255,255,255,.06)}
+.light .row:hover{background:var(--surface)}
+.row .name{padding:4px 16px 4px 8px;font-size:15px;font-weight:600;line-height:1.25}
+.row .name small{display:block;font-weight:400;font-size:13px;color:rgba(255,255,255,.62)}
+.light .row .name small{color:var(--muted)}
+.track{position:relative;height:44px}
+.thread{position:absolute;top:50%;height:1px;background:rgba(255,255,255,.22);transform-origin:left;animation:grow .9s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--i)*45ms)}
+.light .thread{height:2px;margin-top:-1px;background:#cfcfd5}
+.bar{position:absolute;top:50%;height:12px;margin-top:-6px;min-width:12px;border-radius:6px;background:var(--c)}
+.bar.end{background:var(--paper);border:3px solid var(--c)}
+.tag{position:absolute;top:50%;transform:translateY(-50%);padding:0 10px;font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums;color:rgba(255,255,255,.78)}
+.light .tag{color:var(--muted)}
+.tag.left{transform:translate(-100%,-50%);background:var(--ink)}
+.light .tag.left{background:var(--paper)}
+.bar.hyp{background:repeating-linear-gradient(135deg,var(--c) 0 3px,transparent 3px 6px);outline:1px solid var(--c)}
+@keyframes grow{from{transform:scaleX(0)}}
+.grid{position:absolute;inset:0 0 0 var(--label);pointer-events:none}
+.grid i{position:absolute;top:0;bottom:28px;width:1px;background:rgba(255,255,255,.09)}
+.light .grid i{background:var(--line)}
+.life{position:absolute;top:0;bottom:28px;background:linear-gradient(90deg,rgba(252,95,43,.05),rgba(252,95,43,.26))}
+.axis{height:28px;font-size:13px;color:rgba(255,255,255,.62)}
+.light .axis{color:var(--muted)}
+.axis div{position:relative;height:100%;grid-column:2}
+.axis span{position:absolute;top:6px;transform:translateX(-50%);white-space:nowrap;font-variant-numeric:tabular-nums}
+.group{padding:20px 0 4px 8px;font-size:14px;font-weight:600;display:flex;align-items:center;gap:8px}
+.note{margin-top:20px;font-size:14px;color:var(--muted);max-width:720px}
+.dark .note{color:rgba(255,255,255,.62)}
+
+/* claims */
+.key{display:flex;flex-wrap:wrap;gap:8px 24px;margin-bottom:24px;font-size:14px;color:var(--muted)}
+.key span{display:inline-flex;align-items:center;gap:8px}
+.claim{border-top:1px solid #d4d4d8}
+.claim:last-child{border-bottom:1px solid #d4d4d8}
+.claim>h3{font-size:inherit;letter-spacing:inherit}
+.claim>h3 button{display:grid;grid-template-columns:minmax(0,1fr) auto 170px 24px;gap:24px;align-items:center;width:100%;padding:22px 8px}
+.claim>h3 button:hover .st{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--accent)}
+.st{font-size:22px;font-weight:700;letter-spacing:-.02em;line-height:1.25}
+.marks{display:flex;flex-wrap:wrap;gap:5px;justify-content:flex-end;max-width:300px}
+.m{width:16px;height:16px;border-radius:4px;background:var(--c);display:inline-block;flex:none}
+.m.implies{background:none;border:3px solid var(--c)}
+.m.disputes{background:linear-gradient(to top right,transparent 40%,var(--c) 40% 60%,transparent 60%),linear-gradient(to top left,transparent 40%,var(--c) 40% 60%,transparent 60%)}
+.agree{font-size:14px;font-weight:400;line-height:1.3;color:var(--muted)}
+.plus{position:relative;width:16px;height:16px}
+.plus::before,.plus::after{content:'';position:absolute;inset:7px 0;background:var(--ink);transition:transform .2s}
+.plus::after{transform:rotate(90deg)}
+[aria-expanded=true] .plus::after{transform:none}
+.body{padding:0 8px 32px}
+.body>p{max-width:680px}
+.body>p+p{margin-top:8px;color:var(--muted)}
+.quotes{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:24px}
+.q{background:var(--paper);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.q button{font-weight:600;font-size:15px;display:flex;gap:10px;align-items:center;min-height:28px}
+.q button:hover{text-decoration:underline}
+.q blockquote{margin:0;font-size:17px;line-height:1.5}
+.q small{font-size:13px;color:var(--muted);margin-top:auto}
+
+/* library */
+.tools{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+.tools input{flex:1 1 260px;min-height:44px;border:1px solid var(--line);border-radius:12px;padding:0 16px;background:var(--paper);font-size:16px}
+.tools input::placeholder{color:var(--muted)}
+.lib{width:100%;border-collapse:collapse;font-size:15px}
+.lib th{text-align:left;font-size:13px;font-weight:600;color:var(--muted);padding:8px;border-bottom:1px solid var(--ink)}
+.lib td{padding:14px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.lib td:nth-child(3){white-space:nowrap;font-variant-numeric:tabular-nums}
+.lib button{font-weight:600;min-height:24px}
+.lib button:hover,.lib tr:hover button{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
+.lib .cat{display:inline-flex;gap:8px;align-items:center;white-space:nowrap}
+
+/* debates */
+.debates{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:40px 48px}
+.debates h3{font-size:20px;margin-bottom:8px}
+.debates p{color:var(--muted);margin-bottom:8px}
+.method{display:grid;grid-template-columns:1fr 1fr;gap:32px 64px}
+.method h3{font-size:20px;margin-bottom:8px}
+.method p{color:rgba(255,255,255,.74)}
+.method h2{grid-column:1/-1}
+
+/* dialog */
+dialog{width:min(640px,calc(100vw - 32px));max-height:calc(100dvh - 48px);border:0;border-radius:16px;padding:32px;color:var(--ink);overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:rgba(24,24,27,.6)}
+dialog h2{font-size:30px;padding-right:48px}
+dialog .by{color:var(--muted);margin-top:4px}
+dialog .close{position:absolute;top:20px;right:20px;width:44px;height:44px;border-radius:50%;text-align:center;font-size:24px;line-height:44px;background:var(--surface)}
+dialog blockquote{margin:24px 0;padding:0;font-size:21px;line-height:1.45;letter-spacing:-.015em}
+dialog dl{display:grid;grid-template-columns:150px 1fr;gap:10px 16px;margin:24px 0;font-size:15px}
+dialog dt{color:var(--muted)}
+dialog dd{margin:0}
+dialog h3{font-size:17px;margin:24px 0 6px}
+dialog li{margin-bottom:6px}
+dialog ul{margin:0;padding-left:20px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:99px;background:var(--ink);color:#fff;font-weight:700;font-size:15px;text-decoration:none}
+.btn:hover{background:#3f3f46}
+
+footer{background:var(--ink);color:rgba(255,255,255,.65);border-top:1px solid rgba(255,255,255,.1);padding:28px 0;font-size:14px}
+.fail{padding:24px 0}
+
+@media (max-width:760px){
+  section{padding:64px 0}
+  .hero{padding:48px 0 64px}
+  .nav a:not(.mark):not(.keep){display:none}
+  .plot{--label:0px}
+  .row,.axis{grid-template-columns:1fr}
+  .axis div{grid-column:1}
+  .row{padding:8px 0 0}
+  .row .name{padding:0}
+  .row .name small{display:inline;margin-left:6px}
+  .track{height:30px}
+  .group{padding-left:0}
+  .claim>h3 button{grid-template-columns:1fr 24px;gap:12px;padding:20px 0}
+  .st{font-size:20px}
+  .claim .plus{grid-area:1/2}
+  .marks{justify-content:flex-start;grid-column:1/-1}
+  .agree{grid-column:1/-1}
+  .body{padding:0 0 28px}
+  .quotes,.debates{grid-template-columns:1fr}
+  .method{grid-template-columns:1fr}
+  .lib thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .lib tr{display:block;border-bottom:1px solid var(--line);padding:12px 0}
+  .lib td{display:block;border:0;padding:2px 0}
+  .lib button{min-height:32px}
+  dialog{padding:24px}
+  dialog dl{grid-template-columns:1fr;gap:0}
+  dialog dd{margin-bottom:10px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Primary"><div class="wrap">
+  <a class="mark" href="/">Ryan Shook<span>.</span></a>
+  <div><a href="#claims">What they say</a><a href="#copies">Oldest copies</a><a href="#debates">Debates</a><a class="keep" href="#library">All sources</a></div>
+</div></nav>
+
+<main>
+<section class="hero dark"><div class="wrap">
+  <h1>Who was Jesus?</h1>
+  <p class="lede">Start with the ancient sources. See who wrote about Jesus, how soon they wrote, what they said, and where scholars disagree.</p>
+  <div class="charthead">
+    <div><h2>How soon did people write about him?</h2><p>Each bar shows the range of years in which scholars think the text was written.</p></div>
+    <div class="chips" id="tl-chips" role="group" aria-label="Filter the timeline"></div>
+  </div>
+  <div id="timeline"></div>
+  <p class="note">The shaded band is the lifetime of Jesus, from about 6 to 4 BC until <a href="https://en.wikipedia.org/wiki/Chronology_of_Jesus">AD 30 or 33</a>. Each thin line is the time between his death and the text. Select a row to read the source.<span id="hyp-note" hidden> A striped bar is a source that scholars propose but that nobody has found.</span></p>
+</div></section>
+
+<section class="gray" id="claims"><div class="wrap">
+  <h2>What do the sources say?</h2>
+  <p class="intro">Each square is one ancient source. Open a statement to read the words of each source side by side.</p>
+  <div class="key" id="claim-key"></div>
+  <div id="claim-list"></div>
+</div></section>
+
+<section id="copies"><div class="wrap light">
+  <h2>How old are the oldest copies?</h2>
+  <p class="intro">No original of any of these texts survives. We read them in copies. The line shows the time between the writing of a text and its oldest known copy.</p>
+  <div id="gaps"></div>
+  <p class="note" id="gap-note"></p>
+</div></section>
+
+<section class="gray" id="debates"><div class="wrap">
+  <h2>Where do scholars disagree?</h2>
+  <p class="intro">A source can be useful and still have open questions. These are the main ones.</p>
+  <div class="debates" id="debate-list"></div>
+</div></section>
+
+<section id="library"><div class="wrap">
+  <h2>All sources</h2>
+  <p class="intro" id="lib-intro"></p>
+  <div class="tools"><input id="search" type="search" placeholder="Search titles, authors and quotes" aria-label="Search sources"><div class="chips" id="lib-chips" role="group" aria-label="Filter sources"></div></div>
+  <table class="lib"><thead><tr><th>Source</th><th>Type</th><th>Date</th><th>What it is</th></tr></thead><tbody id="lib-body"></tbody></table>
+  <p id="lib-empty" class="fail" hidden>No source matches this search. Try a different word or select All.</p>
+</div></section>
+
+<section class="dark"><div class="wrap method">
+  <h2>How to read this page</h2>
+  <div><h3>Primary and secondary</h3><p>A primary source is an ancient text or object. A secondary source is later work that studies the primary sources.</p></div>
+  <div><h3>Dates are ranges</h3><p>Ancient texts seldom give a date. Scholars estimate one from the content, the language and the events that a text mentions.</p></div>
+  <div><h3>Sources are not all independent</h3><p>Some writers used earlier writers. Two squares do not always mean two separate witnesses.</p></div>
+  <div><h3>What history can test</h3><p>Historians can test who wrote a text, when, and what people said they saw. They disagree on how far these methods can test a miracle.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap">Ryan Shook. Quotes use public domain translations unless a source says otherwise.</div></footer>
+
+<dialog id="dlg" aria-labelledby="dlg-title"></dialog>
+
+<script>
+(() => {
+const CAT = {
+  new_testament:   {label:'New Testament', trad:'christian'},
+  early_christian: {label:'Early Christian', trad:'christian'},
+  jewish:          {label:'Jewish', trad:'jewish'},
+  roman:           {label:'Roman', trad:'roman'},
+  manuscript:      {label:'Manuscript', trad:'physical'},
+  archaeology:     {label:'Archaeology', trad:'physical'},
+  scholarship:     {label:'Modern scholarship', trad:'physical'},
+};
+const TRAD = {christian:'Christian', jewish:'Jewish', roman:'Greek and Roman', physical:'Objects and manuscripts'};
+const AGREE = {near_universal:'Almost all scholars agree', majority:'Most scholars agree', disputed:'Scholars are divided'};
+const REL = {states:'says this directly', implies:'supports this indirectly', disputes:'disagrees with this'};
+const GROUPS = ['life','ministry','death','after'];
+const DEATH = [30, 33];
+const $ = id => document.getElementById(id);
+
+// Small DOM helper. Text always goes in as text, never as HTML.
+function h(tag, props, ...kids){
+  const e = document.createElement(tag);
+  for (const [k,v] of Object.entries(props||{})){
+    if (v == null || v === false) continue;
+    if (k === 'on') e.addEventListener('click', v);
+    else if (k === 'style') e.style.cssText = v;
+    else e.setAttribute(k, v === true ? '' : v);
+  }
+  e.append(...kids.flat().filter(k => k != null && k !== false));
+  return e;
+}
+const color = s => `--c:var(--${CAT[s.category].trad})`;
+const year = y => y < 0 ? `${-y} BC` : `AD ${y}`;
+const known = s => s.date_start != null && s.date_end != null;
+function range(a, b){
+  if (a == null || b == null) return 'Unknown';
+  if (a === b) return year(a);
+  if (a < 0 && b < 0) return `${-a} to ${-b} BC`;
+  if (a < 0) return `${year(a)} to ${year(b)}`;
+  return a >= 1500 ? `${a} to ${b}` : `AD ${a} to ${b}`;
+}
+const span = (lo, hi) => { lo = Math.max(0, lo); return lo === hi ? `${lo}` : `${lo} to ${hi}`; };
+const ext = (url, text) => /^https:\/\//.test(url||'') ? h('a', {href:url, target:'_blank', rel:'noopener'}, text) : null;
+
+function chips(box, options, onPick){
+  const set = key => { [...box.children].forEach(b => b.setAttribute('aria-pressed', b.dataset.k === key)); onPick(key); };
+  box.replaceChildren(...options.map(([k,label,trad]) => {
+    const b = h('button', {class:'chip', type:'button', 'data-k':k, on:() => set(k)}, trad && h('span', {class:'dot', style:`--c:var(--${trad})`}), label);
+    return b;
+  }));
+  set(options[0][0]);
+}
+
+function start(sources, claims){
+  const byId = new Map(sources.map(s => [s.id, s]));
+  const texts = sources.filter(s => s.kind === 'primary' && known(s) && ['christian','jewish','roman'].includes(CAT[s.category]?.trad));
+  sources = sources.filter(s => CAT[s.category]);
+  const byDate = (a,b) => (a.date_start ?? 9999) - (b.date_start ?? 9999) || a.date_end - b.date_end;
+  const tradOptions = list => ['christian','jewish','roman','physical'].filter(t => list.some(s => CAT[s.category].trad === t));
+
+  /* timeline */
+  const x0 = -10, x1 = Math.ceil((Math.max(...texts.map(s => s.date_end)) + 14) / 10) * 10;
+  const px = y => (y - x0) / (x1 - x0) * 100;
+  const step = x1 > 160 ? 50 : 25;
+  const ticks = [1]; for (let t = step; t <= x1 - 5; t += step) ticks.push(t);
+  const axis = (ticks, pos) => h('div', {class:'axis', 'aria-hidden':'true'}, h('div', {}, ticks.map(t => h('span', {style:`left:${pos(t)}%`}, year(t)))));
+  const gridlines = (ticks, pos) => ticks.map(t => h('i', {style:`left:${pos(t)}%`}));
+
+  function drawTimeline(trad){
+    const rows = [];
+    let i = 0;
+    for (const t of tradOptions(texts)){
+      if (trad !== 'all' && trad !== t) continue;
+      rows.push(h('div', {class:'group'}, h('span', {class:'dot', style:`--c:var(--${t})`}), `${TRAD[t]} writers`));
+      for (const s of texts.filter(s => CAT[s.category].trad === t).sort(byDate)){
+        const gap = span(s.date_start - DEATH[1], s.date_end - DEATH[0]);
+        const right = px(s.date_end) > 78;
+        rows.push(h('button', {class:'row', type:'button', on:() => open(s.id), 'aria-label':`${s.title}, ${s.author || 'author unknown'}, ${range(s.date_start,s.date_end)}, ${gap} years after the death of Jesus`},
+          h('span', {class:'name'}, s.title, h('small', {}, s.status === 'hypothetical' ? 'Proposed source, no copy exists' : s.author || 'Author unknown')),
+          h('span', {class:'track', style:`${color(s)};--i:${i++}`},
+            s.date_start > DEATH[1] && h('span', {class:'thread', style:`left:${px(DEATH[1])}%;width:${px(s.date_start)-px(DEATH[1])}%`}),
+            h('span', {class:s.status === 'hypothetical' ? 'bar hyp' : 'bar', style:`left:${px(s.date_start)}%;width:${px(s.date_end)-px(s.date_start)}%`}),
+            h('span', {class:right ? 'tag left' : 'tag', style:`left:${right ? px(s.date_start) : px(s.date_end)}%${right ? '' : ';margin-left:4px'}`}, `${gap} years`))));
+      }
+    }
+    $('timeline').replaceChildren(h('div', {class:'plot'},
+      h('div', {class:'grid'}, h('span', {class:'life', style:`left:${px(-5)}%;width:${px(DEATH[1])-px(-5)}%`}), gridlines(ticks, px)),
+      rows, axis(ticks, px)));
+  }
+  chips($('tl-chips'), [['all','All'], ...tradOptions(texts).map(t => [t, TRAD[t], t])], drawTimeline);
+
+  $('hyp-note').hidden = !texts.some(s => s.status === 'hypothetical');
+
+  /* claims */
+  const order = {christian:0, jewish:1, roman:2, physical:3};
+  $('claim-key').replaceChildren(...[
+    ...['christian','jewish','roman','physical'].map(t => h('span', {}, h('i', {class:'m', style:`--c:var(--${t})`}), TRAD[t])),
+    h('span', {}, h('i', {class:'m implies', style:'--c:var(--ink)'}), 'Indirect support'),
+    claims.some(c => c.support.some(s => s.relation === 'disputes')) && h('span', {}, h('i', {class:'m disputes', style:'--c:var(--ink)'}), 'Disagrees')].filter(Boolean));
+  claims.sort((a,b) => GROUPS.indexOf(a.group) - GROUPS.indexOf(b.group));
+  $('claim-list').replaceChildren(...claims.map((c, n) => {
+    const sup = c.support.filter(s => byId.has(s.source_id)).sort((a,b) => order[CAT[byId.get(a.source_id).category].trad] - order[CAT[byId.get(b.source_id).category].trad] || byDate(byId.get(a.source_id), byId.get(b.source_id)));
+    const body = h('div', {class:'body', id:`claim-${c.id}`, hidden:n !== 0},
+      h('p', {}, c.agreement_note, ' ', ext(c.agreement_url, 'Source for this')),
+      c.note && h('p', {}, c.note),
+      h('div', {class:'quotes'}, sup.map(u => { const s = byId.get(u.source_id); const q = u.quote || s.quote;
+        return h('div', {class:'q', style:color(s)},
+          h('button', {type:'button', on:() => open(s.id)}, h('i', {class:`m ${u.relation}`}), s.title),
+          q ? h('blockquote', {}, `“${q.replace(/^[“"]|[”"]$/g,'')}”`) : h('p', {}, s.summary),
+          h('small', {}, [u.reference || s.reference, range(s.date_start, s.date_end), REL[u.relation]].filter(Boolean).join(' · ')));
+      })));
+    const btn = h('button', {type:'button', 'aria-expanded':String(n === 0), 'aria-controls':body.id, on:() => { body.hidden = !body.hidden; btn.setAttribute('aria-expanded', String(!body.hidden)); }},
+      h('span', {class:'st'}, c.statement),
+      h('span', {class:'marks', role:'img', 'aria-label':`${sup.length} sources`}, sup.map(u => { const s = byId.get(u.source_id); return h('i', {class:`m ${u.relation}`, style:color(s), title:`${s.title} ${REL[u.relation]}`}); })),
+      h('span', {class:'agree'}, AGREE[c.agreement] || 'Agreement not yet checked'),
+      h('span', {class:'plus', 'aria-hidden':'true'}));
+    return h('div', {class:'claim'}, h('h3', {}, btn), body);
+  }));
+
+  /* oldest copies */
+  const withMs = texts.filter(s => s.earliest_manuscript?.date_start != null).sort((a,b) => (a.earliest_manuscript.date_start - a.date_end) - (b.earliest_manuscript.date_start - b.date_end));
+  const g1 = Math.ceil((Math.max(...withMs.map(s => s.earliest_manuscript.date_end)) + 60) / 100) * 100;
+  const gx = y => y / g1 * 100;
+  const gt = []; for (let t = 200; t < g1 - 20; t += g1 > 800 ? 200 : 100) gt.push(t);
+  $('gaps').replaceChildren(h('div', {class:'plot'}, h('div', {class:'grid'}, gridlines(gt, gx)),
+    withMs.map((s, i) => { const m = s.earliest_manuscript; const gap = span(m.date_start - s.date_end, m.date_end - s.date_start); const left = gx(m.date_end) > 70;
+      return h('button', {class:'row', type:'button', on:() => open(s.id), 'aria-label':`${s.title}. Oldest copy: ${m.name}, ${range(m.date_start,m.date_end)}, ${gap} years later`},
+        h('span', {class:'name'}, s.title, h('small', {}, m.name)),
+        h('span', {class:'track', style:`${color(s)};--i:${i}`},
+          h('span', {class:'thread', style:`left:${gx(s.date_end)}%;width:${gx(m.date_start)-gx(s.date_end)}%`}),
+          h('span', {class:'bar', style:`left:${gx(s.date_start)}%;width:${gx(s.date_end)-gx(s.date_start)}%`}),
+          h('span', {class:'bar end', style:`left:${gx(m.date_start)}%;width:${gx(m.date_end)-gx(m.date_start)}%`}),
+          h('span', {class:left ? 'tag left' : 'tag', style:`left:${left ? gx(m.date_start) : gx(m.date_end)}%;`}, `${gap} years`)));
+    }), axis(gt, gx)));
+  const noMs = texts.filter(s => !withMs.includes(s));
+  $('gap-note').textContent = 'Filled bar: when the text was written. Open bar: the date range of its oldest known copy.' + (noMs.length ? ` Not shown, because we have not confirmed a copy date: ${noMs.map(s => s.reference || s.title).join('; ')}.` : '');
+
+  /* debates */
+  $('debate-list').replaceChildren(...sources.flatMap(s => (s.disputes||[]).map(d =>
+    h('div', {}, h('h3', {}, h('button', {type:'button', on:() => open(s.id)}, s.reference && s.category !== 'scholarship' && s.category !== 'manuscript' ? `${s.title.split(',')[0]}: ${s.reference.replace(/^[A-Z][a-z]+ (?=\d)/,'')}` : s.title)), h('p', {}, d.text), ext(d.url, 'Read more')))));
+
+  /* library */
+  const cats = Object.keys(CAT).filter(c => sources.some(s => s.category === c));
+  const primary = sources.filter(s => s.kind === 'primary').length, secondary = sources.length - primary;
+  $('lib-intro').textContent = `${primary} primary sources${secondary ? ` and ${secondary} secondary sources` : ''}. Each one links to a place where you can read it.`;
+  let cat = 'all';
+  function drawLib(){
+    const q = $('search').value.trim().toLowerCase();
+    const list = sources.filter(s => (cat === 'all' || s.category === cat) && (!q || [s.title,s.author,s.quote,s.summary,s.reference].join(' ').toLowerCase().includes(q))).sort(byDate);
+    $('lib-body').replaceChildren(...list.map(s => h('tr', {},
+      h('td', {}, h('button', {type:'button', on:() => open(s.id)}, s.title), h('div', {style:'color:var(--muted);font-size:14px'}, s.author || 'Author unknown')),
+      h('td', {}, h('span', {class:'cat', style:color(s)}, h('span', {class:'dot'}), CAT[s.category].label)),
+      h('td', {}, range(s.date_start, s.date_end)), h('td', {}, s.summary))));
+    $('lib-empty').hidden = list.length > 0;
+  }
+  $('search').addEventListener('input', drawLib);
+  chips($('lib-chips'), [['all','All'], ...cats.map(c => [c, CAT[c].label, CAT[c].trad])], k => { cat = k; drawLib(); });
+
+  /* source detail, with a link that can be shared */
+  const dlg = $('dlg');
+  function open(id){
+    const s = byId.get(id); if (!s) return;
+    const m = s.earliest_manuscript;
+    const used = claims.filter(c => c.support.some(u => u.source_id === id));
+    const row = (k, ...v) => v.some(Boolean) ? [h('dt', {}, k), h('dd', {}, ...v)] : [];
+    dlg.replaceChildren(
+      h('button', {class:'close', type:'button', 'aria-label':'Close', on:() => dlg.close()}, '×'),
+      h('h2', {id:'dlg-title'}, s.title), h('p', {class:'by'}, s.author || 'Author unknown'),
+      s.quote ? h('blockquote', {}, `“${s.quote.replace(/^[“"]|[”"]$/g,'')}”`) : '',
+      h('p', {}, s.summary),
+      s.scholar_view ? h('div', {}, h('h3', {}, 'What scholars conclude'), h('p', {}, s.scholar_view)) : '',
+      h('dl', {}, row('Reference', s.reference), row('Written', range(s.date_start, s.date_end), s.date_note && `. ${s.date_note}`, s.date_url && ' ', ext(s.date_url, 'Date source')),
+        row('Type', CAT[s.category].label), row('Language', s.language), row('Translation', s.translation),
+        row('Oldest copy', m && `${m.name}, ${range(m.date_start, m.date_end)}. `, m && ext(m.url, 'Copy source'))),
+      s.disputes?.length ? h('div', {}, h('h3', {}, 'Open questions'), h('ul', {}, s.disputes.map(d => h('li', {}, d.text, ' ', ext(d.url, 'Read more'))))) : '',
+      used.length ? h('div', {}, h('h3', {}, 'Used for'), h('ul', {}, used.map(c => h('li', {}, c.statement)))) : '',
+      /^https:\/\//.test(s.url||'') ? h('p', {style:'margin-top:28px'}, h('a', {class:'btn', href:s.url, target:'_blank', rel:'noopener'}, 'Read the source')) : '');
+    if (!dlg.open) dlg.showModal();
+    dlg.scrollTop = 0;
+    history.replaceState(null, '', `#source-${id}`);
+  }
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener('close', () => history.replaceState(null, '', location.pathname + location.search));
+  if (location.hash.startsWith('#source-')) open(location.hash.slice(8));
+}
+
+const load = f => fetch(f).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+Promise.all([load('data/sources.json'), load('data/claims.json')])
+  .then(([s, c]) => start(s, c))
+  .catch(e => { console.error(e); $('timeline').replaceChildren(h('p', {class:'fail'}, 'The source data did not load. Reload the page to try again.')); });
+})();
+</script>
+<noscript><p style="padding:24px">This page needs JavaScript to show the charts. The data is in <a href="data/sources.json">sources.json</a> and <a href="data/claims.json">claims.json</a>.</p></noscript>
+</body>
+</html>

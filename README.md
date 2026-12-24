@@ -22,7 +22,10 @@ ryanshook.github.io/
 │   │   ├── elevation.png
 │   │   └── saddleback.svg
 │   └── …
-└── chokepoints/            # Standalone interactive page
+├── chokepoints/            # Standalone interactive page
+└── jesus/                  # Interactive page on the historical sources for Jesus
+    ├── index.html          # Page, styles and script in one file
+    └── data/               # sources.json and claims.json, which the page draws from
 ```
 
 ## Page sections

@@ -1,0 +1,223 @@
+[
+  {
+    "id": "galatians",
+    "title": "Galatians",
+    "author": "Paul",
+    "kind": "primary",
+    "category": "new_testament",
+    "date_start": 48,
+    "date_end": 55,
+    "date_note": null,
+    "date_url": "https://en.wikipedia.org/wiki/Dating_the_Bible",
+    "language": "Greek",
+    "reference": "Galatians 1:18-19",
+    "quote": "But of the other apostles I saw no one, except James, the Lord’s brother.",
+    "translation": "World English Bible",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
+    "summary": "Paul writes that he stayed with Peter in Jerusalem and also met James, the brother of Jesus.",
+    "earliest_manuscript": {
+      "name": "Papyrus 46",
+      "date_start": 175,
+      "date_end": 225,
+      "url": "https://en.wikipedia.org/wiki/Papyrus_46"
+    },
+    "disputes": []
+  },
+  {
+    "id": "1-corinthians",
+    "title": "1 Corinthians",
+    "author": "Paul",
+    "kind": "primary",
+    "category": "new_testament",
+    "date_start": 53,
+    "date_end": 57,
+    "date_note": null,
+    "date_url": "https://en.wikipedia.org/wiki/Dating_the_Bible",
+    "language": "Greek",
+    "reference": "1 Corinthians 15:3-8",
+    "quote": "For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures, and that he appeared to Cephas, then to the twelve.",
+    "translation": "World English Bible",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A3-8&version=WEB",
+    "summary": "Paul repeats a summary of the death, burial and appearances of Jesus. He says that he received it from others.",
+    "earliest_manuscript": {
+      "name": "Papyrus 46",
+      "date_start": 175,
+      "date_end": 225,
+      "url": "https://en.wikipedia.org/wiki/Papyrus_46"
+    },
+    "disputes": []
+  },
+  {
+    "id": "mark",
+    "title": "Gospel of Mark",
+    "author": "Mark (by tradition)",
+    "kind": "primary",
+    "category": "new_testament",
+    "date_start": 65,
+    "date_end": 73,
+    "date_note": null,
+    "date_url": "https://en.wikipedia.org/wiki/Dating_the_Bible",
+    "language": "Greek",
+    "reference": "Mark 15:15",
+    "quote": "Pilate, wishing to please the multitude, released Barabbas to them, and handed over Jesus, when he had flogged him, to be crucified.",
+    "translation": "World English Bible",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A15&version=WEB",
+    "summary": "A narrative of the public work, trial and death of Jesus.",
+    "earliest_manuscript": {
+      "name": "Papyrus 137",
+      "date_start": 150,
+      "date_end": 250,
+      "url": "https://en.wikipedia.org/wiki/Papyrus_137"
+    },
+    "disputes": []
+  },
+  {
+    "id": "josephus-james",
+    "title": "Antiquities of the Jews, Book 20",
+    "author": "Flavius Josephus",
+    "kind": "primary",
+    "category": "jewish",
+    "date_start": 93,
+    "date_end": 94,
+    "date_note": null,
+    "date_url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+    "language": "Greek",
+    "reference": "Antiquities 20.9.1",
+    "quote": "the brother of Jesus, who was called Christ, whose name was James",
+    "translation": "William Whiston, 1737",
+    "url": "https://www.gutenberg.org/files/2848/2848-h/2848-h.htm",
+    "summary": "Josephus reports the execution of James. He identifies James by his brother, Jesus.",
+    "earliest_manuscript": null,
+    "disputes": [
+      {
+        "text": "Almost all modern scholars accept this passage as authentic. A few question it.",
+        "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
+      }
+    ]
+  },
+  {
+    "id": "josephus-testimonium",
+    "title": "Antiquities of the Jews, Book 18",
+    "author": "Flavius Josephus",
+    "kind": "primary",
+    "category": "jewish",
+    "date_start": 93,
+    "date_end": 94,
+    "date_note": null,
+    "date_url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+    "language": "Greek",
+    "reference": "Antiquities 18.3.3",
+    "quote": "And when Pilate, at the suggestion of the principal men amongst us, had condemned him to the cross, those that loved him at the first did not forsake him",
+    "translation": "William Whiston, 1737",
+    "url": "https://www.gutenberg.org/files/2848/2848-h/2848-h.htm",
+    "summary": "A short passage about Jesus, his teaching and his death under Pilate.",
+    "earliest_manuscript": {
+      "name": "Ambrosianus 370",
+      "date_start": 1000,
+      "date_end": 1100,
+      "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
+    },
+    "disputes": [
+      {
+        "text": "Most scholars think that Josephus wrote a core passage and that Christian copyists added to it. A minority think that all of it is a later addition.",
+        "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
+      }
+    ]
+  },
+  {
+    "id": "pliny-letter",
+    "title": "Letter to Emperor Trajan",
+    "author": "Pliny the Younger",
+    "kind": "primary",
+    "category": "roman",
+    "date_start": 110,
+    "date_end": 113,
+    "date_note": null,
+    "date_url": "https://en.wikipedia.org/wiki/Pliny_the_Younger_on_Christians",
+    "language": "Latin",
+    "reference": "Letters 10.96",
+    "quote": "they met on a stated day before it was light, and addressed a form of prayer to Christ, as to a divinity",
+    "translation": "William Melmoth, revised by F. C. T. Bosanquet",
+    "url": "https://www.gutenberg.org/ebooks/2811",
+    "summary": "A Roman governor asks the emperor how to try Christians. He describes what they do when they meet.",
+    "earliest_manuscript": null,
+    "disputes": [
+      {
+        "text": "Scholars generally accept the letter as authentic. A 2017 study of its style suggested that text was added to it.",
+        "url": "https://en.wikipedia.org/wiki/Pliny_the_Younger_on_Christians"
+      }
+    ]
+  },
+  {
+    "id": "tacitus-annals",
+    "title": "Annals, Book 15",
+    "author": "Tacitus",
+    "kind": "primary",
+    "category": "roman",
+    "date_start": 115,
+    "date_end": 116,
+    "date_note": null,
+    "date_url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
+    "language": "Latin",
+    "reference": "Annals 15.44",
+    "quote": "Christus, from whom the name had its origin, suffered the extreme penalty during the reign of Tiberius at the hands of one of our procurators, Pontius Pilatus",
+    "translation": "Church and Brodribb, 1876",
+    "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
+    "summary": "The Roman historian explains who the Christians were when he describes the fire of Rome under Nero.",
+    "earliest_manuscript": {
+      "name": "Second Medicean manuscript",
+      "date_start": 1000,
+      "date_end": 1100,
+      "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus"
+    },
+    "disputes": [
+      {
+        "text": "Most scholars accept the passage as authentic. Tacitus calls Pilate a procurator, but the Pilate Stone calls him a prefect.",
+        "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus"
+      }
+    ]
+  },
+  {
+    "id": "p52",
+    "title": "Rylands Papyrus P52",
+    "author": "Unknown copyist",
+    "kind": "primary",
+    "category": "manuscript",
+    "date_start": 100,
+    "date_end": 200,
+    "date_note": null,
+    "date_url": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
+    "language": "Greek",
+    "reference": "John 18:31-33, 37-38",
+    "quote": null,
+    "translation": null,
+    "url": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
+    "summary": "A small piece of the Gospel of John. It contains part of the trial before Pilate.",
+    "earliest_manuscript": null,
+    "disputes": [
+      {
+        "text": "Proposed dates go from the first half of the 2nd century to about AD 200. Handwriting alone cannot give a narrow date.",
+        "url": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52"
+      }
+    ]
+  },
+  {
+    "id": "pilate-stone",
+    "title": "Pilate Stone",
+    "author": "Inscription of Pontius Pilate",
+    "kind": "primary",
+    "category": "archaeology",
+    "date_start": 26,
+    "date_end": 36,
+    "date_note": "The range is the time when Pilate was in office.",
+    "date_url": "https://en.wikipedia.org/wiki/Pilate_stone",
+    "language": "Latin",
+    "reference": "Caesarea Maritima, found 1961",
+    "quote": "[...PONTI]US PILATUS [...PRAEF]ECTUS IUDA[EA]E",
+    "translation": null,
+    "url": "https://en.wikipedia.org/wiki/Pilate_stone",
+    "summary": "A limestone block that names Pontius Pilate as prefect of Judea. It is the only inscription from his lifetime that names him and his office.",
+    "earliest_manuscript": null,
+    "disputes": []
+  }
+]

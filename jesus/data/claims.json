@@ -1,0 +1,129 @@
+[
+  {
+    "id": "brother-james",
+    "statement": "He had a brother named James",
+    "group": "life",
+    "agreement": "near_universal",
+    "agreement_note": "Paul writes that he met James. Josephus names James in a separate account.",
+    "agreement_url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+    "support": [
+      {
+        "source_id": "galatians",
+        "relation": "states",
+        "reference": "Galatians 1:19",
+        "quote": null
+      },
+      {
+        "source_id": "mark",
+        "relation": "states",
+        "reference": "Mark 6:3",
+        "quote": "Isn’t this the carpenter, the son of Mary, and brother of James, Joses, Judah, and Simon?"
+      },
+      {
+        "source_id": "josephus-james",
+        "relation": "states",
+        "reference": "Antiquities 20.9.1",
+        "quote": null
+      }
+    ],
+    "note": "Some churches read “brother” as a cousin or a stepbrother."
+  },
+  {
+    "id": "baptized-by-john",
+    "statement": "John the Baptist baptized him",
+    "group": "ministry",
+    "agreement": "near_universal",
+    "agreement_note": "The baptism is one of two events that almost all scholars accept.",
+    "agreement_url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+    "support": [
+      {
+        "source_id": "mark",
+        "relation": "states",
+        "reference": "Mark 1:9",
+        "quote": "In those days, Jesus came from Nazareth of Galilee, and was baptized by John in the Jordan."
+      }
+    ],
+    "note": null
+  },
+  {
+    "id": "crucified",
+    "statement": "He was crucified under Pontius Pilate",
+    "group": "death",
+    "agreement": "near_universal",
+    "agreement_note": "The crucifixion is the other event that almost all scholars accept.",
+    "agreement_url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+    "support": [
+      {
+        "source_id": "mark",
+        "relation": "states",
+        "reference": "Mark 15:15",
+        "quote": null
+      },
+      {
+        "source_id": "1-corinthians",
+        "relation": "implies",
+        "reference": "1 Corinthians 15:3",
+        "quote": "Christ died for our sins according to the Scriptures"
+      },
+      {
+        "source_id": "josephus-testimonium",
+        "relation": "states",
+        "reference": "Antiquities 18.3.3",
+        "quote": null
+      },
+      {
+        "source_id": "tacitus-annals",
+        "relation": "states",
+        "reference": "Annals 15.44",
+        "quote": null
+      },
+      {
+        "source_id": "pilate-stone",
+        "relation": "implies",
+        "reference": "Inscription",
+        "quote": null
+      }
+    ],
+    "note": "The Pilate Stone does not name Jesus. It confirms that Pilate governed Judea."
+  },
+  {
+    "id": "appearances",
+    "statement": "His followers said that they saw him alive after his death",
+    "group": "after",
+    "agreement": null,
+    "agreement_note": "Historians can study what the followers reported. They do not agree that historical method can decide the cause.",
+    "agreement_url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+    "support": [
+      {
+        "source_id": "1-corinthians",
+        "relation": "states",
+        "reference": "1 Corinthians 15:5-8",
+        "quote": null
+      },
+      {
+        "source_id": "josephus-testimonium",
+        "relation": "states",
+        "reference": "Antiquities 18.3.3",
+        "quote": "he appeared to them alive again the third day"
+      }
+    ],
+    "note": "The Josephus sentence is in the part of the passage that many scholars think was added later."
+  },
+  {
+    "id": "worship",
+    "statement": "Early Christians prayed to him as to a god",
+    "group": "after",
+    "agreement": null,
+    "agreement_note": "Pliny reports it as a Roman official who was not a Christian.",
+    "agreement_url": "https://en.wikipedia.org/wiki/Pliny_the_Younger_on_Christians",
+    "support": [
+      {
+        "source_id": "pliny-letter",
+        "relation": "states",
+        "reference": "Letters 10.96",
+        "quote": null
+      }
+    ],
+    "note": null
+  }
+]
