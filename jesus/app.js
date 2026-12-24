@@ -1,4 +1,5 @@
 import { initStage } from './stage.js';
+import { initSeams } from './seams.js';
 
 const CAT = {
   new_testament:   { label: 'New Testament', trad: 'christian' },
@@ -271,7 +272,7 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
       h('div', { class: 'tally' }, h('h3', {}, 'What your selection supports'), KEY.map(i => claimAt.get(i)).filter(Boolean).map(c => { const n = h('b'); const e = h('p', {}, n, h('span', {}, c.statement)); redo.push(() => { const k = stands(c); n.textContent = k; e.classList.toggle('none', !k); }); return e; }),
         h('p', { class: 'small' }, 'The number is how many of your sources support the statement.')),
       h('div', { class: 'chips' }, pick('Use all', []), pick('No Gospels', gospels), pick('No Christian writers', christian)),
-      h('h3', { class: 'who' }, 'Writers who followed Jesus'), people.filter(side).map(one), h('h3', { class: 'who' }, 'Writers who did not'), people.filter(w => !side(w)).map(one)), notesLink('witnesses'));
+      h('h3', { class: 'who' }, 'Writers who followed Jesus'), people.filter(side).map(one), h('h3', { class: 'who', 'data-shape': 'jesus' }, 'Writers who did not'), people.filter(w => !side(w)).map(one)), notesLink('witnesses'));
   }
   const  placed = new Set(Object.values(EVENTS).flat());
   for (const [name, ids] of Object.entries(EVENTS)) {
@@ -368,6 +369,7 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
   /* the Bible beside other evidence */
   begin('matches');
   $('matches').hidden = !matches.length;
+  $('match-count').textContent = matches.length;
   const ORDER = Object.keys(KIND);
   $('match-key').replaceChildren(...Object.keys(MATCH).map(k => [k, matches.filter(m => m.strength === k).length]).filter(x => x[1]).map(([k, n]) => h('span', {}, h('b', {}, n), COUNT[k])));
   $('match-list').replaceChildren(...[...matches].sort((a, b) => ORDER.indexOf(a.kind) - ORDER.indexOf(b.kind)).map(m => h('div', {}, h('p', { class: 'kind' }, KIND[m.kind]),
@@ -444,6 +446,9 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
   dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
   dlg.addEventListener('close', () => { try { history.replaceState(null, '', location.pathname + location.search); } catch { /* as above */ } });
   apply();
+  // each section changes into the next one, and its parts rise into place
+  initSeams(document.querySelector('main'));
+  document.querySelectorAll('main > section:not(.stage) > .wrap > *, .step .evidence > *').forEach(e => { if (e.querySelector('.plot')) return; e.classList.add('rise'); watcher.observe(e); });
   if (location.hash.startsWith('#source-')) open(location.hash.slice(8));
 }
 

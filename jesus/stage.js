@@ -74,10 +74,10 @@ function openArm(m, s) {
 }
 
 // Each shape stands in the same place: [size, height above its own zero]
-const PLACE = { jesus: [1.12, 1.55], manger: [.95, -1.67], water: [1, -2.3], figure: [1, 1.45], cross: [1, .5], tomb: [1.14, -3.08] };
-const LAMP = [[.6, 4.6, 2.4], [0, -1.6, 1.4], [0, -.9, 1.4], [0, 3.85, 1.7], [0, 2.5, -1.9], [0, -3.7, 1.2]]; // the light in each scene
+const PLACE = { jesus: [1.12, 1.55], scroll: [1, -.1], manger: [.95, -1.67], water: [1, -2.3], figure: [1, 1.45], cross: [1, .5], tomb: [1.14, -3.08] };
+const LAMP = [[.6, 4.6, 2.4], [0, .4, 2.6], [.6, 4.6, 2.4], [0, -1.6, 1.4], [0, -.9, 1.4], [0, 3.85, 1.7], [0, 2.5, -1.9], [0, -3.7, 1.2]]; // the light in each scene
 
-const ORDER = ['jesus', 'manger', 'water', 'figure', 'cross', 'tomb'], LAST = ORDER.length - 1;
+const ORDER = ['jesus', 'scroll', 'jesus', 'manger', 'water', 'figure', 'cross', 'tomb'], LAST = ORDER.length - 1;
 
 const SHAPES = {
   // the first shape: he holds out one hand, in front of rays
@@ -98,6 +98,21 @@ const SHAPES = {
     for (let i = 0; i < 28; i++) { const a = i / 28 * TAU + .11, l = i % 2 ? 1.95 : 2.7, P = (r, d, z) => [Math.cos(a + d) * r, 2.45 + Math.sin(a + d) * r, z]; m.tri(P(1.02, -.055, -.75), P(1.02, .055, -.75), P(l, 0, -.95), GLOW); }
     m.ground(-6.35, 12);
     m.bits(Math.min(420, n - m.T.length), () => { const r = 3.2 + Math.pow(R(), .7) * 9, a = R() * TAU; return [Math.cos(a) * r, 1 + Math.sin(a) * r, spread(5) - 2, .14]; });
+    return m.T;
+  },
+  // an open scroll with three columns of writing, for the people who wrote about him
+  scroll(n) {
+    const m = mesh(), W = 3.15, bend = x => .34 * Math.cos(x * 1.05) - .1, lean = y => -y * .10;
+    m.grid(Array.from({ length: 9 }, (_, r) => Array.from({ length: 15 }, (_, c) => { const x = mix(-W, W, c / 14), y = mix(3.5, -2.9, r / 8); return [x, y + (r % 8 ? 0 : spread(.10)), bend(x) + lean(y) + (c + r) % 2 * .07]; })));
+    // the lines of writing are light
+    for (let k = 0; k < 3; k++) for (let i = 0; i < 11; i++) { const x0 = -2.72 + k * 1.90, x1 = x0 + (i === 10 ? .8 : 1.36 + R() * .28), y = 2.86 - i * .52, P = (x, d) => [x, y + d, bend(x) + lean(y) + .15]; m.grid([[P(x0, .085), P((x0 + x1) / 2, .085), P(x1, .085)], [P(x0, -.085), P((x0 + x1) / 2, -.085), P(x1, -.085)]], GLOW); }
+    // the two rolls, and the rods inside them
+    const ring = (x, y, r, z, count) => Array.from({ length: count }, (_, i) => { const a = i / count * TAU; return [x + Math.cos(a) * r, y, z + lean(y) + Math.sin(a) * r]; });
+    for (const s of [-1, 1]) { const x = s * 3.62, z = -.28;
+      m.tube([3.62, 1.5, -.8, -3.02].map((y, i) => ring(x, y, .62 + (i % 2) * .05, z, 11)));
+      m.tube([[4.62, .10], [4.5, .24], [4.2, .24], [4.08, .13], [3.6, .13]].map(([y, r]) => ring(x, y, r, z, 7))); m.tube([[-3.0, .13], [-3.5, .13], [-3.62, .24], [-3.92, .24], [-4.04, .10]].map(([y, r]) => ring(x, y, r, z, 7))); }
+    m.ground(-4.8, 12);
+    m.bits(Math.min(300, n - m.T.length), () => { const r = 4.6 + Math.pow(R(), .7) * 7, a = R() * TAU; return [Math.cos(a) * r, .6 + Math.sin(a) * r, spread(5) - 2.5, .14]; });
     return m.T;
   },
   figure() {
@@ -194,7 +209,8 @@ void main(){
   float eA=step(1.5,cenA.w), eB=step(1.5,cenB.w);
   vec3 c=mix(cenA.xyz,cenB.xyz,m), o=mix(offA.xyz,offB.xyz,m);
   c+=(seed.xyz-.5)*vec3(.9,.7,1.6)*mid;
-  o=turn(axis,mid*(.5+seed.x*.9))*o;
+  { float a=mid*(.35+.55*seed.y); c.xz=mat2(cos(a),-sin(a),sin(a),cos(a))*c.xz; c.y+=mid*(.25+seed.z*.7); }
+  o=turn(axis,mid*(.6+seed.x*1.3))*o;
   edge=vec4(mix(cenA.w-2.*eA,cenB.w-2.*eB,step(.5,m)), mix(offA.w,offB.w,step(.5,m)), 0., 1.-smoothstep(0.,.12,mid)); edge.z=1.-edge.x-edge.y; glow=mix(eA,eB,m);
   // water waves
   vec3 v=c+o; float r=length(v.xz), w=water*(1.-mid)*step(v.y,-4.4);
@@ -252,7 +268,7 @@ void main(){ vec4 cp=vp*vec4(0.,cy,cz,1.); gl_Position=cp+n*0.;
   float b=1.+.06*sin(time*1.7);
   gl_PointSize=clamp((n<.5?34.:n<1.5?120.:300.)*b*core*px*(16./cp.w),2.,500.);
   col=n<.5?vec3(1.,.98,.94):n<1.5?vec3(1.,.62,.40):vec3(.99,.37,.17); a=(n<.5?1.3:n<1.5?.5:.2)*min(1.,core*1.4); }`;
-const CORE = [.66, .55, .50, .60, .58, .80]; // brightness of the light in each scene
+const CORE = [.66, .62, .66, .55, .50, .60, .58, .80]; // brightness of the light in each scene
 const FS = `precision mediump float; varying vec3 col; varying float a;
 void main(){ float d=length(gl_PointCoord-.5)*2.; if(d>1.) discard;
   float g=exp(-d*d*5.)*(1.-d*d); gl_FragColor=vec4(col*g*a,1.); }`;
@@ -289,7 +305,7 @@ export function initStage({ root, texts, manuscripts, tradColor, onOpen, label }
   const N = bins.reduce((s, b) => s + b.count, 0);
   const density = y => { let d = 0, w = 0; for (let o = -60; o <= 60; o += 15) { const k = Math.exp(-(o * o) / 2400); w += k; for (const b of bins) if (y + o >= b.start && y + o < b.end) d += k * b.count / (b.end - b.start); } return d / w; };
   const radius = []; for (let y = 0; y <= 1700; y += 10) radius.push(Math.sqrt(density(y)) * 1.12 + .05);
-  const shapes = ORDER.flatMap(s => pieces(s, N)), seed = new Float32Array(N * 12), info = new Float32Array(N * 12);
+  const made = {}, shapes = ORDER.flatMap(s => made[s] ||= pieces(s, N)), seed = new Float32Array(N * 12), info = new Float32Array(N * 12);
   const order = Array.from({ length: N }, (_, n) => n); for (let n = N - 1; n > 0; n--) { const j = Math.floor(R() * (n + 1)); [order[n], order[j]] = [order[j], order[n]]; }
   let i = 0;
   for (const b of bins) KINDS.forEach((k, ki) => { for (let c = 0; c < b[k]; c++, i++) {
@@ -325,7 +341,7 @@ export function initStage({ root, texts, manuscripts, tradColor, onOpen, label }
     n.el.addEventListener('pointerenter', () => pick = n.id); n.el.addEventListener('pointerleave', () => pick = -1);
   }
   const ticks = [200, 400, 600, 800, 1000, 1200, 1400, 1600].map(y => { const e = document.createElement('span'); e.textContent = `AD ${y}`; axis.append(e); return { y, e }; });
-  const steps = [...root.querySelectorAll('.step:not(.same)')];
+  const steps = [...root.querySelectorAll('.step, [data-shape]')]; // each one starts a new shape
 
   /* size */
   let w, h, dpr, aspect, wide, quality = 1, slow = 0;
@@ -361,8 +377,9 @@ export function initStage({ root, texts, manuscripts, tradColor, onOpen, label }
   root.addEventListener('pointermove', e => { const r = sticky.getBoundingClientRect(); tx = (e.clientX - r.left) / w - .5; ty = (e.clientY - r.top) / h - .5; hover = [e.clientX - r.left, e.clientY - r.top]; });
   root.addEventListener('pointerdown', e => { const r = sticky.getBoundingClientRect(); hover = [e.clientX - r.left, e.clientY - r.top]; });
   root.addEventListener('pointerleave', e => { if (e.pointerType === 'touch') { tx = ty = 0; return; } hover = null; tx = ty = 0; });
-  // The shape is locked while the text of one step goes past, and it changes between two steps
-  const target = () => { let v = 0; for (let j = 1; j < steps.length; j++) { const y = steps[j].getBoundingClientRect().top; if (y > h * 1.4) break; v = j - 1 + Math.min(1, (h * 1.4 - y) / (h * 1.25)); } return still ? Math.round(v) : v; };
+  // The shape is locked while the text of one step goes past, and it changes in the empty space between two steps
+  const FROM = 1.5, OVER = 1.25;
+  const target = () => { let v = 0; for (let j = 1; j < steps.length; j++) { const y = steps[j].getBoundingClientRect().top; if (y > h * FROM) break; v = j - 1 + Math.min(1, (h * FROM - y) / (h * OVER)); } return still ? Math.round(v) : v; };
 
   function frame(ms) {
     if (!running) return;
@@ -371,12 +388,18 @@ export function initStage({ root, texts, manuscripts, tradColor, onOpen, label }
     slow = slow * .96 + (dt > .026 ? .04 : 0); if (slow > .6 && quality > .5) { quality *= .72; slow = 0; size(); }
     if (!paused && !still) clock += dt;
     if (born === null) born = clock;
-    const goal = target(); p = p === null || still ? goal : p + (goal - p) * (1 - Math.exp(-dt * 7)); if (Math.abs(goal - p) < .0005) p = goal;
+    const goal = target(), was = p;
+    // a fast scroll still shows the change, because the shape has a top speed
+    if (p === null || still) p = goal; else { const far = Math.abs(goal - p), top = Math.max(1.1, far * 1.6) * dt; p += Math.max(-top, Math.min(top, (goal - p) * (1 - Math.exp(-dt * 7)))); }
+    if (still && was !== null && was !== p) canvas.animate([{ opacity: 0 }, { opacity: 1 }], 600);
+    if (Math.abs(goal - p) < .0005) p = goal;
     mx += (tx - mx) * .05; my += (ty - my) * .05;
 
-    const { cam, scaleA, scaleB } = shots(), q = p - 1; // q counts from the tomb = 4, writing = 5, copies = 6 and 7
-    const k = Math.min(7, Math.floor(p)), e = sm(.16, .84, p - k), A = cam[k], B = cam[k + 1];
+    const { cam, scaleA, scaleB } = shots(), q = p - (LAST - 4); // q counts from the tomb = 4, writing = 5, copies = 6 and 7
+    const k = Math.min(LAST + 2, Math.floor(p)), e = sm(.16, .84, p - k), A = cam[k], B = cam[k + 1];
     const eye = A[0].map((v, j) => mix(v, B[0][j], e)), at = A[1].map((v, j) => mix(v, B[1][j], e));
+    // while the shape changes, it comes to the middle and the camera goes part of the way around it
+    if (k < LAST && !still) { const f = Math.sin(Math.PI * sm(0, 1, p - k)), turn = f * (k % 2 ? -.42 : .42), d = eye[2] * (1 + f * (wide ? .10 : .04)); at[0] *= 1 - f * (steps[k + 1].matches('.step') ? .8 : 0); eye[0] = Math.sin(turn) * d; eye[2] = Math.cos(turn) * d; eye[1] += f * 1.1; }
     const loose = 1 - sm(4.2, 5, q), sway = still ? 0 : Math.sin(clock * .25) * 1.7 * loose;
     eye[0] += sway + mx * (3 * loose + .8); eye[1] -= my * (1.6 * loose + .5);
     const vp = mul(perspective(FOV, aspect, .05, 200), lookAt(eye, at));
@@ -406,8 +429,8 @@ if (gather < 1 || flow > 0) {
     set(core, { time: clock, px: dpr, cy: 0, cz: 0, core: mix(0, mix(1, .34, sm(4.7, 5.1, q)), gather) }); draw(core, 3);
 
     // on a narrow screen the text goes over the shape, so the shape gets darker there
-    if (!wide) { const j = Math.round(p), r = steps[j].getBoundingClientRect(), deep = steps[j].classList.contains('event') ? sm(.15, .75, -r.top / h) * sm(.2, .7, r.bottom / h) : 0; canvas.style.opacity = 1 - .72 * deep; pause.style.opacity = 1 - deep; pause.inert = deep > .5; } else { canvas.style.opacity = pause.style.opacity = 1; pause.inert = false; }
-    const project = (x, y, z) => { const c = [0, 1, 3].map(r => vp[r] * x + vp[4 + r] * y + vp[8 + r] * z + vp[12 + r]); return [(c[0] / c[2] + 1) / 2, (1 - c[1] / c[2]) / 2 * h]; };
+    if (!wide) { const j = Math.round(p), text = steps[j].closest('.step'), r = text.getBoundingClientRect(), deep = text.classList.contains('event') ? sm(.15, .75, -r.top / h) * sm(.2, .7, r.bottom / h) : 0; canvas.style.opacity = 1 - .72 * deep; pause.style.opacity = 1 - deep; pause.inert = deep > .5; } else { canvas.style.opacity = pause.style.opacity = 1; pause.inert = false; }
+    const project = (x, y, z) => { const c = [0, 1, 3].map(r => vp[r] * x + vp[4 + r] * y + vp[8 + r] * z + vp[12 + r]); return [(c[0] / c[2] + 1) / 2 * w, (1 - c[1] / c[2]) / 2 * h]; };
     const showL = sm(4.7, 4.9, q) * (1 - sm(5.1, 5.3, q)); layer.style.visibility = showL > .02 ? 'visible' : 'hidden';
     if (showL > .02) for (const n of nodes) {
       const on = n.show && now >= n.s.date_start, flip = n.s.date_end > T0 + (lastYear - T0) * (wide ? .72 : .55);
