@@ -61,13 +61,19 @@
  },
  {
   "id": "no-doubt-then",
-  "text": "No ancient writer that we know of said that Jesus did not live.",
+  "text": "No ancient writer that we have clearly says that Jesus did not live. The closest is Trypho, a Jew in a book by Justin. He tells Christians that they \"invent a Christ\" for themselves.",
   "footnotes": [
    {
     "field": "text",
-    "text": "Simon Gathercole says this.",
+    "text": "A historian from Cambridge says that no ancient writer doubted that Jesus lived. The words of Trypho make that too strong.",
     "url": "https://www.theguardian.com/world/2017/apr/14/what-is-the-historical-evidence-that-jesus-christ-lived-and-died",
-    "publisher": "The Guardian (Simon Gathercole, Cambridge)"
+    "publisher": "The Guardian"
+   },
+   {
+    "field": "text",
+    "text": "Justin, Dialogue with Trypho 8. Trypho also says of the Messiah \"if He has indeed been born, and exists anywhere\". So the line can be about the Messiah in general, and not about whether Jesus lived.",
+    "url": "https://www.newadvent.org/fathers/01281.htm",
+    "publisher": "New Advent"
    }
   ]
  }
