@@ -6,7 +6,7 @@
   "workers_dev": true,
   // A route sits in front of the DNS target, so a smaller pattern gives traffic back to it.
   "routes": [
-    { "pattern": "ryanshook.org/stormwatch/*", "zone_name": "ryanshook.org" }
+    { "pattern": "ryanshook.org/*", "zone_name": "ryanshook.org" }
   ],
   // Needed for the preview build of each pull request.
   "preview_urls": true,
