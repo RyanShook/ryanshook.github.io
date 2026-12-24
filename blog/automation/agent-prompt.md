@@ -131,7 +131,7 @@ the point** or rewrite it as a general principle.
 
 ## Repo conventions (do not deviate)
 
-- **Repository:** `RyanShook/ryanshook.github.io`, branch `master`. The
+- **Repository:** `RyanShook/ryanshook.org`, branch `master`. The
   blog is in the `blog/` folder. All paths in this prompt are relative
   to that folder.
 - **Post location:** `_posts/<YYYY-MM-DD>-<slug>.md`. The date is
@@ -188,7 +188,7 @@ If any answer is no, rewrite that section before shipping.
    as YAML, no broken internal links. (You don't need to run
    Jekyll; `git diff` and a careful read are enough.)
 3. `git add` the post, commit with message `post: <title>`, and
-   push to `master`. GitHub Pages rebuilds automatically.
+   push to `master`. Cloudflare rebuilds automatically.
 4. Construct the live URL:
    `https://ryanshook.org/blog/posts/<slug>/`.
 5. Verify the post is live by fetching that URL. Retry 2-3 times

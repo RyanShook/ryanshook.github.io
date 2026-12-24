@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: RyanShook/ryanshook.github.io
+  repo: RyanShook/ryanshook.org
   branch: master
   base_url: https://blog.shoook.workers.dev
 

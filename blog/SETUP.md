@@ -1,6 +1,6 @@
 # Quick Setup Guide - Chirpy Theme
 
-> The blog is already set up and lives in the `blog/` folder of `RyanShook/ryanshook.github.io`.
+> The blog is already set up and lives in the `blog/` folder of `RyanShook/ryanshook.org`.
 > To build it, see `README.md`. The steps below are kept as history.
 
 ## What You Have
