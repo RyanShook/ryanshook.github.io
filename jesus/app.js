@@ -238,7 +238,7 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
       words.length > 0 && fold(`words-${name}`, 'His words in the Gospels', h('span', { class: 'agree' }, `${words.length} quotes`),
         words.map(q => h('div', { class: 'q', style: '--c:var(--christian)' }, h('blockquote', {}, quoted(q.quote), sup(q.footnotes)), h('small', {}, q.reference))), false)), notesLink(name));
   }
-  $('totals').append(...[[sources.length, 'sources'], [claims.reduce((n, c) => n + c.support.length, 0), 'links from a source to a fact'], [N(manuscripts), 'handwritten copies counted'], [places.length, 'places on the map']].map(([n, t]) => h('div', {}, h('dt', {}, t), h('dd', {}, n.toLocaleString('en-US')))));
+  $('totals').append(...[[sources.length, 'sources'], [claims.length, 'statements checked'], [N(manuscripts), 'handwritten copies counted'], [places.length, 'places on the map']].map(([n, t]) => h('div', {}, h('dt', {}, t), h('dd', {}, n.toLocaleString('en-US')))));
   begin('writers', document.querySelector('.steps'));
 
   /* opening scene */
