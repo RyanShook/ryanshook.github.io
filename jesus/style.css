@@ -309,3 +309,13 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
   .counts{font-size:12px}.counts th,.counts td{padding-right:8px}
 }
 @media (prefers-reduced-motion:reduce){.slide .w{opacity:1}}
+@media (min-width:761px) and (orientation:portrait){.step>div{top:36px;width:min(560px,calc(100vw - 48px))}.step h1{width:auto;white-space:nowrap}}
+@media (max-height:520px) and (orientation:landscape){
+  .step>div{top:12px;width:42vw}
+  .step h1{font-size:44px;width:auto}
+  .step h2{font-size:28px}
+  .step p{font-size:14px;line-height:1.35;margin-top:8px}
+  .step .made{font-size:12px}
+  .step .when{margin-bottom:4px}
+  .year{font-size:44px;bottom:8px}
+}
