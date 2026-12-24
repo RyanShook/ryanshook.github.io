@@ -1,0 +1,1420 @@
+[
+ {
+  "id": "existence",
+  "statement": "Jesus of Nazareth was a real person.",
+  "group": "life",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "galatians",
+    "relation": "states",
+    "reference": "Galatians 1:18-19",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "James, the Lord’s brother"
+   },
+   {
+    "source_id": "josephus-james",
+    "relation": "states",
+    "reference": "Antiquities 20.200",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
+    "publisher": "Wikisource",
+    "quote": "the brother of Jesus, who was called Christ, whose name was James"
+   },
+   {
+    "source_id": "tacitus-annals",
+    "relation": "states",
+    "reference": "Annals 15.44",
+    "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
+    "publisher": "Wikisource",
+    "quote": "Christus, from whom the name had its origin, suffered the extreme penalty during the reign of Tiberius at the hands of one of our procurators, Pontius Pilatus"
+   },
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 6:3",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+6%3A3&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "Isn’t this the carpenter, the son of Mary and brother of James, Joses, Judah, and Simon?"
+   },
+   {
+    "source_id": "lucian-peregrinus",
+    "relation": "implies",
+    "reference": "Peregrinus 11",
+    "url": "https://www.earlychristianwritings.com/text/peregrinus.html",
+    "publisher": "Early Christian Writings",
+    "quote": "the man who was crucified in Palestine because he introduced this new cult into the world"
+   }
+  ],
+  "note": null,
+  "footnotes": [],
+  "event": null
+ },
+ {
+  "id": "birth-date",
+  "statement": "Jesus was born before the death of Herod the Great, in about 6 to 4 BCE.",
+  "group": "life",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "matthew",
+    "relation": "states",
+    "reference": "Matthew 2:1",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A1&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "in the days of King Herod"
+   },
+   {
+    "source_id": "luke",
+    "relation": "implies",
+    "reference": "Luke 1:5",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A5&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "in the days of Herod, the king of Judea"
+   },
+   {
+    "source_id": "luke",
+    "relation": "disputes",
+    "reference": "Luke 2:1-5",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A1-5&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "when Quirinius was governor of Syria"
+   }
+  ],
+  "note": "Luke also starts his story in the days of Herod, but he links the birth to a census under Quirinius. That census was in 6 CE, after Herod died. So the two dates in Luke do not agree.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Luke also starts his story in the days of Herod, but he links the birth to a census under Quirinius. That census was in 6 CE, after Herod died. Most critical scholars think that Luke is in error; some defend him.",
+    "url": "https://en.wikipedia.org/wiki/Census_of_Quirinius",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": "birth"
+ },
+ {
+  "id": "bethlehem",
+  "statement": "Jesus was born in Bethlehem.",
+  "group": "life",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "matthew",
+    "relation": "states",
+    "reference": "Matthew 2:1",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A1&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "Jesus was born in Bethlehem of Judea"
+   },
+   {
+    "source_id": "luke",
+    "relation": "states",
+    "reference": "Luke 2:1-5",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A1-5&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "to David’s city, which is called Bethlehem"
+   }
+  ],
+  "note": "In John 7, some people object that Jesus is from Galilee and not from Bethlehem. The gospel does not answer them.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "In John 7, some people object that Jesus is from Galilee and not from Bethlehem. The gospel does not answer them.",
+    "url": "https://www.biblegateway.com/passage/?search=John+7%3A41-42&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "birth"
+ },
+ {
+  "id": "virgin-conception",
+  "statement": "Mary conceived Jesus while she was a virgin.",
+  "group": "life",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "matthew",
+    "relation": "states",
+    "reference": "Matthew 1:18-25",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+1%3A18-25&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "before they came together, she was found pregnant by the Holy Spirit"
+   },
+   {
+    "source_id": "luke",
+    "relation": "states",
+    "reference": "Luke 1:34-35",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A34-35&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "How can this be, seeing I am a virgin?"
+   },
+   {
+    "source_id": "ignatius-smyrnaeans",
+    "relation": "states",
+    "reference": "Smyrnaeans 1",
+    "url": "https://www.newadvent.org/fathers/0109.htm",
+    "publisher": "New Advent",
+    "quote": "that He was truly born of a virgin"
+   },
+   {
+    "source_id": "celsus",
+    "relation": "disputes",
+    "reference": "Against Celsus 1.32",
+    "url": "https://www.newadvent.org/fathers/04161.htm",
+    "publisher": "New Advent",
+    "quote": "she bore a child to a certain soldier named Panthera"
+   }
+  ],
+  "note": "Celsus gives a hostile story: that the father was a soldier. Historical methods cannot test a miracle claim, so we give no level of agreement.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Celsus gives a hostile story: that the father was a soldier. Historical methods cannot test a miracle claim, so we give no level of agreement.",
+    "url": "https://www.newadvent.org/fathers/04161.htm",
+    "publisher": "New Advent"
+   }
+  ],
+  "event": "birth"
+ },
+ {
+  "id": "david",
+  "statement": "Jesus came from the family of David.",
+  "group": "life",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "romans",
+    "relation": "states",
+    "reference": "Romans 1:3-4",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+1%3A3-4&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "who was born of the offspring of David according to the flesh"
+   },
+   {
+    "source_id": "matthew",
+    "relation": "states",
+    "reference": "Matthew 1:16",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+1%3A16&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "Jacob became the father of Joseph, the husband of Mary, from whom was born Jesus, who is called Christ."
+   },
+   {
+    "source_id": "hebrews",
+    "relation": "implies",
+    "reference": "Hebrews 7:14",
+    "url": "https://www.biblegateway.com/passage/?search=Hebrews+7%3A14&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "For it is evident that our Lord has sprung out of Judah"
+   },
+   {
+    "source_id": "ignatius-trallians",
+    "relation": "states",
+    "reference": "Trallians 9",
+    "url": "https://www.newadvent.org/fathers/0106.htm",
+    "publisher": "New Advent",
+    "quote": "who was descended from David, and was also of Mary"
+   }
+  ],
+  "note": null,
+  "footnotes": [],
+  "event": "birth"
+ },
+ {
+  "id": "nazareth",
+  "statement": "Jesus came from Nazareth in Galilee.",
+  "group": "life",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 1:9",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A9&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "Jesus came from Nazareth of Galilee"
+   },
+   {
+    "source_id": "john",
+    "relation": "states",
+    "reference": "John 19:19",
+    "url": "https://www.biblegateway.com/passage/?search=John+19%3A19&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "JESUS OF NAZARETH"
+   },
+   {
+    "source_id": "nazareth-house",
+    "relation": "implies",
+    "reference": "House found in 2009",
+    "url": "https://www.nbcnews.com/id/wbna34511072",
+    "publisher": "NBC News / Associated Press"
+   }
+  ],
+  "note": "The dig in 2009 shows that Nazareth was a small Jewish village at that time.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "The dig in 2009 shows that Nazareth was a small Jewish village at that time.",
+    "url": "https://www.nbcnews.com/id/wbna34511072",
+    "publisher": "NBC News / Associated Press"
+   }
+  ],
+  "event": "birth"
+ },
+ {
+  "id": "brother-james",
+  "statement": "Jesus had a brother named James.",
+  "group": "life",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "galatians",
+    "relation": "states",
+    "reference": "Galatians 1:18-19",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "James, the Lord’s brother"
+   },
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 6:3",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+6%3A3&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "brother of James, Joses, Judah, and Simon"
+   },
+   {
+    "source_id": "josephus-james",
+    "relation": "states",
+    "reference": "Antiquities 20.200",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
+    "publisher": "Wikisource",
+    "quote": "the brother of Jesus, who was called Christ, whose name was James"
+   },
+   {
+    "source_id": "hegesippus",
+    "relation": "states",
+    "reference": "Church History 2.23",
+    "url": "https://www.newadvent.org/fathers/250102.htm",
+    "publisher": "New Advent"
+   }
+  ],
+  "note": "Christians disagree on the word \"brother\": a full brother, a step-brother, or a cousin.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Christians disagree on the word \"brother\": a full brother, a step-brother, or a cousin.",
+    "url": "https://en.wikipedia.org/wiki/Brothers_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "baptism",
+  "statement": "John the Baptist baptized Jesus.",
+  "group": "ministry",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 1:9",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A9&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "was baptized by John in the Jordan"
+   },
+   {
+    "source_id": "matthew",
+    "relation": "states",
+    "reference": "Matthew 3:13-17",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+3%3A13-17&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "Then Jesus came from Galilee to the Jordan to John, to be baptized by him."
+   },
+   {
+    "source_id": "josephus-john-baptist",
+    "relation": "implies",
+    "reference": "Antiquities 18.116-119",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource",
+    "quote": "John, that was called the Baptist: for Herod slew him, who was a good man"
+   },
+   {
+    "source_id": "ignatius-smyrnaeans",
+    "relation": "states",
+    "reference": "Smyrnaeans 1",
+    "url": "https://www.newadvent.org/fathers/0109.htm",
+    "publisher": "New Advent",
+    "quote": "was baptized by John"
+   }
+  ],
+  "note": "Josephus tells about John but does not say that he baptized Jesus.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Josephus tells about John but does not say that he baptized Jesus.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   }
+  ],
+  "event": "baptism"
+ },
+ {
+  "id": "kingdom",
+  "statement": "Jesus taught about the Kingdom of God and used parables.",
+  "group": "ministry",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 1:14-17",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A14-17&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "God’s Kingdom is at hand! Repent, and believe in the Good News."
+   },
+   {
+    "source_id": "luke",
+    "relation": "states",
+    "reference": "Luke 11:20",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+11%3A20&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "But if I by God’s finger cast out demons, then God’s Kingdom has come to you."
+   },
+   {
+    "source_id": "gospel-of-thomas",
+    "relation": "states",
+    "reference": "Gospel of Thomas 20",
+    "url": "https://www.earlychristianwritings.com/text/thomas-lambdin.html",
+    "publisher": "Early Christian Writings"
+   }
+  ],
+  "note": null,
+  "footnotes": [],
+  "event": "teaching"
+ },
+ {
+  "id": "disciples",
+  "statement": "Jesus gathered followers, both men and women.",
+  "group": "ministry",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 3:14-19",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+3%3A14-19&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "He appointed twelve, that they might be with him"
+   },
+   {
+    "source_id": "luke",
+    "relation": "states",
+    "reference": "Luke 8:1-3",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+8%3A1-3&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "With him were the twelve, and certain women who had been healed of evil spirits and infirmities"
+   },
+   {
+    "source_id": "1-corinthians",
+    "relation": "states",
+    "reference": "1 Corinthians 15:3-8",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A3-8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "then to the twelve"
+   },
+   {
+    "source_id": "galatians",
+    "relation": "implies",
+    "reference": "Galatians 2:9",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+2%3A9&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "James and Cephas and John, those who were reputed to be pillars"
+   }
+  ],
+  "note": null,
+  "footnotes": [],
+  "event": "teaching"
+ },
+ {
+  "id": "healer",
+  "statement": "People in his time saw Jesus as a healer and exorcist.",
+  "group": "ministry",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 1:32-34",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A32-34&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "He healed many who were sick with various diseases and cast out many demons."
+   },
+   {
+    "source_id": "mark",
+    "relation": "implies",
+    "reference": "Mark 3:21-22",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+3%3A21-22&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "By the prince of the demons he casts out the demons."
+   },
+   {
+    "source_id": "josephus-testimonium",
+    "relation": "states",
+    "reference": "Antiquities 18.63",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource",
+    "quote": "a doer of wonderful works"
+   },
+   {
+    "source_id": "talmud-sanhedrin-43a",
+    "relation": "implies",
+    "reference": "Sanhedrin 43a",
+    "url": "https://halakhah.com/sanhedrin/sanhedrin_43.html",
+    "publisher": "Halakhah.com (Soncino Talmud)",
+    "quote": "he has practised sorcery"
+   },
+   {
+    "source_id": "celsus",
+    "relation": "implies",
+    "reference": "Against Celsus 1.28",
+    "url": "https://www.newadvent.org/fathers/04161.htm",
+    "publisher": "New Advent",
+    "quote": "having there acquired some miraculous powers, on which the Egyptians greatly pride themselves"
+   },
+   {
+    "source_id": "quadratus",
+    "relation": "states",
+    "reference": "Church History 4.3.2",
+    "url": "https://www.newadvent.org/fathers/250104.htm",
+    "publisher": "New Advent",
+    "quote": "they were alive for quite a while, so that some of them lived even to our day"
+   }
+  ],
+  "note": "His opponents did not deny the reports. They said that the cause was magic or demons.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "His opponents did not deny the reports. They said that the cause was magic or demons. Historians commonly do not judge if a miracle occurred.",
+    "url": "https://en.wikipedia.org/wiki/Miracles_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "temple",
+  "statement": "Jesus caused an incident in the Temple in Jerusalem.",
+  "group": "death",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 11:15-17",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+11%3A15-17&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "overthrew the money changers’ tables"
+   },
+   {
+    "source_id": "matthew",
+    "relation": "states",
+    "reference": "Matthew 21:12-13",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+21%3A12-13&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "overthrew the money changers’ tables"
+   },
+   {
+    "source_id": "john",
+    "relation": "states",
+    "reference": "John 2:13-16",
+    "url": "https://www.biblegateway.com/passage/?search=John+2%3A13-16&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "He found in the temple those who sold oxen, sheep, and doves, and the changers of money sitting."
+   }
+  ],
+  "note": "Mark puts the incident in the last week. John puts it near the start.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Mark puts the incident in the last week. John puts it near the start.",
+    "url": "https://www.biblegateway.com/passage/?search=John+2%3A13-16&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "crucifixion"
+ },
+ {
+  "id": "last-supper",
+  "statement": "Jesus had a last meal with his followers and spoke about bread and a cup.",
+  "group": "death",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "1-corinthians",
+    "relation": "states",
+    "reference": "1 Corinthians 11:23-25",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+11%3A23-25&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "This is my body, which is broken for you. Do this in memory of me."
+   },
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 14:22-25",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A22-25&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "Take, eat. This is my body."
+   },
+   {
+    "source_id": "justin-apology",
+    "relation": "states",
+    "reference": "First Apology 66",
+    "url": "https://www.newadvent.org/fathers/0126.htm",
+    "publisher": "New Advent",
+    "quote": "This do in remembrance of Me"
+   }
+  ],
+  "note": "Paul gives the oldest written account of the words, about 20 to 30 years after the death of Jesus. This number is our calculation.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Paul gives the oldest written account of the words, about 20 to 30 years after the death of Jesus. This number is our calculation.",
+    "url": "https://www.earlychristianwritings.com/1corinthians.html",
+    "publisher": "Early Christian Writings"
+   }
+  ],
+  "event": "crucifixion"
+ },
+ {
+  "id": "jewish-leaders",
+  "statement": "Some leaders in Jerusalem, with the high priest Caiaphas, had a part in his arrest.",
+  "group": "death",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "john",
+    "relation": "states",
+    "reference": "John 11:49-50",
+    "url": "https://www.biblegateway.com/passage/?search=John+11%3A49-50&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "Caiaphas, being high priest that year"
+   },
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 14:61-62",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A61-62&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "Are you the Christ, the Son of the Blessed?"
+   },
+   {
+    "source_id": "josephus-testimonium",
+    "relation": "states",
+    "reference": "Antiquities 18.64",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource",
+    "quote": "at the suggestion of the principal men amongst us"
+   },
+   {
+    "source_id": "1-thessalonians",
+    "relation": "states",
+    "reference": "1 Thessalonians 2:14-15",
+    "url": "https://www.biblegateway.com/passage/?search=1+Thessalonians+2%3A14-15&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "who killed both the Lord Jesus and their own prophets, and drove us out"
+   },
+   {
+    "source_id": "caiaphas-ossuary",
+    "relation": "implies",
+    "reference": "Bone box from Jerusalem",
+    "url": "https://artsandculture.google.com/asset/elaborate-ossuary-of-joseph-son-of-caiaphas/yAGAzBvDJz2-Kg",
+    "publisher": "Israel Museum (Google Arts & Culture)"
+   }
+  ],
+  "note": "Verses 1 Thessalonians 2:13-16 and the passage in Josephus are both debated. The execution itself was Roman.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Verses 1 Thessalonians 2:13-16 and the passage in Josephus are both debated. The execution itself was Roman.",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": "crucifixion"
+ },
+ {
+  "id": "crucifixion",
+  "statement": "Jesus was crucified under Pontius Pilate.",
+  "group": "death",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 15:15",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A15&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "handed over Jesus, when he had flogged him, to be crucified"
+   },
+   {
+    "source_id": "1-corinthians",
+    "relation": "states",
+    "reference": "1 Corinthians 1:23",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+1%3A23&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "we preach Christ crucified"
+   },
+   {
+    "source_id": "tacitus-annals",
+    "relation": "states",
+    "reference": "Annals 15.44",
+    "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
+    "publisher": "Wikisource",
+    "quote": "Christus, from whom the name had its origin, suffered the extreme penalty during the reign of Tiberius at the hands of one of our procurators, Pontius Pilatus"
+   },
+   {
+    "source_id": "josephus-testimonium",
+    "relation": "states",
+    "reference": "Antiquities 18.64",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource",
+    "quote": "when Pilate, at the suggestion of the principal men amongst us, had condemned him to the cross"
+   },
+   {
+    "source_id": "1-timothy",
+    "relation": "implies",
+    "reference": "1 Timothy 6:13",
+    "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A13&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "before Christ Jesus who before Pontius Pilate testified the good confession"
+   },
+   {
+    "source_id": "ignatius-trallians",
+    "relation": "states",
+    "reference": "Trallians 9",
+    "url": "https://www.newadvent.org/fathers/0106.htm",
+    "publisher": "New Advent",
+    "quote": "He was truly persecuted under Pontius Pilate; He was truly crucified, and [truly] died"
+   },
+   {
+    "source_id": "lucian-peregrinus",
+    "relation": "implies",
+    "reference": "Peregrinus 11",
+    "url": "https://www.earlychristianwritings.com/text/peregrinus.html",
+    "publisher": "Early Christian Writings",
+    "quote": "the man who was crucified in Palestine because he introduced this new cult into the world"
+   },
+   {
+    "source_id": "pilate-stone",
+    "relation": "implies",
+    "reference": "Inscription from Caesarea",
+    "url": "https://artsandculture.google.com/asset/latin-dedicatory-inscription-mentioning-pontius-pilate-the-procurator-of-judea/SgGV0ad7K8m3BQ",
+    "publisher": "Israel Museum (Google Arts & Culture)"
+   },
+   {
+    "source_id": "talmud-sanhedrin-43a",
+    "relation": "implies",
+    "reference": "Sanhedrin 43a",
+    "url": "https://halakhah.com/sanhedrin/sanhedrin_43.html",
+    "publisher": "Halakhah.com (Soncino Talmud)",
+    "quote": "On the eve of the Passover Yeshu was hanged."
+   }
+  ],
+  "note": null,
+  "footnotes": [],
+  "event": "crucifixion"
+ },
+ {
+  "id": "death-date",
+  "statement": "Jesus died on a Friday in the spring of 30 or 33 CE.",
+  "group": "death",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "luke",
+    "relation": "implies",
+    "reference": "Luke 3:1-3",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+3%3A1-3&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "in the fifteenth year of the reign of Tiberius Caesar"
+   },
+   {
+    "source_id": "tacitus-annals",
+    "relation": "implies",
+    "reference": "Annals 15.44",
+    "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
+    "publisher": "Wikisource",
+    "quote": "during the reign of Tiberius"
+   }
+  ],
+  "note": "Pilate governed from 26 to 36 CE, so the death must be inside those years.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Pilate governed from 26 to 36 CE, so the death must be inside those years.",
+    "url": "https://www.livius.org/articles/person/pontius-pilate/",
+    "publisher": "Livius"
+   }
+  ],
+  "event": "crucifixion"
+ },
+ {
+  "id": "burial",
+  "statement": "Joseph of Arimathea buried Jesus in a tomb.",
+  "group": "death",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "1-corinthians",
+    "relation": "states",
+    "reference": "1 Corinthians 15:3-8",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A3-8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "that he was buried"
+   },
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 15:43-46",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A43-46&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "laid him in a tomb which had been cut out of a rock"
+   },
+   {
+    "source_id": "john",
+    "relation": "states",
+    "reference": "John 19:38-42",
+    "url": "https://www.biblegateway.com/passage/?search=John+19%3A38-42&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "So they took Jesus’ body, and bound it in linen cloths with the spices"
+   },
+   {
+    "source_id": "acts",
+    "relation": "implies",
+    "reference": "Acts 13:29-31",
+    "url": "https://www.biblegateway.com/passage/?search=Acts+13%3A29-31&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "laid him in a tomb"
+   },
+   {
+    "source_id": "yehohanan",
+    "relation": "implies",
+    "reference": "Heel bone from Jerusalem",
+    "url": "https://www.foxnews.com/science/how-jesus-died-ancient-crucifixion-victim-offers-new-clues",
+    "publisher": "Fox News"
+   }
+  ],
+  "note": "Paul says only that he was buried. Mark says that Joseph of Arimathea put him in the tomb.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Paul says that he was buried.",
+    "url": "https://www.biblegateway.com/passage/?version=WEB&search=1+Corinthians+15%3A4",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "note",
+    "text": "Mark names Joseph of Arimathea.",
+    "url": "https://www.biblegateway.com/passage/?version=WEB&search=Mark+15%3A43-46",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "crucifixion"
+ },
+ {
+  "id": "empty-tomb",
+  "statement": "Some women found the tomb of Jesus empty.",
+  "group": "after",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 16:4-8",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+16%3A4-8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "He has risen! He is not here. See the place where they laid him!"
+   },
+   {
+    "source_id": "luke",
+    "relation": "states",
+    "reference": "Luke 24:1-12",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+24%3A1-12&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "They entered in, and didn’t find the Lord Jesus’ body."
+   },
+   {
+    "source_id": "john",
+    "relation": "states",
+    "reference": "John 20:1-8",
+    "url": "https://www.biblegateway.com/passage/?search=John+20%3A1-8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "They have taken away the Lord out of the tomb"
+   },
+   {
+    "source_id": "matthew",
+    "relation": "implies",
+    "reference": "Matthew 28:11-15",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+28%3A11-15&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "Say that his disciples came by night and stole him away while we slept."
+   },
+   {
+    "source_id": "justin-trypho",
+    "relation": "implies",
+    "reference": "Dialogue with Trypho 108",
+    "url": "https://www.newadvent.org/fathers/01287.htm",
+    "publisher": "New Advent",
+    "quote": "his disciples stole him by night from the tomb"
+   }
+  ],
+  "note": "The story that the disciples stole the body agrees that the tomb was empty, but we have it only from Christian writers.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "The story that the disciples stole the body agrees that the tomb was empty, but we have it only from Christian writers.",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+28%3A11-15&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "dispute",
+    "text": "Bart Ehrman rejects the story of the empty tomb.",
+    "url": "https://en.wikipedia.org/wiki/Empty_tomb",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": "resurrection"
+ },
+ {
+  "id": "appearances",
+  "statement": "Followers of Jesus believed that they saw him alive after his death.",
+  "group": "after",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "1-corinthians",
+    "relation": "states",
+    "reference": "1 Corinthians 15:3-8",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A3-8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "he appeared to Cephas, then to the twelve"
+   },
+   {
+    "source_id": "luke",
+    "relation": "states",
+    "reference": "Luke 24:36-43",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+24%3A36-43&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "See my hands and my feet, that it is truly me."
+   },
+   {
+    "source_id": "john",
+    "relation": "states",
+    "reference": "John 20:24-29",
+    "url": "https://www.biblegateway.com/passage/?search=John+20%3A24-29&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "Because you have seen me, you have believed."
+   },
+   {
+    "source_id": "matthew",
+    "relation": "states",
+    "reference": "Matthew 28:9",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+28%3A9&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "They came and took hold of his feet, and worshiped him."
+   },
+   {
+    "source_id": "celsus",
+    "relation": "disputes",
+    "reference": "Against Celsus 2.55",
+    "url": "https://www.newadvent.org/fathers/04162.htm",
+    "publisher": "New Advent",
+    "quote": "A half-frantic woman, as you state"
+   }
+  ],
+  "note": "Paul says that he received this list from others before he passed it on.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Paul passes on what he received.",
+    "url": "https://www.biblegateway.com/passage/?version=WEB&search=1+Corinthians+15%3A3",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "resurrection"
+ },
+ {
+  "id": "resurrection",
+  "statement": "God raised Jesus from the dead.",
+  "group": "after",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "1-corinthians",
+    "relation": "states",
+    "reference": "1 Corinthians 15:3-8",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A3-8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "he was raised on the third day"
+   },
+   {
+    "source_id": "romans",
+    "relation": "states",
+    "reference": "Romans 1:3-4",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+1%3A3-4&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "by the resurrection from the dead"
+   },
+   {
+    "source_id": "acts",
+    "relation": "states",
+    "reference": "Acts 2:32",
+    "url": "https://www.biblegateway.com/passage/?search=Acts+2%3A32&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "This Jesus God raised up, to which we all are witnesses."
+   },
+   {
+    "source_id": "1-clement",
+    "relation": "states",
+    "reference": "1 Clement 42",
+    "url": "https://www.newadvent.org/fathers/1010.htm",
+    "publisher": "New Advent",
+    "quote": "being fully assured by the resurrection of our Lord Jesus Christ"
+   },
+   {
+    "source_id": "ignatius-smyrnaeans",
+    "relation": "states",
+    "reference": "Smyrnaeans 3",
+    "url": "https://www.newadvent.org/fathers/0109.htm",
+    "publisher": "New Advent",
+    "quote": "after His resurrection also He was still possessed of flesh"
+   },
+   {
+    "source_id": "celsus",
+    "relation": "disputes",
+    "reference": "Against Celsus 2.55",
+    "url": "https://www.newadvent.org/fathers/04162.htm",
+    "publisher": "New Advent",
+    "quote": "A half-frantic woman, as you state"
+   },
+   {
+    "source_id": "polycarp",
+    "relation": "states",
+    "reference": "Polycarp, Philippians 9",
+    "url": "https://www.newadvent.org/fathers/0136.htm",
+    "publisher": "New Advent",
+    "quote": "was raised again by God from the dead"
+   }
+  ],
+  "note": "Paul says that most of the 500 people who saw Jesus were still alive when he wrote.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Paul writes about more than five hundred people.",
+    "url": "https://www.biblegateway.com/passage/?version=WEB&search=1+Corinthians+15%3A6",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "resurrection"
+ },
+ {
+  "id": "worship",
+  "statement": "Early Christians gave Jesus honor as divine.",
+  "group": "after",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "philippians",
+    "relation": "states",
+    "reference": "Philippians 2:6-8",
+    "url": "https://www.biblegateway.com/passage/?search=Philippians+2%3A6-8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "existing in the form of God"
+   },
+   {
+    "source_id": "1-corinthians",
+    "relation": "states",
+    "reference": "1 Corinthians 8:6",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+8%3A6&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "and one Lord, Jesus Christ, through whom are all things, and we live through him"
+   },
+   {
+    "source_id": "pliny-trajan",
+    "relation": "states",
+    "reference": "Letters 10.96",
+    "url": "https://www.gutenberg.org/files/2811/2811-h/2811-h.htm",
+    "publisher": "Project Gutenberg",
+    "quote": "addressed a form of prayer to Christ, as to a divinity"
+   },
+   {
+    "source_id": "lucian-peregrinus",
+    "relation": "states",
+    "reference": "Peregrinus 13",
+    "url": "https://www.earlychristianwritings.com/text/peregrinus.html",
+    "publisher": "Early Christian Writings",
+    "quote": "worshipping that crucified sophist himself"
+   },
+   {
+    "source_id": "megiddo-mosaic",
+    "relation": "states",
+    "reference": "Mosaic text",
+    "url": "https://www.christianitytoday.com/2025/01/megiddo-mosaic-church-floor-archaeology-god-jesus-christ-bible-museum/",
+    "publisher": "Christianity Today",
+    "quote": "has offered the table to God Jesus Christ"
+   },
+   {
+    "source_id": "alexamenos-graffito",
+    "relation": "implies",
+    "reference": "Drawing in Rome",
+    "url": "https://haaimagehosting.omeka.fas.harvard.edu/items/show/1296",
+    "publisher": "Harvard University"
+   }
+  ],
+  "note": "Paul wrote Philippians in about 50 to 60 CE, so this belief was in writing about 20 to 30 years after the crucifixion. This number is our calculation.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Paul wrote Philippians in about 50 to 60 CE, so this belief was in writing about 20 to 30 years after the crucifixion. This number is our calculation.",
+    "url": "https://www.earlychristianwritings.com/philippians.html",
+    "publisher": "Early Christian Writings"
+   }
+  ],
+  "event": "resurrection"
+ },
+ {
+  "id": "james-death",
+  "statement": "James, the brother of Jesus, was killed in Jerusalem in the 60s.",
+  "group": "after",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "josephus-james",
+    "relation": "states",
+    "reference": "Antiquities 20.200",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
+    "publisher": "Wikisource",
+    "quote": "the brother of Jesus, who was called Christ, whose name was James"
+   },
+   {
+    "source_id": "hegesippus",
+    "relation": "states",
+    "reference": "Church History 2.23",
+    "url": "https://www.newadvent.org/fathers/250102.htm",
+    "publisher": "New Advent",
+    "quote": "took the club with which he beat out clothes and struck the just man on the head"
+   }
+  ],
+  "note": "Josephus gives a date of 62 CE. Hegesippus puts the death nearer to 69 CE and tells a different story.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Josephus gives a date of 62 CE. Hegesippus puts the death nearer to 69 CE and tells a different story.",
+    "url": "https://en.wikipedia.org/wiki/James,_brother_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": "resurrection"
+ },
+ {
+  "id": "rome-64",
+  "statement": "There were Christians in Rome by 64 CE, and Nero punished them.",
+  "group": "after",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "tacitus-annals",
+    "relation": "states",
+    "reference": "Annals 15.44",
+    "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
+    "publisher": "Wikisource",
+    "quote": "Christus, from whom the name had its origin, suffered the extreme penalty during the reign of Tiberius at the hands of one of our procurators, Pontius Pilatus"
+   },
+   {
+    "source_id": "suetonius-nero",
+    "relation": "states",
+    "reference": "Nero 16.2",
+    "url": "https://www.gutenberg.org/files/6400/6400-h/6400-h.htm",
+    "publisher": "Project Gutenberg",
+    "quote": "He likewise inflicted punishments on the Christians"
+   },
+   {
+    "source_id": "romans",
+    "relation": "states",
+    "reference": "Romans 1:7",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+1%3A7&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "to all who are in Rome"
+   }
+  ],
+  "note": "The great fire began on 18-19 July 64 CE.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "The great fire began on 18-19 July 64 CE.",
+    "url": "https://en.wikipedia.org/wiki/Great_Fire_of_Rome",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": "resurrection"
+ },
+ {
+  "id": "mother-mary",
+  "statement": "The mother of Jesus was named Mary, and he was born as a Jew.",
+  "group": "life",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 6:3",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+6%3A3&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "the son of Mary"
+   },
+   {
+    "source_id": "matthew",
+    "relation": "states",
+    "reference": "Matthew 1:16",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+1%3A16&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "the husband of Mary, from whom was born Jesus"
+   },
+   {
+    "source_id": "galatians",
+    "relation": "states",
+    "reference": "Galatians 4:4",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+4%3A4&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "born to a woman, born under the law"
+   },
+   {
+    "source_id": "ignatius-trallians",
+    "relation": "states",
+    "reference": "Trallians 9",
+    "url": "https://www.newadvent.org/fathers/0106.htm",
+    "publisher": "New Advent",
+    "quote": "and was also of Mary"
+   },
+   {
+    "source_id": "romans",
+    "relation": "implies",
+    "reference": "Romans 15:8",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+15%3A8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "a servant of the circumcision"
+   }
+  ],
+  "note": "Paul does not name Mary. He says that Jesus was \"born to a woman, born under the law\". This is the oldest text about his birth that we have in this set.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Paul does not name Mary. He says that Jesus was \"born to a woman, born under the law\". This is the oldest text about his birth that we have in this set.",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+4%3A4&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "birth"
+ },
+ {
+  "id": "birth-story-critic",
+  "statement": "A critic of Christianity also accepted that Jesus was born as a man, in a Jewish village.",
+  "group": "life",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "celsus",
+    "relation": "states",
+    "reference": "Against Celsus 1.28",
+    "url": "https://www.newadvent.org/fathers/04161.htm",
+    "publisher": "New Advent",
+    "quote": "born in a certain Jewish village, of a poor woman of the country"
+   }
+  ],
+  "note": "Celsus attacked the virgin birth, but he did not say that Jesus was invented. He wrote about 170 to 180 years after the birth, so he is not an independent witness to it.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Celsus attacked the virgin birth, but he did not say that Jesus was invented. He wrote about 170 to 180 years after the birth, so he is not an independent witness to it.",
+    "url": "https://www.earlychristianwritings.com/celsus.html",
+    "publisher": "Early Christian Writings"
+   }
+  ],
+  "event": "birth"
+ },
+ {
+  "id": "john-real",
+  "statement": "John the Baptist was a real preacher who baptized people.",
+  "group": "life",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "josephus-john-baptist",
+    "relation": "states",
+    "reference": "Antiquities 18.116-119",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource",
+    "quote": "John, that was called the Baptist: for Herod slew him, who was a good man"
+   },
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 1:4",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A4&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "John came baptizing in the wilderness"
+   },
+   {
+    "source_id": "acts",
+    "relation": "states",
+    "reference": "Acts 10:37-41",
+    "url": "https://www.biblegateway.com/passage/?search=Acts+10%3A37-41&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "after the baptism which John preached"
+   }
+  ],
+  "note": "Josephus writes about John and does not join him to Jesus. This makes a Christian addition unlikely.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Josephus writes about John and does not join him to Jesus. This makes a Christian addition unlikely.",
+    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": "baptism"
+ },
+ {
+  "id": "john-killed",
+  "statement": "Herod Antipas had John the Baptist killed.",
+  "group": "life",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "josephus-john-baptist",
+    "relation": "states",
+    "reference": "Antiquities 18.116-119",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource",
+    "quote": "for Herod slew him, who was a good man"
+   },
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 6:17-18",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+6%3A17-18&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "For Herod himself had sent out and arrested John and bound him in prison"
+   }
+  ],
+  "note": "Josephus and Mark give different reasons. Mark says that John spoke against the marriage of Herod. Josephus says that Herod feared a revolt.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Josephus and Mark give different reasons. Mark says that John spoke against the marriage of Herod. Josephus says that Herod feared a revolt.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   }
+  ],
+  "event": "baptism"
+ },
+ {
+  "id": "ministry-start",
+  "statement": "Jesus started to teach in about 27 to 29 CE.",
+  "group": "life",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "luke",
+    "relation": "implies",
+    "reference": "Luke 3:1-3",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+3%3A1-3&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "in the fifteenth year of the reign of Tiberius Caesar"
+   },
+   {
+    "source_id": "luke",
+    "relation": "implies",
+    "reference": "Luke 3:23",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+3%3A23&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "was about thirty years old"
+   },
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 1:14-17",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A14-17&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "Jesus came into Galilee"
+   }
+  ],
+  "note": "Luke puts the start in the fifteenth year of Tiberius. This gives about 27 to 29 CE.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Most scholars use Luke 3:1, the fifteenth year of Tiberius, to get about 27 to 29 CE.",
+    "url": "https://en.wikipedia.org/wiki/Chronology_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": "baptism"
+ }
+]

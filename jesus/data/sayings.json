@@ -1,0 +1,380 @@
+[
+ {
+  "id": "q-kingdom",
+  "quote": "The time is fulfilled, and God’s Kingdom is at hand! Repent, and believe in the Good News.",
+  "reference": "Mark 1:14-17",
+  "speaker": "Jesus",
+  "source_id": "mark",
+  "theme": "Kingdom",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A14-17&version=WEB",
+  "footnotes": [
+   {
+    "field": "quote",
+    "text": "Mark 1:14-17. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A14-17&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "q-poor",
+  "quote": "Blessed are the poor in spirit, for theirs is the Kingdom of Heaven.",
+  "reference": "Matthew 5:3-10",
+  "speaker": "Jesus",
+  "source_id": "matthew",
+  "theme": "Blessings",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "url": "https://www.biblegateway.com/passage/?search=Matthew+5%3A3-10&version=WEB",
+  "footnotes": [
+   {
+    "field": "quote",
+    "text": "Matthew 5:3-10. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+5%3A3-10&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "q-peace",
+  "quote": "Blessed are the peacemakers, for they shall be called children of God.",
+  "reference": "Matthew 5:3-10",
+  "speaker": "Jesus",
+  "source_id": "matthew",
+  "theme": "Blessings",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "url": "https://www.biblegateway.com/passage/?search=Matthew+5%3A3-10&version=WEB",
+  "footnotes": [
+   {
+    "field": "quote",
+    "text": "Matthew 5:3-10. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+5%3A3-10&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "q-enemies",
+  "quote": "love your enemies, bless those who curse you, do good to those who hate you, and pray for those who mistreat you and persecute you",
+  "reference": "Matthew 5:44",
+  "speaker": "Jesus",
+  "source_id": "matthew",
+  "theme": "Love",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "url": "https://www.biblegateway.com/passage/?search=Matthew+5%3A44&version=WEB",
+  "footnotes": [
+   {
+    "field": "quote",
+    "text": "Matthew 5:44. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+5%3A44&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "q-seek",
+  "quote": "But seek first God’s Kingdom and his righteousness; and all these things will be given to you as well.",
+  "reference": "Matthew 6:33",
+  "speaker": "Jesus",
+  "source_id": "matthew",
+  "theme": "Kingdom",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "url": "https://www.biblegateway.com/passage/?search=Matthew+6%3A33&version=WEB",
+  "footnotes": [
+   {
+    "field": "quote",
+    "text": "Matthew 6:33. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+6%3A33&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "q-golden",
+  "quote": "whatever you desire for men to do to you, you shall also do to them",
+  "reference": "Matthew 7:12",
+  "speaker": "Jesus",
+  "source_id": "matthew",
+  "theme": "Love",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "url": "https://www.biblegateway.com/passage/?search=Matthew+7%3A12&version=WEB",
+  "footnotes": [
+   {
+    "field": "quote",
+    "text": "Matthew 7:12. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+7%3A12&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "q-rest",
+  "quote": "Come to me, all you who labor and are heavily burdened, and I will give you rest.",
+  "reference": "Matthew 11:28",
+  "speaker": "Jesus",
+  "source_id": "matthew",
+  "theme": "Invitation",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "url": "https://www.biblegateway.com/passage/?search=Matthew+11%3A28&version=WEB",
+  "footnotes": [
+   {
+    "field": "quote",
+    "text": "Matthew 11:28. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+11%3A28&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "q-who",
+  "quote": "But who do you say that I am?",
+  "reference": "Mark 8:29",
+  "speaker": "Jesus",
+  "source_id": "mark",
+  "theme": "Identity",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "url": "https://www.biblegateway.com/passage/?search=Mark+8%3A29&version=WEB",
+  "footnotes": [
+   {
+    "field": "quote",
+    "text": "Mark 8:29. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+8%3A29&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "q-first",
+  "quote": "If any man wants to be first, he shall be last of all, and servant of all.",
+  "reference": "Mark 9:35",
+  "speaker": "Jesus",
+  "source_id": "mark",
+  "theme": "Service",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "url": "https://www.biblegateway.com/passage/?search=Mark+9%3A35&version=WEB",
+  "footnotes": [
+   {
+    "field": "quote",
+    "text": "Mark 9:35. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+9%3A35&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "q-ransom",
+  "quote": "For the Son of Man also came not to be served but to serve, and to give his life as a ransom for many.",
+  "reference": "Mark 10:45",
+  "speaker": "Jesus",
+  "source_id": "mark",
+  "theme": "Service",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "url": "https://www.biblegateway.com/passage/?search=Mark+10%3A45&version=WEB",
+  "footnotes": [
+   {
+    "field": "quote",
+    "text": "Mark 10:45. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+10%3A45&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "q-caesar",
+  "quote": "Render to Caesar the things that are Caesar’s, and to God the things that are God’s.",
+  "reference": "Mark 12:17",
+  "speaker": "Jesus",
+  "source_id": "mark",
+  "theme": "Power",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "url": "https://www.biblegateway.com/passage/?search=Mark+12%3A17&version=WEB",
+  "footnotes": [
+   {
+    "field": "quote",
+    "text": "Mark 12:17. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+12%3A17&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "q-neighbor",
+  "quote": "You shall love your neighbor as yourself.",
+  "reference": "Mark 12:29-31",
+  "speaker": "Jesus",
+  "source_id": "mark",
+  "theme": "Love",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "url": "https://www.biblegateway.com/passage/?search=Mark+12%3A29-31&version=WEB",
+  "footnotes": [
+   {
+    "field": "quote",
+    "text": "Mark 12:29-31. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+12%3A29-31&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "q-stones",
+  "quote": "There will not be left here one stone on another, which will not be thrown down.",
+  "reference": "Mark 13:2",
+  "speaker": "Jesus",
+  "source_id": "mark",
+  "theme": "Temple",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "url": "https://www.biblegateway.com/passage/?search=Mark+13%3A2&version=WEB",
+  "footnotes": [
+   {
+    "field": "quote",
+    "text": "Mark 13:2. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+13%3A2&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "crucifixion"
+ },
+ {
+  "id": "q-bread",
+  "quote": "This is my blood of the new covenant, which is poured out for many.",
+  "reference": "Mark 14:22-25",
+  "speaker": "Jesus",
+  "source_id": "mark",
+  "theme": "Last supper",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A22-25&version=WEB",
+  "footnotes": [
+   {
+    "field": "quote",
+    "text": "Mark 14:22-25. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A22-25&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "crucifixion"
+ },
+ {
+  "id": "q-likewise",
+  "quote": "Go and do likewise.",
+  "reference": "Luke 10:36-37",
+  "speaker": "Jesus",
+  "source_id": "luke",
+  "theme": "Love",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "url": "https://www.biblegateway.com/passage/?search=Luke+10%3A36-37&version=WEB",
+  "footnotes": [
+   {
+    "field": "quote",
+    "text": "Luke 10:36-37. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+10%3A36-37&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "q-lost",
+  "quote": "For the Son of Man came to seek and to save that which was lost.",
+  "reference": "Luke 19:10",
+  "speaker": "Jesus",
+  "source_id": "luke",
+  "theme": "Mission",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "url": "https://www.biblegateway.com/passage/?search=Luke+19%3A10&version=WEB",
+  "footnotes": [
+   {
+    "field": "quote",
+    "text": "Luke 19:10. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+19%3A10&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "q-light",
+  "quote": "I am the light of the world.",
+  "reference": "John 8:12",
+  "speaker": "Jesus",
+  "source_id": "john",
+  "theme": "Identity",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "url": "https://www.biblegateway.com/passage/?search=John+8%3A12&version=WEB",
+  "footnotes": [
+   {
+    "field": "quote",
+    "text": "John 8:12. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=John+8%3A12&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "q-newcommand",
+  "quote": "A new commandment I give to you, that you love one another.",
+  "reference": "John 13:34",
+  "speaker": "Jesus",
+  "source_id": "john",
+  "theme": "Love",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "url": "https://www.biblegateway.com/passage/?search=John+13%3A34&version=WEB",
+  "footnotes": [
+   {
+    "field": "quote",
+    "text": "John 13:34. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=John+13%3A34&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "event": "crucifixion"
+ }
+]

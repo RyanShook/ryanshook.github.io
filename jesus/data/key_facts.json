@@ -1,0 +1,74 @@
+[
+ {
+  "id": "no-originals",
+  "text": "No original text by an apostle or a person who knew one survives. We have copies only.",
+  "footnotes": [
+   {
+    "field": "text",
+    "text": "The New Testament originals are lost.",
+    "url": "https://www.blueletterbible.org/Comm/stewart_don/faq/words-bible/question15-different-sources-establish-text-of-new-testament.cfm",
+    "publisher": "Blue Letter Bible (Don Stewart)"
+   },
+   {
+    "field": "text",
+    "text": "A university thesis says the same.",
+    "url": "https://digitalcommons.georgefox.edu/wes_theses/271",
+    "publisher": "George Fox University (Henry Karg, 1955)"
+   }
+  ]
+ },
+ {
+  "id": "no-lifetime",
+  "text": "No text about Jesus from his own lifetime survives, Christian or not.",
+  "footnotes": [
+   {
+    "field": "text",
+    "text": "Don Stewart, a Christian writer, says that no non-Christian of that time mentions him.",
+    "url": "https://www.blueletterbible.org/faq/don_stewart/don_stewart_186.cfm",
+    "publisher": "Blue Letter Bible (Don Stewart, a Christian writer)"
+   },
+   {
+    "field": "text",
+    "text": "The first Christian texts about him are the letters of Paul.",
+    "url": "https://www.theguardian.com/world/2017/apr/14/what-is-the-historical-evidence-that-jesus-christ-lived-and-died",
+    "publisher": "The Guardian (Simon Gathercole, Cambridge)"
+   }
+  ]
+ },
+ {
+  "id": "paul-met",
+  "text": "Paul is our closest writer. He says that he met Peter and James, the brother of Jesus.",
+  "footnotes": [
+   {
+    "field": "text",
+    "text": "Paul writes this in Galatians.",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ]
+ },
+ {
+  "id": "first-outside",
+  "text": "The first writer outside the church to mention Jesus is Josephus, in about 93 CE.",
+  "footnotes": [
+   {
+    "field": "text",
+    "text": "Simon Gathercole says this.",
+    "url": "https://www.theguardian.com/world/2017/apr/14/what-is-the-historical-evidence-that-jesus-christ-lived-and-died",
+    "publisher": "The Guardian (Simon Gathercole, Cambridge)"
+   }
+  ]
+ },
+ {
+  "id": "no-doubt-then",
+  "text": "No ancient writer that we know of said that Jesus did not live.",
+  "footnotes": [
+   {
+    "field": "text",
+    "text": "Simon Gathercole says this.",
+    "url": "https://www.theguardian.com/world/2017/apr/14/what-is-the-historical-evidence-that-jesus-christ-lived-and-died",
+    "publisher": "The Guardian (Simon Gathercole, Cambridge)"
+   }
+  ]
+ }
+]

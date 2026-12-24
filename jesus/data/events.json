@@ -1,0 +1,975 @@
+[
+ {
+  "id": "herod-dies",
+  "title": "Herod the Great dies",
+  "group": "context",
+  "date_start": -4,
+  "date_end": -1,
+  "date_label": "4 BCE",
+  "basis": "Most writers give 4 BCE (Schürer). Andrew Steinmann argues for 1 BCE.",
+  "url": "https://en.wikipedia.org/wiki/Herod_the_Great",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "matthew"
+  ],
+  "disputed": true,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Most writers give 4 BCE (Schürer). Andrew Steinmann argues for 1 BCE.",
+    "url": "https://en.wikipedia.org/wiki/Herod_the_Great",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": "birth"
+ },
+ {
+  "id": "birth",
+  "title": "Jesus is born",
+  "group": "life",
+  "date_start": -6,
+  "date_end": -4,
+  "date_label": "c. 6-4 BCE",
+  "basis": "Most scholars prefer 6 to 4 BCE, because Matthew puts the birth before the death of Herod.",
+  "url": "https://en.wikipedia.org/wiki/Chronology_of_Jesus",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "matthew",
+   "luke"
+  ],
+  "disputed": true,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Most scholars prefer 6 to 4 BCE, because Matthew puts the birth before the death of Herod.",
+    "url": "https://en.wikipedia.org/wiki/Chronology_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": "birth"
+ },
+ {
+  "id": "census",
+  "title": "Census of Quirinius",
+  "group": "context",
+  "date_start": 6,
+  "date_end": 6,
+  "date_label": "6 CE",
+  "basis": "Quirinius counted the people of Judaea in 6 CE. Luke links a census of Quirinius to the birth.",
+  "url": "https://en.wikipedia.org/wiki/Census_of_Quirinius",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "luke"
+  ],
+  "disputed": true,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Quirinius counted the people of Judaea in 6 CE. Luke links a census of Quirinius to the birth.",
+    "url": "https://en.wikipedia.org/wiki/Census_of_Quirinius",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "Most critical scholars think that Luke is in error. Some defend him.",
+    "url": "https://en.wikipedia.org/wiki/Census_of_Quirinius",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": "birth"
+ },
+ {
+  "id": "tiberius",
+  "title": "Tiberius becomes emperor",
+  "group": "context",
+  "date_start": 14,
+  "date_end": 14,
+  "date_label": "14 CE",
+  "basis": "Tiberius was emperor from 14 to 37 CE.",
+  "url": "https://en.wikipedia.org/wiki/Tiberius",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "luke",
+   "tacitus-annals"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Tiberius was emperor from 14 to 37 CE.",
+    "url": "https://en.wikipedia.org/wiki/Tiberius",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": "baptism"
+ },
+ {
+  "id": "caiaphas",
+  "title": "Caiaphas is high priest",
+  "group": "context",
+  "date_start": 18,
+  "date_end": 37,
+  "date_label": "18-37 CE",
+  "basis": "He was high priest from 18 to 37 CE.",
+  "url": "https://www.livius.org/articles/person/caiaphas/",
+  "publisher": "Livius",
+  "source_ids": [
+   "caiaphas-ossuary",
+   "john"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "He was high priest from 18 to 37 CE.",
+    "url": "https://www.livius.org/articles/person/caiaphas/",
+    "publisher": "Livius"
+   }
+  ],
+  "event": "crucifixion"
+ },
+ {
+  "id": "pilate",
+  "title": "Pontius Pilate governs Judaea",
+  "group": "context",
+  "date_start": 26,
+  "date_end": 36,
+  "date_label": "26-36 CE",
+  "basis": "Pilate was prefect from 26 to 36 CE.",
+  "url": "https://www.livius.org/articles/person/pontius-pilate/",
+  "publisher": "Livius",
+  "source_ids": [
+   "pilate-stone",
+   "philo-pilate"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Pilate was prefect from 26 to 36 CE.",
+    "url": "https://www.livius.org/articles/person/pontius-pilate/",
+    "publisher": "Livius"
+   }
+  ],
+  "event": "crucifixion",
+  "short_title": "Pilate governs Judaea"
+ },
+ {
+  "id": "ministry",
+  "title": "Jesus is baptized and starts to teach",
+  "group": "life",
+  "date_start": 27,
+  "date_end": 29,
+  "date_label": "c. 27-29 CE",
+  "basis": "Most scholars use Luke 3:1, the fifteenth year of Tiberius, to get about 27 to 29 CE.",
+  "url": "https://en.wikipedia.org/wiki/Chronology_of_Jesus",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "luke",
+   "mark"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Most scholars use Luke 3:1, the fifteenth year of Tiberius, to get about 27 to 29 CE.",
+    "url": "https://en.wikipedia.org/wiki/Chronology_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": "baptism",
+  "short_title": "Baptism and teaching"
+ },
+ {
+  "id": "crucifixion-30",
+  "title": "Crucifixion: first possible date",
+  "group": "life",
+  "date_start": 30,
+  "date_end": 30,
+  "date_label": "7 April 30",
+  "basis": "This is the date that most people prefer.",
+  "url": "https://en.wikipedia.org/wiki/Crucifixion_of_Jesus",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "mark",
+   "john",
+   "tacitus-annals"
+  ],
+  "disputed": true,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Rainer Riesner says that most scholars prefer this date.",
+    "url": "https://en.wikipedia.org/wiki/Crucifixion_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": "crucifixion",
+  "short_title": "Crucifixion: 30 CE"
+ },
+ {
+  "id": "crucifixion-33",
+  "title": "Crucifixion: second possible date",
+  "group": "life",
+  "date_start": 33,
+  "date_end": 33,
+  "date_label": "3 April 33",
+  "basis": "Humphreys and Waddington argue for this date from astronomy.",
+  "url": "https://link.springer.com/article/10.1038/306743a0",
+  "publisher": "Nature",
+  "source_ids": [
+   "humphreys-waddington",
+   "luke"
+  ],
+  "disputed": true,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Humphreys and Waddington argue for this date from astronomy.",
+    "url": "https://link.springer.com/article/10.1038/306743a0",
+    "publisher": "Nature"
+   }
+  ],
+  "event": "crucifixion",
+  "short_title": "Crucifixion: 33 CE"
+ },
+ {
+  "id": "paul-peter",
+  "title": "Paul meets Peter and James",
+  "group": "context",
+  "date_start": 34,
+  "date_end": 40,
+  "date_label": "mid 30s CE",
+  "basis": "Paul knew Peter, John and James from the middle of the 30s. The end of the range is our estimate.",
+  "url": "https://en.wikipedia.org/wiki/Paul_the_Apostle",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "galatians"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Paul knew Peter, John and James from the middle of the 30s. The end of the range is our estimate.",
+    "url": "https://en.wikipedia.org/wiki/Paul_the_Apostle",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": "resurrection",
+  "short_title": "Paul meets Peter"
+ },
+ {
+  "id": "gallio",
+  "title": "Gallio is governor of Achaia",
+  "group": "context",
+  "date_start": 51,
+  "date_end": 52,
+  "date_label": "c. 51-52 CE",
+  "basis": "An inscription from Delphi, dated to 52 CE, names Gallio. Acts 18:12 says that Paul stood before him. The start year is our estimate.",
+  "url": "https://en.wikipedia.org/wiki/Delphi_Inscription",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "acts"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "An inscription from Delphi, dated to 52 CE, names Gallio. Acts 18:12 says that Paul stood before him. The start year is our estimate.",
+    "url": "https://en.wikipedia.org/wiki/Delphi_Inscription",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": null,
+  "short_title": "Gallio in Achaia"
+ },
+ {
+  "id": "james-killed",
+  "title": "James, the brother of Jesus, is killed",
+  "group": "context",
+  "date_start": 62,
+  "date_end": 69,
+  "date_label": "62 or 69 CE",
+  "basis": "Josephus points to 62 CE. Hegesippus points to 69 CE.",
+  "url": "https://en.wikipedia.org/wiki/James,_brother_of_Jesus",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "josephus-james",
+   "hegesippus"
+  ],
+  "disputed": true,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Josephus points to 62 CE. Hegesippus points to 69 CE.",
+    "url": "https://en.wikipedia.org/wiki/James,_brother_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": "resurrection",
+  "short_title": "James is killed"
+ },
+ {
+  "id": "rome-fire",
+  "title": "Great Fire of Rome",
+  "group": "context",
+  "date_start": 64,
+  "date_end": 64,
+  "date_label": "July 64 CE",
+  "basis": "The fire began on 18-19 July 64 CE. Nero then punished Christians.",
+  "url": "https://en.wikipedia.org/wiki/Great_Fire_of_Rome",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "tacitus-annals",
+   "suetonius-nero"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "The fire began on 18-19 July 64 CE. Nero then punished Christians.",
+    "url": "https://en.wikipedia.org/wiki/Great_Fire_of_Rome",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": "resurrection"
+ },
+ {
+  "id": "jerusalem-falls",
+  "title": "Rome takes Jerusalem and burns the Temple",
+  "group": "context",
+  "date_start": 70,
+  "date_end": 70,
+  "date_label": "70 CE",
+  "basis": "The siege was from April to September 70 CE.",
+  "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE)",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "mark"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "The siege was from April to September 70 CE.",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE)",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": null,
+  "short_title": "Jerusalem falls"
+ },
+ {
+  "id": "w-1-thessalonians",
+  "title": "Paul writes 1 Thessalonians",
+  "group": "writing",
+  "date_start": 50,
+  "date_end": 60,
+  "date_label": "c. 50-60 CE",
+  "basis": "Estimated at 50 to 60 CE. The usual date is about 50 or 51.",
+  "url": "https://www.earlychristianwritings.com/1thessalonians.html",
+  "publisher": "Early Christian Writings",
+  "source_ids": [
+   "1-thessalonians"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 50 to 60 CE. The usual date is about 50 or 51.",
+    "url": "https://www.earlychristianwritings.com/1thessalonians.html",
+    "publisher": "Early Christian Writings"
+   }
+  ],
+  "event": null,
+  "short_title": "1 Thessalonians"
+ },
+ {
+  "id": "w-1-corinthians",
+  "title": "Paul writes 1 Corinthians",
+  "group": "writing",
+  "date_start": 50,
+  "date_end": 60,
+  "date_label": "c. 50-60 CE",
+  "basis": "Estimated at 50 to 60 CE.",
+  "url": "https://www.earlychristianwritings.com/1corinthians.html",
+  "publisher": "Early Christian Writings",
+  "source_ids": [
+   "1-corinthians"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 50 to 60 CE.",
+    "url": "https://www.earlychristianwritings.com/1corinthians.html",
+    "publisher": "Early Christian Writings"
+   }
+  ],
+  "event": null,
+  "short_title": "1 Corinthians"
+ },
+ {
+  "id": "w-mark",
+  "title": "Gospel of Mark is written",
+  "group": "writing",
+  "date_start": 65,
+  "date_end": 80,
+  "date_label": "c. 65-80 CE",
+  "basis": "Estimated at 65 to 80 CE. Many scholars place it near the year 70.",
+  "url": "https://www.earlychristianwritings.com/mark.html",
+  "publisher": "Early Christian Writings",
+  "source_ids": [
+   "mark"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 65 to 80 CE. Many scholars place it near the year 70.",
+    "url": "https://www.earlychristianwritings.com/mark.html",
+    "publisher": "Early Christian Writings"
+   }
+  ],
+  "event": null,
+  "short_title": "Gospel of Mark"
+ },
+ {
+  "id": "w-matthew",
+  "title": "Gospel of Matthew is written",
+  "group": "writing",
+  "date_start": 80,
+  "date_end": 100,
+  "date_label": "c. 80-100 CE",
+  "basis": "Estimated at 80 to 100 CE. Some prefer an earlier date.",
+  "url": "https://www.earlychristianwritings.com/matthew.html",
+  "publisher": "Early Christian Writings",
+  "source_ids": [
+   "matthew"
+  ],
+  "disputed": true,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 80 to 100 CE. N. T. Wright and John Wenham argue for an earlier date.",
+    "url": "https://www.earlychristianwritings.com/matthew.html",
+    "publisher": "Early Christian Writings"
+   }
+  ],
+  "event": null,
+  "short_title": "Gospel of Matthew"
+ },
+ {
+  "id": "w-luke",
+  "title": "Gospel of Luke is written",
+  "group": "writing",
+  "date_start": 80,
+  "date_end": 130,
+  "date_label": "c. 80-130 CE",
+  "basis": "Estimated at 80 to 130 CE. Many scholars prefer 80 to 90.",
+  "url": "https://www.earlychristianwritings.com/luke.html",
+  "publisher": "Early Christian Writings",
+  "source_ids": [
+   "luke"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 80 to 130 CE. Many scholars prefer 80 to 90.",
+    "url": "https://www.earlychristianwritings.com/luke.html",
+    "publisher": "Early Christian Writings"
+   }
+  ],
+  "event": null,
+  "short_title": "Gospel of Luke"
+ },
+ {
+  "id": "w-john",
+  "title": "Gospel of John is written",
+  "group": "writing",
+  "date_start": 90,
+  "date_end": 120,
+  "date_label": "c. 90-120 CE",
+  "basis": "Estimated at 90 to 120 CE. Most scholars say 90 to 100.",
+  "url": "https://www.earlychristianwritings.com/john.html",
+  "publisher": "Early Christian Writings",
+  "source_ids": [
+   "john"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 90 to 120 CE. Most scholars say 90 to 100.",
+    "url": "https://www.earlychristianwritings.com/john.html",
+    "publisher": "Early Christian Writings"
+   }
+  ],
+  "event": null,
+  "short_title": "Gospel of John"
+ },
+ {
+  "id": "w-josephus-james",
+  "title": "Josephus finishes the Antiquities",
+  "group": "writing",
+  "date_start": 93,
+  "date_end": 94,
+  "date_label": "93-94 CE",
+  "basis": "Finished about 93 or 94 CE.",
+  "url": "https://josephusandjesus.com",
+  "publisher": "T. C. Schmidt",
+  "source_ids": [
+   "josephus-james"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Finished about 93 or 94 CE.",
+    "url": "https://josephusandjesus.com",
+    "publisher": "T. C. Schmidt"
+   }
+  ],
+  "event": null,
+  "short_title": "Josephus, Antiquities"
+ },
+ {
+  "id": "w-pliny-trajan",
+  "title": "Pliny writes to Trajan",
+  "group": "writing",
+  "date_start": 111,
+  "date_end": 113,
+  "date_label": "111-113 CE",
+  "basis": "Pliny was governor from 111 to 113 CE.",
+  "url": "https://www.earlychristianwritings.com/text/pliny.html",
+  "publisher": "Early Christian Writings",
+  "source_ids": [
+   "pliny-trajan"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Pliny was governor from 111 to 113 CE.",
+    "url": "https://www.earlychristianwritings.com/text/pliny.html",
+    "publisher": "Early Christian Writings"
+   }
+  ],
+  "event": null
+ },
+ {
+  "id": "w-tacitus-annals",
+  "title": "Tacitus writes the Annals",
+  "group": "writing",
+  "date_start": 115,
+  "date_end": 117,
+  "date_label": "c. 115-117 CE",
+  "basis": "Written in about 115 to 117 CE.",
+  "url": "https://www.earlychristianwritings.com/tacitus.html",
+  "publisher": "Early Christian Writings",
+  "source_ids": [
+   "tacitus-annals"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Written in about 115 to 117 CE.",
+    "url": "https://www.earlychristianwritings.com/tacitus.html",
+    "publisher": "Early Christian Writings"
+   }
+  ],
+  "event": null,
+  "short_title": "Tacitus, Annals"
+ },
+ {
+  "id": "w-codex-sinaiticus",
+  "title": "Codex Sinaiticus is copied",
+  "group": "writing",
+  "date_start": 300,
+  "date_end": 399,
+  "date_label": "300s CE",
+  "basis": "Fourth century CE.",
+  "url": "https://manuscripts.csntm.org/manuscript/Group/GA_01",
+  "publisher": "Center for the Study of New Testament Manuscripts",
+  "source_ids": [
+   "codex-sinaiticus"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Fourth century CE.",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_01",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   }
+  ],
+  "event": null,
+  "short_title": "Codex Sinaiticus"
+ },
+ {
+  "id": "f-sinaiticus",
+  "title": "Codex Sinaiticus found",
+  "group": "discovery",
+  "date_start": 1844,
+  "date_end": 1844,
+  "date_label": "1844",
+  "basis": "Constantin von Tischendorf found it at Sinai in 1844.",
+  "url": "https://en.wikipedia.org/wiki/Codex_Sinaiticus",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "codex-sinaiticus"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Constantin von Tischendorf found it at Sinai in 1844.",
+    "url": "https://en.wikipedia.org/wiki/Codex_Sinaiticus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": null
+ },
+ {
+  "id": "f-peter",
+  "title": "Gospel of Peter found",
+  "group": "discovery",
+  "date_start": 1886,
+  "date_end": 1886,
+  "date_label": "1886",
+  "basis": "Urbain Bouriant found it at Akhmim in 1886.",
+  "url": "https://en.wikipedia.org/wiki/Gospel_of_Peter",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "gospel-of-peter"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Urbain Bouriant found it at Akhmim in 1886.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Peter",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": null
+ },
+ {
+  "id": "f-oxyrhynchus",
+  "title": "First Oxyrhynchus gospel page found",
+  "group": "discovery",
+  "date_start": 1897,
+  "date_end": 1897,
+  "date_label": "1897",
+  "basis": "Grenfell and Hunt found it on 12 January 1897.",
+  "url": "https://en.wikipedia.org/wiki/Papyrus_Oxyrhynchus_1",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "gospel-of-thomas"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Grenfell and Hunt found it on 12 January 1897.",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_Oxyrhynchus_1",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": null,
+  "short_title": "Oxyrhynchus page found"
+ },
+ {
+  "id": "f-egerton",
+  "title": "Egerton Gospel bought by the British Museum",
+  "group": "discovery",
+  "date_start": 1934,
+  "date_end": 1934,
+  "date_label": "1934",
+  "basis": "The museum bought it in 1934 and published it in 1935.",
+  "url": "https://en.wikipedia.org/wiki/Egerton_Gospel",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "egerton-gospel"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "The museum bought it in 1934 and published it in 1935.",
+    "url": "https://en.wikipedia.org/wiki/Egerton_Gospel",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": null,
+  "short_title": "Egerton Gospel bought"
+ },
+ {
+  "id": "f-p52",
+  "title": "Papyrus 52 published",
+  "group": "discovery",
+  "date_start": 1935,
+  "date_end": 1935,
+  "date_label": "1935",
+  "basis": "C. H. Roberts published it in 1935.",
+  "url": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "papyrus-52"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "C. H. Roberts published it in 1935.",
+    "url": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": null
+ },
+ {
+  "id": "f-nag-hammadi",
+  "title": "Nag Hammadi books found",
+  "group": "discovery",
+  "date_start": 1945,
+  "date_end": 1945,
+  "date_label": "1945",
+  "basis": "A farmer found them near Nag Hammadi in late 1945.",
+  "url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "gospel-of-thomas"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "A farmer found them near Nag Hammadi in late 1945.",
+    "url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": null
+ },
+ {
+  "id": "f-pilate-stone",
+  "title": "Pilate Stone found",
+  "group": "discovery",
+  "date_start": 1961,
+  "date_end": 1961,
+  "date_label": "1961",
+  "basis": "It was found at Caesarea in 1961.",
+  "url": "https://en.wikipedia.org/wiki/Pilate_stone",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "pilate-stone"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "It was found at Caesarea in 1961.",
+    "url": "https://en.wikipedia.org/wiki/Pilate_stone",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": null
+ },
+ {
+  "id": "f-yehohanan",
+  "title": "Heel bone of a crucified man found",
+  "group": "discovery",
+  "date_start": 1968,
+  "date_end": 1968,
+  "date_label": "1968",
+  "basis": "Builders found the tomb in 1968.",
+  "url": "https://en.wikipedia.org/wiki/Jehohanan",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "yehohanan"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Builders found the tomb in 1968.",
+    "url": "https://en.wikipedia.org/wiki/Jehohanan",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": null,
+  "short_title": "Heel bone found"
+ },
+ {
+  "id": "f-boat",
+  "title": "Galilee boat found",
+  "group": "discovery",
+  "date_start": 1986,
+  "date_end": 1986,
+  "date_label": "1986",
+  "basis": "It was found in the Sea of Galilee in 1986.",
+  "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee_Boat",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "galilee-boat"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "It was found in the Sea of Galilee in 1986.",
+    "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee_Boat",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": null
+ },
+ {
+  "id": "f-shroud",
+  "title": "Shroud of Turin tested",
+  "group": "discovery",
+  "date_start": 1988,
+  "date_end": 1988,
+  "date_label": "1988",
+  "basis": "Three laboratories tested it in 1988.",
+  "url": "https://en.wikipedia.org/wiki/Shroud_of_Turin",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "shroud-of-turin"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Three laboratories tested it in 1988.",
+    "url": "https://en.wikipedia.org/wiki/Shroud_of_Turin",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": null
+ },
+ {
+  "id": "f-caiaphas",
+  "title": "Caiaphas bone box found",
+  "group": "discovery",
+  "date_start": 1990,
+  "date_end": 1990,
+  "date_label": "1990",
+  "basis": "It was found in Jerusalem in December 1990.",
+  "url": "https://en.wikipedia.org/wiki/Caiaphas_ossuary",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "caiaphas-ossuary"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "It was found in Jerusalem in December 1990.",
+    "url": "https://en.wikipedia.org/wiki/Caiaphas_ossuary",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": null
+ },
+ {
+  "id": "f-siloam",
+  "title": "Pool of Siloam found",
+  "group": "discovery",
+  "date_start": 2004,
+  "date_end": 2004,
+  "date_label": "2004",
+  "basis": "Workers found it in the autumn of 2004.",
+  "url": "https://en.wikipedia.org/wiki/Pool_of_Siloam",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "pool-of-siloam"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Workers found it in the autumn of 2004.",
+    "url": "https://en.wikipedia.org/wiki/Pool_of_Siloam",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": null
+ },
+ {
+  "id": "f-megiddo",
+  "title": "Megiddo church floor found",
+  "group": "discovery",
+  "date_start": 2005,
+  "date_end": 2005,
+  "date_label": "2005",
+  "basis": "Yotam Tepper found it in 2005.",
+  "url": "https://en.wikipedia.org/wiki/Megiddo_church_(Israel)",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "megiddo-mosaic"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Yotam Tepper found it in 2005.",
+    "url": "https://en.wikipedia.org/wiki/Megiddo_church_(Israel)",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": null,
+  "short_title": "Megiddo floor found"
+ },
+ {
+  "id": "f-nazareth",
+  "title": "House in Nazareth found",
+  "group": "discovery",
+  "date_start": 2009,
+  "date_end": 2009,
+  "date_label": "2009",
+  "basis": "It was reported on 21 December 2009.",
+  "url": "https://www.nbcnews.com/id/wbna34511072",
+  "publisher": "NBC News / Associated Press",
+  "source_ids": [
+   "nazareth-house"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "It was reported on 21 December 2009.",
+    "url": "https://www.nbcnews.com/id/wbna34511072",
+    "publisher": "NBC News / Associated Press"
+   }
+  ],
+  "event": null
+ },
+ {
+  "id": "f-magdala",
+  "title": "Magdala synagogue found",
+  "group": "discovery",
+  "date_start": 2009,
+  "date_end": 2009,
+  "date_label": "2009",
+  "basis": "It was found in 2009.",
+  "url": "https://en.wikipedia.org/wiki/Magdala",
+  "publisher": "Wikipedia",
+  "source_ids": [
+   "magdala-synagogue"
+  ],
+  "disputed": false,
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "It was found in 2009.",
+    "url": "https://en.wikipedia.org/wiki/Magdala",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "event": null
+ }
+]

@@ -1,0 +1,538 @@
+[
+ {
+  "id": "pilate",
+  "kind": "person",
+  "event": "crucifixion",
+  "bible": "Pilate ordered the crucifixion.",
+  "bible_ref": "Mark 15:15",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Mark+15%3A15&version=WEB",
+  "bible_quote": "Pilate, wishing to please the multitude",
+  "outside": "A stone from Caesarea, made in his time, has his name on it.",
+  "outside_source_id": "pilate-stone",
+  "outside_name": null,
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Pilate ordered the crucifixion.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A15&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "A stone from Caesarea, made in his time, has his name on it.",
+    "url": "https://artsandculture.google.com/asset/latin-dedicatory-inscription-mentioning-pontius-pilate-the-procurator-of-judea/SgGV0ad7K8m3BQ",
+    "publisher": "Israel Museum (Google Arts & Culture)"
+   },
+   {
+    "field": "note",
+    "text": "Josephus also names him.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   }
+  ],
+  "short_title": "Pilate governs Judaea"
+ },
+ {
+  "id": "caiaphas",
+  "kind": "person",
+  "event": "crucifixion",
+  "bible": "Caiaphas was the high priest at the trial.",
+  "bible_ref": "Matthew 26:57",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A57&version=WEB",
+  "bible_quote": "led him away to Caiaphas the high priest",
+  "outside": "Josephus names Joseph Caiaphas as high priest. A bone box with the same name was found in 1990.",
+  "outside_source_id": "caiaphas-ossuary",
+  "outside_name": null,
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Caiaphas was the high priest at the trial.",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+26%3A57&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Josephus names Joseph Caiaphas as high priest. A bone box with the same name was found in 1990.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "note",
+    "text": "The museum says that the box probably belonged to this man.",
+    "url": "https://artsandculture.google.com/asset/elaborate-ossuary-of-joseph-son-of-caiaphas/yAGAzBvDJz2-Kg",
+    "publisher": "Israel Museum (Google Arts & Culture)"
+   }
+  ]
+ },
+ {
+  "id": "james",
+  "kind": "person",
+  "event": "resurrection",
+  "bible": "James was the brother of Jesus.",
+  "bible_ref": "Galatians 1:18-19",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
+  "bible_quote": "James, the Lord’s brother",
+  "outside": "Josephus reports that a high priest had James killed, and calls him the brother of Jesus.",
+  "outside_source_id": "josephus-james",
+  "outside_name": null,
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "James was the brother of Jesus.",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Josephus reports that a high priest had James killed, and calls him the brother of Jesus.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
+    "publisher": "Wikisource"
+   }
+  ]
+ },
+ {
+  "id": "john-baptist",
+  "kind": "person",
+  "event": "baptism",
+  "bible": "John baptized people, and Herod arrested him.",
+  "bible_ref": "Mark 6:17-18",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Mark+6%3A17-18&version=WEB",
+  "bible_quote": "arrested John and bound him in prison",
+  "outside": "Josephus says that John baptized people and that Herod killed him.",
+  "outside_source_id": "josephus-john-baptist",
+  "outside_name": null,
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "John baptized people, and Herod arrested him.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+6%3A17-18&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Josephus says that John baptized people and that Herod killed him.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "note",
+    "text": "Josephus gives a different reason: Herod feared a revolt.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   }
+  ]
+ },
+ {
+  "id": "antipas",
+  "kind": "person",
+  "event": "baptism",
+  "bible": "Herod was the ruler of Galilee.",
+  "bible_ref": "Luke 3:1-3",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Luke+3%3A1-3&version=WEB",
+  "bible_quote": "Herod being tetrarch of Galilee",
+  "outside": "Josephus calls him \"Herod the tetrarch\" and says that he built Tiberias in Galilee.",
+  "outside_source_id": null,
+  "outside_name": "Josephus, Antiquities 18",
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Herod was the ruler of Galilee.",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+3%3A1-3&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Josephus calls him \"Herod the tetrarch\" and says that he built Tiberias in Galilee.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   }
+  ]
+ },
+ {
+  "id": "herodias",
+  "kind": "person",
+  "event": "baptism",
+  "bible": "Herod had married the wife of his brother.",
+  "bible_ref": "Mark 6:17-18",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Mark+6%3A17-18&version=WEB",
+  "bible_quote": "for he had married her",
+  "outside": "Josephus also reports that Herod took Herodias, the wife of his brother.",
+  "outside_source_id": null,
+  "outside_name": "Josephus, Antiquities 18",
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Herod had married the wife of his brother.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+6%3A17-18&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Josephus also reports that Herod took Herodias, the wife of his brother.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "note",
+    "text": "The name of the brother is different. Mark calls him Philip. Josephus calls him Herod.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   }
+  ]
+ },
+ {
+  "id": "crucified",
+  "kind": "event",
+  "event": "crucifixion",
+  "bible": "Jesus died on a Roman cross under Pilate.",
+  "bible_ref": "Mark 15:15",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Mark+15%3A15&version=WEB",
+  "bible_quote": "to be crucified",
+  "outside": "Tacitus says that Pilate executed \"Christus\" in the reign of Tiberius.",
+  "outside_source_id": "tacitus-annals",
+  "outside_name": null,
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Jesus died on a Roman cross under Pilate.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A15&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Tacitus says that Pilate executed \"Christus\" in the reign of Tiberius.",
+    "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "note",
+    "text": "Tacitus may have learned this from Christians.",
+    "url": "https://www.earlychristianwritings.com/tacitus.html",
+    "publisher": "Early Christian Writings"
+   }
+  ]
+ },
+ {
+  "id": "nails",
+  "kind": "custom",
+  "event": "crucifixion",
+  "bible": "Jesus was crucified, and his body went into a tomb.",
+  "bible_ref": "Mark 15:43-46",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Mark+15%3A43-46&version=WEB",
+  "bible_quote": "laid him in a tomb",
+  "outside": "A heel bone with a nail in it was found in a tomb in Jerusalem. So a crucified man could get a burial.",
+  "outside_source_id": "yehohanan",
+  "outside_name": null,
+  "strength": "indirect",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Jesus was crucified, and his body went into a tomb.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A43-46&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "A heel bone with a nail in it was found in a tomb in Jerusalem. So a crucified man could get a burial.",
+    "url": "https://www.foxnews.com/science/how-jesus-died-ancient-crucifixion-victim-offers-new-clues",
+    "publisher": "Fox News"
+   },
+   {
+    "field": "note",
+    "text": "This bone is not from Jesus. The man was Jehohanan.",
+    "url": "https://en.wikipedia.org/wiki/Jehohanan",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "sunset",
+  "kind": "custom",
+  "event": "crucifixion",
+  "bible": "The bodies had to come down before the Sabbath.",
+  "bible_ref": "John 19:31",
+  "bible_url": "https://www.biblegateway.com/passage/?search=John+19%3A31&version=WEB",
+  "bible_quote": "the bodies wouldn’t remain on the cross on the Sabbath",
+  "outside": "Josephus says that Jews buried crucified men before sunset.",
+  "outside_source_id": null,
+  "outside_name": "Josephus, Jewish War 4",
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "The bodies had to come down before the Sabbath.",
+    "url": "https://www.biblegateway.com/passage/?search=John+19%3A31&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Josephus says that Jews buried crucified men before sunset.",
+    "url": "https://en.wikisource.org/wiki/The_War_of_the_Jews/Book_IV",
+    "publisher": "Wikisource"
+   }
+  ]
+ },
+ {
+  "id": "bethesda",
+  "kind": "place",
+  "event": "teaching",
+  "bible": "A pool in Jerusalem had five porches.",
+  "bible_ref": "John 5:2",
+  "bible_url": "https://www.biblegateway.com/passage/?search=John+5%3A2&version=WEB",
+  "bible_quote": "“Bethesda”, having five porches",
+  "outside": "Diggers found a pool near the Church of St. Anne in Jerusalem. It is now joined to this story.",
+  "outside_source_id": "pool-of-bethesda",
+  "outside_name": null,
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "A pool in Jerusalem had five porches.",
+    "url": "https://www.biblegateway.com/passage/?search=John+5%3A2&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Diggers found a pool near the Church of St. Anne in Jerusalem. It is now joined to this story.",
+    "url": "https://en.wikipedia.org/wiki/Pool_of_Bethesda",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "siloam",
+  "kind": "place",
+  "event": "teaching",
+  "bible": "Jesus sent a blind man to the Pool of Siloam.",
+  "bible_ref": "John 9:7",
+  "bible_url": "https://www.biblegateway.com/passage/?search=John+9%3A7&version=WEB",
+  "bible_quote": "wash in the pool of Siloam",
+  "outside": "Workers found the pool in 2004.",
+  "outside_source_id": "pool-of-siloam",
+  "outside_name": null,
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Jesus sent a blind man to the Pool of Siloam.",
+    "url": "https://www.biblegateway.com/passage/?search=John+9%3A7&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Workers found the pool in 2004.",
+    "url": "https://en.wikipedia.org/wiki/Pool_of_Siloam",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "nazareth",
+  "kind": "place",
+  "event": "birth",
+  "bible": "Jesus came from Nazareth.",
+  "bible_ref": "Mark 1:9",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Mark+1%3A9&version=WEB",
+  "bible_quote": "Jesus came from Nazareth of Galilee",
+  "outside": "Archaeologists found a house in Nazareth from his time. So the village existed.",
+  "outside_source_id": "nazareth-house",
+  "outside_name": null,
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Jesus came from Nazareth.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A9&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Archaeologists found a house in Nazareth from his time. So the village existed.",
+    "url": "https://www.nbcnews.com/id/wbna34511072",
+    "publisher": "NBC News"
+   }
+  ]
+ },
+ {
+  "id": "census",
+  "kind": "event",
+  "event": "birth",
+  "bible": "Luke links the birth to a census under Quirinius.",
+  "bible_ref": "Luke 2:1-5",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Luke+2%3A1-5&version=WEB",
+  "bible_quote": "when Quirinius was governor of Syria",
+  "outside": "Josephus confirms a census under Quirinius, but in 6 CE. Herod the Great was already dead, so the dates do not agree.",
+  "outside_source_id": null,
+  "outside_name": "Josephus, Antiquities 18",
+  "strength": "conflict",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Luke links the birth to a census under Quirinius.",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A1-5&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Josephus confirms a census under Quirinius, but in 6 CE. Herod the Great was already dead, so the dates do not agree.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "note",
+    "text": "Most critical scholars think that Luke is in error.",
+    "url": "https://en.wikipedia.org/wiki/Census_of_Quirinius",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "judas-galilean",
+  "kind": "person",
+  "event": "birth",
+  "bible": "Judas of Galilee led a revolt at the time of the census.",
+  "bible_ref": "Acts 5:37",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Acts+5%3A37&version=WEB",
+  "bible_quote": "Judas of Galilee rose up in the days of the enrollment",
+  "outside": "Josephus also joins Judas of Galilee to this census.",
+  "outside_source_id": null,
+  "outside_name": "Josephus, Antiquities 18",
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Judas of Galilee led a revolt at the time of the census.",
+    "url": "https://www.biblegateway.com/passage/?search=Acts+5%3A37&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Josephus also joins Judas of Galilee to this census.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   }
+  ]
+ },
+ {
+  "id": "festus",
+  "kind": "person",
+  "event": "resurrection",
+  "bible": "Festus became governor after Felix.",
+  "bible_ref": "Acts 24:27",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Acts+24%3A27&version=WEB",
+  "bible_quote": "Felix was succeeded by Porcius Festus",
+  "outside": "Josephus says that Nero sent Festus to replace Felix.",
+  "outside_source_id": null,
+  "outside_name": "Josephus, Antiquities 20",
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Festus became governor after Felix.",
+    "url": "https://www.biblegateway.com/passage/?search=Acts+24%3A27&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Josephus says that Nero sent Festus to replace Felix.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
+    "publisher": "Wikisource"
+   }
+  ]
+ },
+ {
+  "id": "ananias",
+  "kind": "person",
+  "event": "resurrection",
+  "bible": "Ananias was high priest when Paul was on trial.",
+  "bible_ref": "Acts 23:2",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Acts+23%3A2&version=WEB",
+  "bible_quote": "The high priest, Ananias",
+  "outside": "Josephus names Ananias, son of Nebedeus, as high priest.",
+  "outside_source_id": null,
+  "outside_name": "Josephus, Antiquities 20",
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Ananias was high priest when Paul was on trial.",
+    "url": "https://www.biblegateway.com/passage/?search=Acts+23%3A2&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Josephus names Ananias, son of Nebedeus, as high priest.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
+    "publisher": "Wikisource"
+   }
+  ]
+ },
+ {
+  "id": "gallio",
+  "kind": "person",
+  "event": "resurrection",
+  "bible": "Gallio was governor of Achaia when Paul was in Corinth.",
+  "bible_ref": "Acts 18:12",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Acts+18%3A12&version=WEB",
+  "bible_quote": "when Gallio was proconsul of Achaia",
+  "outside": "A stone letter from the emperor Claudius, found at Delphi, names Gallio as proconsul.",
+  "outside_source_id": null,
+  "outside_name": "Delphi Inscription",
+  "strength": "direct",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Gallio was governor of Achaia when Paul was in Corinth.",
+    "url": "https://www.biblegateway.com/passage/?search=Acts+18%3A12&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "A stone letter from the emperor Claudius, found at Delphi, names Gallio as proconsul.",
+    "url": "https://en.wikipedia.org/wiki/Delphi_Inscription",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Gallio in Achaia"
+ },
+ {
+  "id": "temple-fall",
+  "kind": "event",
+  "event": "crucifixion",
+  "bible": "Jesus said that the Temple would be thrown down.",
+  "bible_ref": "Mark 13:2",
+  "bible_url": "https://www.biblegateway.com/passage/?search=Mark+13%3A2&version=WEB",
+  "bible_quote": "There will not be left here one stone on another",
+  "outside": "Rome took Jerusalem in 70 CE and burned the Temple. Mark may have written after this or near this time.",
+  "outside_source_id": null,
+  "outside_name": "Livius: Titus",
+  "strength": "indirect",
+  "footnotes": [
+   {
+    "field": "bible",
+    "text": "Jesus said that the Temple would be thrown down.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+13%3A2&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "outside",
+    "text": "Rome took Jerusalem in 70 CE and burned the Temple. Many scholars think that Mark wrote after this or near this time.",
+    "url": "https://www.livius.org/articles/person/titus/",
+    "publisher": "Livius"
+   },
+   {
+    "field": "note",
+    "text": "Mark is usually dated to about the year 70.",
+    "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/story/mmfour.html",
+    "publisher": "PBS Frontline (Marilyn Mellowes)"
+   }
+  ]
+ }
+]
