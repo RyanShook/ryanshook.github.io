@@ -374,7 +374,7 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
   const dlg = $('dlg');
   function open(id) {
     const s = byId.get(id); if (!s) return;
-    const m = s.earliest_manuscript, used = claims.filter(c => c.support.some(u => u.source_id === id));
+    const m = s.earliest_manuscript, about = no => claims.filter(c => c.support.some(u => u.source_id === id && (u.relation === 'disputes') === no));
     const row = (k, v, n) => v ? [h('dt', {}, k), h('dd', {}, v, sup(n))] : [];
     const block = (t, ...v) => h('div', {}, h('h3', {}, t), ...v);
     dlg.replaceChildren(...[
@@ -389,7 +389,7 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
         row('Independence', s.independence_note && cite(s, 'independence').length && s.independence_note, cite(s, 'independence')),
         row('Oldest copy', m && [`${m.name}, ${range(m.date_start, m.date_end)}${m.held_by ? `. Kept at ${m.held_by}` : ''}${m.contains ? `. It has ${m.contains.replace(/^(A|The|Almost|Parts)\b/, w => w.toLowerCase()).replace(/\.$/, '')}` : ''}. ${m.note || ''} `, safe(m.image_url) && h('a', { href: m.image_url, target: '_blank', rel: 'noopener' }, 'See the images')], m && copyNotes(s))),
       s.disputes.length && block('Open questions', h('ul', {}, s.disputes.map(d => h('li', {}, d.text, sup([{ url: d.url, text: d.text, publisher: d.publisher }]))))),
-      used.length && block('Used for', h('ul', {}, used.map(c => h('li', {}, c.statement)))),
+      ...[['Supports', about(false)], ['Disagrees with', about(true)]].map(([t, list]) => list.length && block(t, h('ul', {}, list.map(c => h('li', {}, c.statement))))),
       safe(s.url) && h('p', { style: 'margin-top:28px' }, h('a', { class: 'btn', href: s.url, target: '_blank', rel: 'noopener' }, 'Read the source')),
     ].filter(Boolean));
     if (!dlg.open) dlg.showModal();
