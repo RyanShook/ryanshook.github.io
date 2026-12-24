@@ -20,7 +20,8 @@
     "url": "https://en.wikipedia.org/wiki/Herod_the_Great",
     "publisher": "Wikipedia"
    }
-  ]
+  ],
+  "event": "birth"
  },
  {
   "id": "birth",
@@ -44,7 +45,8 @@
     "url": "https://en.wikipedia.org/wiki/Chronology_of_Jesus",
     "publisher": "Wikipedia"
    }
-  ]
+  ],
+  "event": "birth"
  },
  {
   "id": "census",
@@ -73,7 +75,8 @@
     "url": "https://en.wikipedia.org/wiki/Census_of_Quirinius",
     "publisher": "Wikipedia"
    }
-  ]
+  ],
+  "event": "birth"
  },
  {
   "id": "tiberius",
@@ -97,7 +100,8 @@
     "url": "https://en.wikipedia.org/wiki/Tiberius",
     "publisher": "Wikipedia"
    }
-  ]
+  ],
+  "event": "baptism"
  },
  {
   "id": "caiaphas",
@@ -121,7 +125,8 @@
     "url": "https://www.livius.org/articles/person/caiaphas/",
     "publisher": "Livius"
    }
-  ]
+  ],
+  "event": "crucifixion"
  },
  {
   "id": "pilate",
@@ -146,6 +151,7 @@
     "publisher": "Livius"
    }
   ],
+  "event": "crucifixion",
   "short_title": "Pilate governs Judaea"
  },
  {
@@ -171,6 +177,7 @@
     "publisher": "Wikipedia"
    }
   ],
+  "event": "baptism",
   "short_title": "Baptism and teaching"
  },
  {
@@ -197,6 +204,7 @@
     "publisher": "Wikipedia"
    }
   ],
+  "event": "crucifixion",
   "short_title": "Crucifixion: 30 CE"
  },
  {
@@ -222,6 +230,7 @@
     "publisher": "Nature"
    }
   ],
+  "event": "crucifixion",
   "short_title": "Crucifixion: 33 CE"
  },
  {
@@ -246,6 +255,7 @@
     "publisher": "Wikipedia"
    }
   ],
+  "event": "resurrection",
   "short_title": "Paul meets Peter"
  },
  {
@@ -270,6 +280,7 @@
     "publisher": "Wikipedia"
    }
   ],
+  "event": null,
   "short_title": "Gallio in Achaia"
  },
  {
@@ -295,6 +306,7 @@
     "publisher": "Wikipedia"
    }
   ],
+  "event": "resurrection",
   "short_title": "James is killed"
  },
  {
@@ -319,7 +331,8 @@
     "url": "https://en.wikipedia.org/wiki/Great_Fire_of_Rome",
     "publisher": "Wikipedia"
    }
-  ]
+  ],
+  "event": "resurrection"
  },
  {
   "id": "jerusalem-falls",
@@ -343,18 +356,19 @@
     "publisher": "Wikipedia"
    }
   ],
+  "event": null,
   "short_title": "Jerusalem falls"
  },
  {
   "id": "w-1-thessalonians",
   "title": "Paul writes 1 Thessalonians",
   "group": "writing",
-  "date_start": 49,
-  "date_end": 51,
-  "date_label": "c. 49-51 CE",
-  "basis": "Usually dated about 49 to 51 CE.",
-  "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians",
-  "publisher": "Wikipedia",
+  "date_start": 50,
+  "date_end": 60,
+  "date_label": "c. 50-60 CE",
+  "basis": "Estimated at 50 to 60 CE. The usual date is about 50 or 51.",
+  "url": "https://www.earlychristianwritings.com/1thessalonians.html",
+  "publisher": "Early Christian Writings",
   "source_ids": [
    "1-thessalonians"
   ],
@@ -362,23 +376,24 @@
   "footnotes": [
    {
     "field": "date",
-    "text": "Usually dated about 49 to 51 CE.",
-    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians",
-    "publisher": "Wikipedia"
+    "text": "Estimated at 50 to 60 CE. The usual date is about 50 or 51.",
+    "url": "https://www.earlychristianwritings.com/1thessalonians.html",
+    "publisher": "Early Christian Writings"
    }
   ],
+  "event": null,
   "short_title": "1 Thessalonians"
  },
  {
   "id": "w-1-corinthians",
   "title": "Paul writes 1 Corinthians",
   "group": "writing",
-  "date_start": 53,
-  "date_end": 57,
-  "date_label": "c. 53-57 CE",
-  "basis": "Usually placed in the range 53 to 57 CE.",
-  "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Corinthians",
-  "publisher": "Wikipedia",
+  "date_start": 50,
+  "date_end": 60,
+  "date_label": "c. 50-60 CE",
+  "basis": "Estimated at 50 to 60 CE.",
+  "url": "https://www.earlychristianwritings.com/1corinthians.html",
+  "publisher": "Early Christian Writings",
   "source_ids": [
    "1-corinthians"
   ],
@@ -386,11 +401,12 @@
   "footnotes": [
    {
     "field": "date",
-    "text": "Usually placed in the range 53 to 57 CE.",
-    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Corinthians",
-    "publisher": "Wikipedia"
+    "text": "Estimated at 50 to 60 CE.",
+    "url": "https://www.earlychristianwritings.com/1corinthians.html",
+    "publisher": "Early Christian Writings"
    }
   ],
+  "event": null,
   "short_title": "1 Corinthians"
  },
  {
@@ -415,6 +431,7 @@
     "publisher": "Early Christian Writings"
    }
   ],
+  "event": null,
   "short_title": "Gospel of Mark"
  },
  {
@@ -439,6 +456,7 @@
     "publisher": "Early Christian Writings"
    }
   ],
+  "event": null,
   "short_title": "Gospel of Matthew"
  },
  {
@@ -463,6 +481,7 @@
     "publisher": "Early Christian Writings"
    }
   ],
+  "event": null,
   "short_title": "Gospel of Luke"
  },
  {
@@ -487,6 +506,7 @@
     "publisher": "Early Christian Writings"
    }
   ],
+  "event": null,
   "short_title": "Gospel of John"
  },
  {
@@ -511,6 +531,7 @@
     "publisher": "T. C. Schmidt"
    }
   ],
+  "event": null,
   "short_title": "Josephus, Antiquities"
  },
  {
@@ -534,7 +555,8 @@
     "url": "https://www.earlychristianwritings.com/text/pliny.html",
     "publisher": "Early Christian Writings"
    }
-  ]
+  ],
+  "event": null
  },
  {
   "id": "w-tacitus-annals",
@@ -542,10 +564,10 @@
   "group": "writing",
   "date_start": 115,
   "date_end": 117,
-  "date_label": "c. 116 CE",
-  "basis": "Written about 116 CE.",
-  "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
-  "publisher": "Wikipedia",
+  "date_label": "c. 115-117 CE",
+  "basis": "Written in about 115 to 117 CE.",
+  "url": "https://www.earlychristianwritings.com/tacitus.html",
+  "publisher": "Early Christian Writings",
   "source_ids": [
    "tacitus-annals"
   ],
@@ -553,23 +575,24 @@
   "footnotes": [
    {
     "field": "date",
-    "text": "Written about 116 CE.",
-    "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
-    "publisher": "Wikipedia"
+    "text": "Written in about 115 to 117 CE.",
+    "url": "https://www.earlychristianwritings.com/tacitus.html",
+    "publisher": "Early Christian Writings"
    }
   ],
+  "event": null,
   "short_title": "Tacitus, Annals"
  },
  {
   "id": "w-codex-sinaiticus",
   "title": "Codex Sinaiticus is copied",
   "group": "writing",
-  "date_start": 325,
-  "date_end": 425,
-  "date_label": "c. 325-425 CE",
-  "basis": "It was written after about 325 CE. The latest date is less certain.",
-  "url": "https://en.wikipedia.org/wiki/Codex_Sinaiticus",
-  "publisher": "Wikipedia",
+  "date_start": 300,
+  "date_end": 399,
+  "date_label": "300s CE",
+  "basis": "Fourth century CE.",
+  "url": "https://manuscripts.csntm.org/manuscript/Group/GA_01",
+  "publisher": "Center for the Study of New Testament Manuscripts",
   "source_ids": [
    "codex-sinaiticus"
   ],
@@ -577,11 +600,12 @@
   "footnotes": [
    {
     "field": "date",
-    "text": "It was written after about 325 CE. The latest date is less certain.",
-    "url": "https://en.wikipedia.org/wiki/Codex_Sinaiticus",
-    "publisher": "Wikipedia"
+    "text": "Fourth century CE.",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_01",
+    "publisher": "Center for the Study of New Testament Manuscripts"
    }
   ],
+  "event": null,
   "short_title": "Codex Sinaiticus"
  },
  {
@@ -605,7 +629,8 @@
     "url": "https://en.wikipedia.org/wiki/Codex_Sinaiticus",
     "publisher": "Wikipedia"
    }
-  ]
+  ],
+  "event": null
  },
  {
   "id": "f-peter",
@@ -628,7 +653,8 @@
     "url": "https://en.wikipedia.org/wiki/Gospel_of_Peter",
     "publisher": "Wikipedia"
    }
-  ]
+  ],
+  "event": null
  },
  {
   "id": "f-oxyrhynchus",
@@ -652,6 +678,7 @@
     "publisher": "Wikipedia"
    }
   ],
+  "event": null,
   "short_title": "Oxyrhynchus page found"
  },
  {
@@ -676,6 +703,7 @@
     "publisher": "Wikipedia"
    }
   ],
+  "event": null,
   "short_title": "Egerton Gospel bought"
  },
  {
@@ -699,7 +727,8 @@
     "url": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
     "publisher": "Wikipedia"
    }
-  ]
+  ],
+  "event": null
  },
  {
   "id": "f-nag-hammadi",
@@ -722,7 +751,8 @@
     "url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library",
     "publisher": "Wikipedia"
    }
-  ]
+  ],
+  "event": null
  },
  {
   "id": "f-pilate-stone",
@@ -745,7 +775,8 @@
     "url": "https://en.wikipedia.org/wiki/Pilate_stone",
     "publisher": "Wikipedia"
    }
-  ]
+  ],
+  "event": null
  },
  {
   "id": "f-yehohanan",
@@ -769,6 +800,7 @@
     "publisher": "Wikipedia"
    }
   ],
+  "event": null,
   "short_title": "Heel bone found"
  },
  {
@@ -792,7 +824,8 @@
     "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee_Boat",
     "publisher": "Wikipedia"
    }
-  ]
+  ],
+  "event": null
  },
  {
   "id": "f-shroud",
@@ -815,7 +848,8 @@
     "url": "https://en.wikipedia.org/wiki/Shroud_of_Turin",
     "publisher": "Wikipedia"
    }
-  ]
+  ],
+  "event": null
  },
  {
   "id": "f-caiaphas",
@@ -838,7 +872,8 @@
     "url": "https://en.wikipedia.org/wiki/Caiaphas_ossuary",
     "publisher": "Wikipedia"
    }
-  ]
+  ],
+  "event": null
  },
  {
   "id": "f-siloam",
@@ -861,7 +896,8 @@
     "url": "https://en.wikipedia.org/wiki/Pool_of_Siloam",
     "publisher": "Wikipedia"
    }
-  ]
+  ],
+  "event": null
  },
  {
   "id": "f-megiddo",
@@ -885,6 +921,7 @@
     "publisher": "Wikipedia"
    }
   ],
+  "event": null,
   "short_title": "Megiddo floor found"
  },
  {
@@ -908,7 +945,8 @@
     "url": "https://www.nbcnews.com/id/wbna34511072",
     "publisher": "NBC News / Associated Press"
    }
-  ]
+  ],
+  "event": null
  },
  {
   "id": "f-magdala",
@@ -931,6 +969,7 @@
     "url": "https://en.wikipedia.org/wiki/Magdala",
     "publisher": "Wikipedia"
    }
-  ]
+  ],
+  "event": null
  }
 ]

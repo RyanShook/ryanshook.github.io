@@ -1,0 +1,461 @@
+[
+ {
+  "id": "birth",
+  "title": "Birth",
+  "outside_strength": "weak",
+  "outside_evidence": "No writer outside the church reported his birth at that time. Celsus wrote about it much later, and he argued against the Christian story.",
+  "date_reason": "Matthew and Luke put the birth in the days of King Herod, who is usually said to have died in 4 BCE.",
+  "agreement": "Most scholars accept the time and the home town, Nazareth. They disagree about Bethlehem.",
+  "limit": "This is the event with the weakest evidence from outside the Bible.",
+  "claim_ids": [
+   "birth-date",
+   "bethlehem",
+   "virgin-conception",
+   "david",
+   "nazareth",
+   "mother-mary",
+   "birth-story-critic"
+  ],
+  "source_ids": [
+   "matthew",
+   "luke",
+   "ignatius-smyrnaeans",
+   "celsus",
+   "romans",
+   "hebrews",
+   "ignatius-trallians",
+   "mark",
+   "john",
+   "nazareth-house",
+   "galatians"
+  ],
+  "event_ids": [
+   "herod-dies",
+   "birth",
+   "census"
+  ],
+  "place_ids": [
+   "bethlehem",
+   "nazareth"
+  ],
+  "saying_ids": [],
+  "match_ids": [
+   "nazareth",
+   "census",
+   "judas-galilean"
+  ],
+  "footnotes": [
+   {
+    "field": "outside_evidence",
+    "text": "Celsus says that he was born in a Jewish village.",
+    "url": "https://www.newadvent.org/fathers/04161.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "date_reason",
+    "text": "Matthew names King Herod.",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A1&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "date_reason",
+    "text": "Most scholars prefer 6 to 4 BCE.",
+    "url": "https://en.wikipedia.org/wiki/Chronology_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "agreement",
+    "text": "Many critical historians do not accept Bethlehem.",
+    "url": "https://en.wikipedia.org/wiki/Nativity_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "limit",
+    "text": "Many scholars do not see the birth stories as historical fact, but some do.",
+    "url": "https://en.wikipedia.org/wiki/Nativity_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "baptism",
+  "title": "Baptism",
+  "outside_strength": "medium",
+  "outside_evidence": "Josephus writes about John the Baptist and his death. He does not mention that John baptized Jesus.",
+  "date_reason": "Luke dates the start of the work of John to year 15 of Tiberius.",
+  "agreement": "Almost all scholars accept the baptism.",
+  "limit": "Only Christian texts say that John baptized Jesus. The argument is that Christians would not invent an awkward story.",
+  "claim_ids": [
+   "baptism",
+   "john-real",
+   "john-killed",
+   "ministry-start"
+  ],
+  "source_ids": [
+   "mark",
+   "matthew",
+   "josephus-john-baptist",
+   "ignatius-smyrnaeans",
+   "dunn-jesus-remembered",
+   "acts",
+   "luke"
+  ],
+  "event_ids": [
+   "tiberius",
+   "ministry"
+  ],
+  "place_ids": [
+   "baptism-site"
+  ],
+  "saying_ids": [],
+  "match_ids": [
+   "john-baptist",
+   "antipas",
+   "herodias"
+  ],
+  "footnotes": [
+   {
+    "field": "outside_evidence",
+    "text": "Josephus reports the death of John.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "date_reason",
+    "text": "Luke names the year and the rulers.",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+3%3A1-3&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "agreement",
+    "text": "The baptism and the crucifixion have almost universal agreement.",
+    "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "limit",
+    "text": "The story put John above Jesus.",
+    "url": "https://en.wikipedia.org/wiki/Baptism_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "teaching",
+  "title": "Teaching and healing",
+  "outside_strength": "weak",
+  "outside_evidence": "Later writers who did not follow Jesus say that he was known for unusual acts. Celsus called them magic from Egypt. The present text of Josephus calls him \"a doer of wonderful works\", but Christians changed that text.",
+  "date_reason": "The Gospels put this time between the baptism and the crucifixion.",
+  "agreement": "Most scholars accept that he taught in parables, gathered followers and was known as a healer.",
+  "limit": "History can show that people believed in the healings. It cannot test the miracles.",
+  "claim_ids": [
+   "brother-james",
+   "kingdom",
+   "disciples",
+   "healer"
+  ],
+  "source_ids": [
+   "galatians",
+   "mark",
+   "josephus-james",
+   "hegesippus",
+   "luke",
+   "gospel-of-thomas",
+   "1-corinthians",
+   "josephus-testimonium",
+   "talmud-sanhedrin-43a",
+   "celsus",
+   "quadratus"
+  ],
+  "event_ids": [],
+  "place_ids": [
+   "capernaum",
+   "sea-of-galilee",
+   "magdala",
+   "cana-kafr-kanna",
+   "cana-khirbet-qana",
+   "bethsaida",
+   "chorazin",
+   "bethesda",
+   "siloam"
+  ],
+  "saying_ids": [
+   "q-kingdom",
+   "q-poor",
+   "q-peace",
+   "q-enemies",
+   "q-seek",
+   "q-golden",
+   "q-rest",
+   "q-who",
+   "q-first",
+   "q-ransom",
+   "q-caesar",
+   "q-neighbor",
+   "q-likewise",
+   "q-lost",
+   "q-light"
+  ],
+  "match_ids": [
+   "bethesda",
+   "siloam"
+  ],
+  "footnotes": [
+   {
+    "field": "outside_evidence",
+    "text": "Celsus speaks of \"miraculous powers\".",
+    "url": "https://www.newadvent.org/fathers/04161.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "outside_evidence",
+    "text": "The present text of Josephus has these words.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "date_reason",
+    "text": "Mark starts it after the arrest of John.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A14-17&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "agreement",
+    "text": "Scholars list these acts together.",
+    "url": "https://en.wikipedia.org/wiki/Historical_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "agreement",
+    "text": "Scholars agree that he was known as a healer.",
+    "url": "https://en.wikipedia.org/wiki/Miracles_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "limit",
+    "text": "Historians often do not judge the miracles.",
+    "url": "https://en.wikipedia.org/wiki/Miracles_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "crucifixion",
+  "title": "Crucifixion",
+  "outside_strength": "strong",
+  "outside_evidence": "This event has the most evidence from outside the Bible. Tacitus says that Pilate executed him. Josephus also reports it, in a text that Christians changed.",
+  "date_reason": "It must fall in the time of Pilate, 26 to 36 CE. Most scholars choose 30 or 33 CE.",
+  "agreement": "Scholars of different beliefs accept it. Paula Fredriksen calls it a firm historical fact.",
+  "limit": "Tacitus wrote about 85 years later and may have learned it from Christians. Scholars disagree about the burial.",
+  "claim_ids": [
+   "temple",
+   "last-supper",
+   "jewish-leaders",
+   "crucifixion",
+   "death-date",
+   "burial"
+  ],
+  "source_ids": [
+   "mark",
+   "matthew",
+   "john",
+   "1-corinthians",
+   "justin-apology",
+   "josephus-testimonium",
+   "1-thessalonians",
+   "caiaphas-ossuary",
+   "tacitus-annals",
+   "1-timothy",
+   "ignatius-trallians",
+   "lucian-peregrinus",
+   "pilate-stone",
+   "talmud-sanhedrin-43a",
+   "crossan-revolutionary-biography",
+   "fredriksen-king-of-the-jews",
+   "luke",
+   "humphreys-waddington",
+   "acts",
+   "yehohanan"
+  ],
+  "event_ids": [
+   "caiaphas",
+   "pilate",
+   "crucifixion-30",
+   "crucifixion-33"
+  ],
+  "place_ids": [
+   "temple-mount",
+   "gethsemane",
+   "golgotha",
+   "garden-tomb",
+   "caesarea",
+   "givat-hamivtar",
+   "caiaphas-tomb"
+  ],
+  "saying_ids": [
+   "q-stones",
+   "q-bread",
+   "q-newcommand"
+  ],
+  "match_ids": [
+   "pilate",
+   "caiaphas",
+   "crucified",
+   "nails",
+   "sunset",
+   "temple-fall"
+  ],
+  "footnotes": [
+   {
+    "field": "outside_evidence",
+    "text": "Tacitus names Tiberius and Pilate.",
+    "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "outside_evidence",
+    "text": "Christians changed the text of Josephus.",
+    "url": "https://hrcak.srce.hr/file/501953",
+    "publisher": "Hrčak open-access journal (review of T. C. Schmidt)"
+   },
+   {
+    "field": "date_reason",
+    "text": "Pilate governed from 26 to 36 CE.",
+    "url": "https://www.livius.org/articles/person/pontius-pilate/",
+    "publisher": "Livius"
+   },
+   {
+    "field": "date_reason",
+    "text": "Scholars give the possible years.",
+    "url": "https://en.wikipedia.org/wiki/Crucifixion_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "agreement",
+    "text": "Paula Fredriksen gives this view.",
+    "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/jesus/arrest.html",
+    "publisher": "PBS Frontline"
+   },
+   {
+    "field": "agreement",
+    "text": "John Dominic Crossan is as sure.",
+    "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "limit",
+    "text": "Van Voorst thinks that Christians were the source.",
+    "url": "https://www.earlychristianwritings.com/tacitus.html",
+    "publisher": "Early Christian Writings"
+   }
+  ]
+ },
+ {
+  "id": "resurrection",
+  "title": "Resurrection and after",
+  "outside_strength": "belief only",
+  "outside_evidence": "No writer outside the church confirms the resurrection. They confirm what came after it: James was killed, Christians were in Rome by 64 CE, and they sang or prayed to Christ.",
+  "date_reason": "Paul gives a list of people who saw Jesus. He wrote it about 20 to 30 years after the crucifixion.",
+  "agreement": "Most scholars accept that his followers believed that they saw him alive. They disagree on the cause.",
+  "limit": "History can show that the followers believed it early. Scholars disagree on whether history can prove the resurrection itself.",
+  "claim_ids": [
+   "empty-tomb",
+   "appearances",
+   "resurrection",
+   "worship",
+   "james-death",
+   "rome-64"
+  ],
+  "source_ids": [
+   "mark",
+   "luke",
+   "john",
+   "matthew",
+   "justin-trypho",
+   "habermas-survey",
+   "wright-resurrection",
+   "allison-resurrection",
+   "ludemann-resurrection",
+   "1-corinthians",
+   "sanders-historical-figure",
+   "celsus",
+   "romans",
+   "acts",
+   "1-clement",
+   "ignatius-smyrnaeans",
+   "polycarp",
+   "philippians",
+   "pliny-trajan",
+   "lucian-peregrinus",
+   "megiddo-mosaic",
+   "alexamenos-graffito",
+   "josephus-james",
+   "hegesippus",
+   "tacitus-annals",
+   "suetonius-nero"
+  ],
+  "event_ids": [
+   "paul-peter",
+   "james-killed",
+   "rome-fire"
+  ],
+  "place_ids": [
+   "emmaus-nicopolis",
+   "emmaus-qubeiba",
+   "megiddo",
+   "palatine",
+   "rome"
+  ],
+  "saying_ids": [],
+  "match_ids": [
+   "james",
+   "festus",
+   "ananias",
+   "gallio"
+  ],
+  "footnotes": [
+   {
+    "field": "outside_evidence",
+    "text": "Josephus reports the death of James.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "outside_evidence",
+    "text": "Pliny reports a prayer to Christ.",
+    "url": "https://www.gutenberg.org/files/2811/2811-h/2811-h.htm",
+    "publisher": "Project Gutenberg"
+   },
+   {
+    "field": "date_reason",
+    "text": "Paul names Cephas, the twelve, and James.",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A3-8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "date_reason",
+    "text": "The letter is from about 50 to 60 CE.",
+    "url": "https://www.earlychristianwritings.com/1corinthians.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "agreement",
+    "text": "E. P. Sanders accepts the experiences and does not know the cause.",
+    "url": "https://www.christianitytoday.com/ct/2020/april-web-only/justin-bass-bedrock-christianity-resurrection-appearances.html",
+    "publisher": "Christianity Today"
+   },
+   {
+    "field": "limit",
+    "text": "Some scholars explain it as visions.",
+    "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "limit",
+    "text": "N. T. Wright argues that it happened.",
+    "url": "https://en.wikipedia.org/wiki/Empty_tomb",
+    "publisher": "Wikipedia"
+   }
+  ]
+ }
+]

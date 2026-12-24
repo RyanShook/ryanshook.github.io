@@ -5,13 +5,13 @@
   "author": "Paul",
   "kind": "primary",
   "category": "new_testament",
-  "date_start": 49,
-  "date_end": 51,
-  "date_note": "Usually dated about 49 to 51 CE.",
-  "date_url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians",
+  "date_start": 50,
+  "date_end": 60,
+  "date_note": "Estimated at 50 to 60 CE. The usual date is about 50 or 51.",
+  "date_url": "https://www.earlychristianwritings.com/1thessalonians.html",
   "gap_years": [
-   19,
-   21
+   20,
+   30
   ],
   "language": "Koine Greek",
   "reference": "1 Thessalonians 2:14-15",
@@ -22,13 +22,17 @@
   "featured": false,
   "url": "https://www.biblegateway.com/passage/?search=1+Thessalonians+2%3A14-15&version=WEB",
   "summary": "Paul says that Jesus was killed, that God raised him from the dead, and that believers wait for him.",
-  "scholar_view": "Most scholars accept Paul as the author, but some debate whether 2:13-16 is original.",
+  "scholar_view": "Scholars agree that Paul wrote this letter. It is usually dated to about 50 or 51 CE.",
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Papyrus 46",
    "date_start": 175,
    "date_end": 225,
-   "url": "https://en.wikipedia.org/wiki/Papyrus_46"
+   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+   "held_by": "Chester Beatty Library, Dublin, and University of Michigan",
+   "contains": "86 leaves of the letters of Paul and Hebrews",
+   "image_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+   "note": "This is the oldest known large copy of the letters of Paul."
   },
   "disputes": [
    {
@@ -39,9 +43,9 @@
   "footnotes": [
    {
     "field": "date",
-    "text": "Usually dated about 49 to 51 CE.",
-    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians",
-    "publisher": "Wikipedia"
+    "text": "Estimated at 50 to 60 CE. The usual date is about 50 or 51.",
+    "url": "https://www.earlychristianwritings.com/1thessalonians.html",
+    "publisher": "Early Christian Writings"
    },
    {
     "field": "quote",
@@ -57,23 +61,56 @@
    },
    {
     "field": "scholar_view",
-    "text": "Most scholars accept Paul as the author, but some debate whether 2:13-16 is original.",
-    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians",
-    "publisher": "Wikipedia"
-   },
-   {
-    "field": "earliest_manuscript",
-    "text": "Papyrus 46",
-    "url": "https://en.wikipedia.org/wiki/Papyrus_46",
-    "publisher": "Wikipedia"
+    "text": "Scholars agree that Paul wrote this letter. It is usually dated to about 50 or 51 CE.",
+    "url": "https://www.earlychristianwritings.com/1thessalonians.html",
+    "publisher": "Early Christian Writings"
    },
    {
     "field": "dispute",
     "text": "Verses 2:13-16 are debated.",
     "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians",
     "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 46: date",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 46: place",
+    "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/index.html",
+    "publisher": "University of Michigan Library"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 46: contents",
+    "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html",
+    "publisher": "University of Michigan Library"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "met_apostles",
+   "person": "Peter, James and John",
+   "how": "Paul says that he stayed with Peter for fifteen days and met James, the brother of Jesus. Later he met John.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Paul says that he stayed with Peter for fifteen days and met James, the brother of Jesus. Later he met John.",
+     "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
+     "publisher": "Bible Gateway (World English Bible)"
+    },
+    {
+     "field": "link",
+     "text": "Paul met James, Cephas (Peter) and John.",
+     "url": "https://www.biblegateway.com/passage/?search=Galatians+2%3A9&version=WEB",
+     "publisher": "Bible Gateway (World English Bible)"
+    }
+   ]
+  },
   "short_title": "1 Thessalonians"
  },
  {
@@ -105,7 +142,11 @@
    "name": "Papyrus 46",
    "date_start": 175,
    "date_end": 225,
-   "url": "https://en.wikipedia.org/wiki/Papyrus_46"
+   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+   "held_by": "Chester Beatty Library, Dublin, and University of Michigan",
+   "contains": "86 leaves of the letters of Paul and Hebrews",
+   "image_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+   "note": "This is the oldest known large copy of the letters of Paul."
   },
   "disputes": [],
   "footnotes": [
@@ -135,11 +176,44 @@
    },
    {
     "field": "earliest_manuscript",
-    "text": "Papyrus 46",
-    "url": "https://en.wikipedia.org/wiki/Papyrus_46",
-    "publisher": "Wikipedia"
+    "text": "Papyrus 46: date",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 46: place",
+    "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/index.html",
+    "publisher": "University of Michigan Library"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 46: contents",
+    "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html",
+    "publisher": "University of Michigan Library"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "met_apostles",
+   "person": "Peter, James and John",
+   "how": "Paul says that he stayed with Peter for fifteen days and met James, the brother of Jesus. Later he met John.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Paul says that he stayed with Peter for fifteen days and met James, the brother of Jesus. Later he met John.",
+     "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
+     "publisher": "Bible Gateway (World English Bible)"
+    },
+    {
+     "field": "link",
+     "text": "Paul met James, Cephas (Peter) and John.",
+     "url": "https://www.biblegateway.com/passage/?search=Galatians+2%3A9&version=WEB",
+     "publisher": "Bible Gateway (World English Bible)"
+    }
+   ]
+  },
   "short_title": "Galatians"
  },
  {
@@ -148,13 +222,13 @@
   "author": "Paul",
   "kind": "primary",
   "category": "new_testament",
-  "date_start": 53,
-  "date_end": 57,
-  "date_note": "Usually placed in the range 53 to 57 CE.",
-  "date_url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Corinthians",
+  "date_start": 50,
+  "date_end": 60,
+  "date_note": "Estimated at 50 to 60 CE.",
+  "date_url": "https://www.earlychristianwritings.com/1corinthians.html",
   "gap_years": [
-   23,
-   27
+   20,
+   30
   ],
   "language": "Koine Greek",
   "reference": "1 Corinthians 15:3-8",
@@ -171,15 +245,19 @@
    "name": "Papyrus 46",
    "date_start": 175,
    "date_end": 225,
-   "url": "https://en.wikipedia.org/wiki/Papyrus_46"
+   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+   "held_by": "Chester Beatty Library, Dublin, and University of Michigan",
+   "contains": "86 leaves of the letters of Paul and Hebrews",
+   "image_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+   "note": "This is the oldest known large copy of the letters of Paul."
   },
   "disputes": [],
   "footnotes": [
    {
     "field": "date",
-    "text": "Usually placed in the range 53 to 57 CE.",
-    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Corinthians",
-    "publisher": "Wikipedia"
+    "text": "Estimated at 50 to 60 CE.",
+    "url": "https://www.earlychristianwritings.com/1corinthians.html",
+    "publisher": "Early Christian Writings"
    },
    {
     "field": "quote",
@@ -201,11 +279,44 @@
    },
    {
     "field": "earliest_manuscript",
-    "text": "Papyrus 46",
-    "url": "https://en.wikipedia.org/wiki/Papyrus_46",
-    "publisher": "Wikipedia"
+    "text": "Papyrus 46: date",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 46: place",
+    "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/index.html",
+    "publisher": "University of Michigan Library"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 46: contents",
+    "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html",
+    "publisher": "University of Michigan Library"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "met_apostles",
+   "person": "Peter, James and John",
+   "how": "Paul says that he stayed with Peter for fifteen days and met James, the brother of Jesus. Later he met John.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Paul says that he stayed with Peter for fifteen days and met James, the brother of Jesus. Later he met John.",
+     "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
+     "publisher": "Bible Gateway (World English Bible)"
+    },
+    {
+     "field": "link",
+     "text": "Paul met James, Cephas (Peter) and John.",
+     "url": "https://www.biblegateway.com/passage/?search=Galatians+2%3A9&version=WEB",
+     "publisher": "Bible Gateway (World English Bible)"
+    }
+   ]
+  },
   "short_title": "1 Corinthians"
  },
  {
@@ -214,13 +325,13 @@
   "author": "Paul",
   "kind": "primary",
   "category": "new_testament",
-  "date_start": 55,
-  "date_end": 57,
-  "date_note": "Dated late 55 to early 57 CE.",
-  "date_url": "https://en.wikipedia.org/wiki/Epistle_to_the_Romans",
+  "date_start": 50,
+  "date_end": 60,
+  "date_note": "Estimated at 50 to 60 CE.",
+  "date_url": "https://www.earlychristianwritings.com/romans.html",
   "gap_years": [
-   25,
-   27
+   20,
+   30
   ],
   "language": "Koine Greek",
   "reference": "Romans 1:3-4",
@@ -237,15 +348,19 @@
    "name": "Papyrus 46",
    "date_start": 175,
    "date_end": 225,
-   "url": "https://en.wikipedia.org/wiki/Papyrus_46"
+   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+   "held_by": "Chester Beatty Library, Dublin, and University of Michigan",
+   "contains": "86 leaves of the letters of Paul and Hebrews",
+   "image_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+   "note": "This is the oldest known large copy of the letters of Paul."
   },
   "disputes": [],
   "footnotes": [
    {
     "field": "date",
-    "text": "Dated late 55 to early 57 CE.",
-    "url": "https://en.wikipedia.org/wiki/Epistle_to_the_Romans",
-    "publisher": "Wikipedia"
+    "text": "Estimated at 50 to 60 CE.",
+    "url": "https://www.earlychristianwritings.com/romans.html",
+    "publisher": "Early Christian Writings"
    },
    {
     "field": "quote",
@@ -261,11 +376,44 @@
    },
    {
     "field": "earliest_manuscript",
-    "text": "Papyrus 46",
-    "url": "https://en.wikipedia.org/wiki/Papyrus_46",
-    "publisher": "Wikipedia"
+    "text": "Papyrus 46: date",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 46: place",
+    "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/index.html",
+    "publisher": "University of Michigan Library"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 46: contents",
+    "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html",
+    "publisher": "University of Michigan Library"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "met_apostles",
+   "person": "Peter, James and John",
+   "how": "Paul says that he stayed with Peter for fifteen days and met James, the brother of Jesus. Later he met John.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Paul says that he stayed with Peter for fifteen days and met James, the brother of Jesus. Later he met John.",
+     "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
+     "publisher": "Bible Gateway (World English Bible)"
+    },
+    {
+     "field": "link",
+     "text": "Paul met James, Cephas (Peter) and John.",
+     "url": "https://www.biblegateway.com/passage/?search=Galatians+2%3A9&version=WEB",
+     "publisher": "Bible Gateway (World English Bible)"
+    }
+   ]
+  },
   "short_title": "Romans"
  },
  {
@@ -274,13 +422,13 @@
   "author": "Paul",
   "kind": "primary",
   "category": "new_testament",
-  "date_start": 52,
-  "date_end": 62,
-  "date_note": "Dates run from 52 to about 62 CE. The date depends on where Paul was in prison.",
-  "date_url": "https://en.wikipedia.org/wiki/Epistle_to_the_Philippians",
+  "date_start": 50,
+  "date_end": 60,
+  "date_note": "Estimated at 50 to 60 CE.",
+  "date_url": "https://www.earlychristianwritings.com/philippians.html",
   "gap_years": [
-   22,
-   32
+   20,
+   30
   ],
   "language": "Koine Greek",
   "reference": "Philippians 2:6-8",
@@ -297,15 +445,19 @@
    "name": "Papyrus 46",
    "date_start": 175,
    "date_end": 225,
-   "url": "https://en.wikipedia.org/wiki/Papyrus_46"
+   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+   "held_by": "Chester Beatty Library, Dublin, and University of Michigan",
+   "contains": "86 leaves of the letters of Paul and Hebrews",
+   "image_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+   "note": "This is the oldest known large copy of the letters of Paul."
   },
   "disputes": [],
   "footnotes": [
    {
     "field": "date",
-    "text": "Dates run from 52 to about 62 CE. The date depends on where Paul was in prison.",
-    "url": "https://en.wikipedia.org/wiki/Epistle_to_the_Philippians",
-    "publisher": "Wikipedia"
+    "text": "Estimated at 50 to 60 CE.",
+    "url": "https://www.earlychristianwritings.com/philippians.html",
+    "publisher": "Early Christian Writings"
    },
    {
     "field": "quote",
@@ -327,11 +479,44 @@
    },
    {
     "field": "earliest_manuscript",
-    "text": "Papyrus 46",
-    "url": "https://en.wikipedia.org/wiki/Papyrus_46",
-    "publisher": "Wikipedia"
+    "text": "Papyrus 46: date",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 46: place",
+    "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/index.html",
+    "publisher": "University of Michigan Library"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 46: contents",
+    "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html",
+    "publisher": "University of Michigan Library"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "met_apostles",
+   "person": "Peter, James and John",
+   "how": "Paul says that he stayed with Peter for fifteen days and met James, the brother of Jesus. Later he met John.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Paul says that he stayed with Peter for fifteen days and met James, the brother of Jesus. Later he met John.",
+     "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
+     "publisher": "Bible Gateway (World English Bible)"
+    },
+    {
+     "field": "link",
+     "text": "Paul met James, Cephas (Peter) and John.",
+     "url": "https://www.biblegateway.com/passage/?search=Galatians+2%3A9&version=WEB",
+     "publisher": "Bible Gateway (World English Bible)"
+    }
+   ]
+  },
   "short_title": "Philippians"
  },
  {
@@ -357,13 +542,17 @@
   "featured": false,
   "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A43-46&version=WEB",
   "summary": "The shortest gospel. It tells of the baptism, teaching, healings, temple incident, crucifixion, burial and empty tomb.",
-  "scholar_view": "The author is not named in the text, and scholars debate who the author was.",
+  "scholar_view": "The author is not known with certainty. Marilyn Mellowes says that we will never know the real identity of the writer.",
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Papyrus 137",
    "date_start": 150,
    "date_end": 250,
-   "url": "https://en.wikipedia.org/wiki/Papyrus_137"
+   "url": "https://en.wikipedia.org/wiki/Papyrus_137",
+   "held_by": "Sackler Library, Oxford",
+   "contains": "Mark 1:7-9 and 1:16-18",
+   "image_url": null,
+   "note": "A fragment only. Papyrus 45, from the third century, has more of Mark."
   },
   "disputes": [],
   "footnotes": [
@@ -375,9 +564,9 @@
    },
    {
     "field": "date",
-    "text": "Rafael Rodriguez says that most scholars choose 65 to 70 CE and many others 71 to 75.",
-    "url": "https://en.wikipedia.org/wiki/Gospel_of_Mark",
-    "publisher": "Wikipedia"
+    "text": "PBS Frontline says about the year 70.",
+    "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/story/mmfour.html",
+    "publisher": "PBS Frontline (Marilyn Mellowes)"
    },
    {
     "field": "quote",
@@ -393,17 +582,38 @@
    },
    {
     "field": "scholar_view",
-    "text": "The author is not named in the text, and scholars debate who the author was.",
-    "url": "https://en.wikipedia.org/wiki/Gospel_of_Mark",
+    "text": "The author is not known with certainty. Marilyn Mellowes says that we will never know the real identity of the writer.",
+    "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/story/mmfour.html",
+    "publisher": "PBS Frontline (Marilyn Mellowes)"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 137: date",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_137",
     "publisher": "Wikipedia"
    },
    {
     "field": "earliest_manuscript",
-    "text": "Papyrus 137",
+    "text": "Papyrus 137: place",
     "url": "https://en.wikipedia.org/wiki/Papyrus_137",
     "publisher": "Wikipedia"
    }
-  ]
+  ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "met_apostles",
+   "person": "Peter",
+   "how": "The text gives no author. Papias, in about 110 to 140 CE, says that Mark wrote down what Peter taught.",
+   "certainty": "early tradition",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "The text gives no author. Papias, in about 110 to 140 CE, says that Mark wrote down what Peter taught.",
+     "url": "https://www.newadvent.org/fathers/250103.htm",
+     "publisher": "New Advent"
+    }
+   ]
+  }
  },
  {
   "id": "matthew",
@@ -433,8 +643,12 @@
   "earliest_manuscript": {
    "name": "Papyrus 104",
    "date_start": 100,
-   "date_end": 200,
-   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P104"
+   "date_end": 199,
+   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P104",
+   "held_by": "Sackler Library, Oxford",
+   "contains": "A few verses of Matthew 21",
+   "image_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P104",
+   "note": "A fragment only."
   },
   "disputes": [
    {
@@ -451,9 +665,9 @@
    },
    {
     "field": "date",
-    "text": "The usual date is 80 to 90 CE.",
-    "url": "https://en.wikipedia.org/wiki/Gospel_of_Matthew",
-    "publisher": "Wikipedia"
+    "text": "PBS Frontline says about 85 CE.",
+    "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/story/mmfour.html",
+    "publisher": "PBS Frontline (Marilyn Mellowes)"
    },
    {
     "field": "quote",
@@ -468,18 +682,39 @@
     "publisher": "Bible Gateway (World English Bible)"
    },
    {
-    "field": "earliest_manuscript",
-    "text": "Papyrus 104",
-    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P104",
-    "publisher": "Center for the Study of New Testament Manuscripts"
-   },
-   {
     "field": "dispute",
     "text": "N. T. Wright and John Wenham argue for a date in the 40s or 50s.",
     "url": "https://en.wikipedia.org/wiki/Gospel_of_Matthew",
     "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 104: date",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P104",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 104: place",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P104",
+    "publisher": "Center for the Study of New Testament Manuscripts"
    }
-  ]
+  ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "unknown",
+   "person": "Matthew",
+   "how": "The text gives no author. Church tradition names the apostle Matthew, but we have no proof.",
+   "certainty": "early tradition",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "The text gives no author. Church tradition names the apostle Matthew, but we have no proof.",
+     "url": "https://www.newadvent.org/fathers/0103301.htm",
+     "publisher": "New Advent"
+    }
+   ]
+  }
  },
  {
   "id": "luke",
@@ -508,9 +743,13 @@
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Papyrus 4",
-   "date_start": 150,
-   "date_end": 300,
-   "url": "https://en.wikipedia.org/wiki/Papyrus_4"
+   "date_start": 200,
+   "date_end": 299,
+   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P4",
+   "held_by": "National Library of France, Paris",
+   "contains": "Parts of Luke",
+   "image_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P4",
+   "note": "Papyrus 75 has a large part of Luke."
   },
   "disputes": [
    {
@@ -527,9 +766,9 @@
    },
    {
     "field": "date",
-    "text": "The most common date is about 80 to 90 CE.",
-    "url": "https://en.wikipedia.org/wiki/Gospel_of_Luke",
-    "publisher": "Wikipedia"
+    "text": "PBS Frontline says 85 to 95 CE.",
+    "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/story/mmfour.html",
+    "publisher": "PBS Frontline (Marilyn Mellowes)"
    },
    {
     "field": "quote",
@@ -544,18 +783,39 @@
     "publisher": "Bible Gateway (World English Bible)"
    },
    {
-    "field": "earliest_manuscript",
-    "text": "Papyrus 4",
-    "url": "https://en.wikipedia.org/wiki/Papyrus_4",
-    "publisher": "Wikipedia"
-   },
-   {
     "field": "dispute",
     "text": "Most critical scholars think that Luke is wrong about the census of Quirinius.",
     "url": "https://en.wikipedia.org/wiki/Census_of_Quirinius",
     "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 4: date",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P4",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 4: place",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P4",
+    "publisher": "Center for the Study of New Testament Manuscripts"
    }
-  ]
+  ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "met_apostles",
+   "person": "People who saw Jesus",
+   "how": "The author says that he used reports from eyewitnesses. He does not give his name, and he does not say that he saw Jesus.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "The author says that he used reports from eyewitnesses. He does not give his name, and he does not say that he saw Jesus.",
+     "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A1-4&version=WEB",
+     "publisher": "Bible Gateway (World English Bible)"
+    }
+   ]
+  }
  },
  {
   "id": "acts",
@@ -586,7 +846,11 @@
    "name": "Papyrus 29",
    "date_start": 200,
    "date_end": 299,
-   "url": "https://en.wikipedia.org/wiki/Papyrus_29"
+   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P29",
+   "held_by": "Bodleian Library, Oxford",
+   "contains": "A few verses of Acts 26",
+   "image_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P29",
+   "note": "A fragment only."
   },
   "disputes": [],
   "footnotes": [
@@ -616,11 +880,38 @@
    },
    {
     "field": "earliest_manuscript",
-    "text": "Papyrus 29",
-    "url": "https://en.wikipedia.org/wiki/Papyrus_29",
-    "publisher": "Wikipedia"
+    "text": "Papyrus 29: date",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P29",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 29: place",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P29",
+    "publisher": "Center for the Study of New Testament Manuscripts"
    }
-  ]
+  ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "met_apostles",
+   "person": "Paul and James",
+   "how": "The author writes \"we\" about journeys with Paul and a visit to James. Scholars disagree on what \"we\" means.",
+   "certainty": "scholars infer",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "The author writes \"we\" about journeys with Paul and a visit to James. Scholars disagree on what \"we\" means.",
+     "url": "https://www.biblegateway.com/passage/?search=Acts+21%3A17-18&version=WEB",
+     "publisher": "Bible Gateway (World English Bible)"
+    },
+    {
+     "field": "link",
+     "text": "An earlier \"we\" passage.",
+     "url": "https://www.biblegateway.com/passage/?search=Acts+16%3A10&version=WEB",
+     "publisher": "Bible Gateway (World English Bible)"
+    }
+   ]
+  }
  },
  {
   "id": "john",
@@ -651,7 +942,11 @@
    "name": "Papyrus 52",
    "date_start": 100,
    "date_end": 225,
-   "url": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52"
+   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P52",
+   "held_by": "John Rylands Library, Manchester",
+   "contains": "John 18:31-33 and 18:37-38",
+   "image_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P52",
+   "note": "A fragment only. Papyrus 66 has most of John."
   },
   "disputes": [],
   "footnotes": [
@@ -687,11 +982,38 @@
    },
    {
     "field": "earliest_manuscript",
-    "text": "Papyrus 52",
-    "url": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
-    "publisher": "Wikipedia"
+    "text": "Papyrus 52: date",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P52",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 52: place",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P52",
+    "publisher": "Center for the Study of New Testament Manuscripts"
    }
-  ]
+  ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "unknown",
+   "person": "A disciple whom Jesus loved",
+   "how": "The text says that a disciple who saw the events wrote them. It does not name him, and scholars disagree on who he was.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "The text says that a disciple who saw the events wrote them. It does not name him, and scholars disagree on who he was.",
+     "url": "https://www.biblegateway.com/passage/?search=John+21%3A24&version=WEB",
+     "publisher": "Bible Gateway (World English Bible)"
+    },
+    {
+     "field": "link",
+     "text": "Scholars do not agree on the name.",
+     "url": "https://en.wikipedia.org/wiki/Gospel_of_John",
+     "publisher": "Wikipedia"
+    }
+   ]
+  }
  },
  {
   "id": "hebrews",
@@ -722,7 +1044,11 @@
    "name": "Papyrus 46",
    "date_start": 175,
    "date_end": 225,
-   "url": "https://en.wikipedia.org/wiki/Papyrus_46"
+   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+   "held_by": "Chester Beatty Library, Dublin, and University of Michigan",
+   "contains": "86 leaves of the letters of Paul and Hebrews",
+   "image_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+   "note": "This is the oldest known large copy of the letters of Paul."
   },
   "disputes": [],
   "footnotes": [
@@ -746,11 +1072,38 @@
    },
    {
     "field": "earliest_manuscript",
-    "text": "Papyrus 46",
-    "url": "https://en.wikipedia.org/wiki/Papyrus_46",
-    "publisher": "Wikipedia"
+    "text": "Papyrus 46: date",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 46: place",
+    "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/index.html",
+    "publisher": "University of Michigan Library"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 46: contents",
+    "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html",
+    "publisher": "University of Michigan Library"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "met_apostles",
+   "person": "People who heard Jesus",
+   "how": "The author is unknown. The text says that people who heard Jesus gave the message to the author.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "The author is unknown. The text says that people who heard Jesus gave the message to the author.",
+     "url": "https://www.biblegateway.com/passage/?search=Hebrews+2%3A3&version=WEB",
+     "publisher": "Bible Gateway (World English Bible)"
+    }
+   ]
+  },
   "short_title": "Hebrews"
  },
  {
@@ -781,8 +1134,12 @@
   "earliest_manuscript": {
    "name": "Papyrus 72",
    "date_start": 200,
-   "date_end": 400,
-   "url": "https://en.wikipedia.org/wiki/Papyrus_72"
+   "date_end": 399,
+   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P72",
+   "held_by": "Vatican Library and Bodmer Library, Cologny",
+   "contains": "1 Peter, 2 Peter and Jude",
+   "image_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P72",
+   "note": null
   },
   "disputes": [
    {
@@ -810,18 +1167,45 @@
     "publisher": "Bible Gateway (World English Bible)"
    },
    {
-    "field": "earliest_manuscript",
-    "text": "Papyrus 72",
-    "url": "https://en.wikipedia.org/wiki/Papyrus_72",
-    "publisher": "Wikipedia"
-   },
-   {
     "field": "dispute",
     "text": "Bart Ehrman and others reject Peter as the author. Other scholars accept him.",
     "url": "https://en.wikipedia.org/wiki/First_Epistle_of_Peter",
     "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 72: date",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P72",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 72: place",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P72",
+    "publisher": "Center for the Study of New Testament Manuscripts"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "unknown",
+   "person": "Peter",
+   "how": "The text says that Peter wrote it. Many scholars do not accept this.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "The text says that Peter wrote it. Many scholars do not accept this.",
+     "url": "https://www.biblegateway.com/passage/?search=1+Peter+1%3A1&version=WEB",
+     "publisher": "Bible Gateway (World English Bible)"
+    },
+    {
+     "field": "link",
+     "text": "Many scholars doubt it.",
+     "url": "https://en.wikipedia.org/wiki/First_Epistle_of_Peter",
+     "publisher": "Wikipedia"
+    }
+   ]
+  },
   "short_title": "1 Peter"
  },
  {
@@ -830,12 +1214,12 @@
   "author": "The text names Paul. Authorship is disputed",
   "kind": "primary",
   "category": "new_testament",
-  "date_start": 80,
+  "date_start": 100,
   "date_end": 150,
-  "date_note": "Late first century to the first half of the second century CE. The date is earlier if Paul is the author.",
-  "date_url": "https://en.wikipedia.org/wiki/First_Epistle_to_Timothy",
+  "date_note": "Estimated at 100 to 150 CE. The date is earlier if Paul is the author.",
+  "date_url": "https://www.earlychristianwritings.com/1timothy.html",
   "gap_years": [
-   50,
+   70,
    120
   ],
   "language": "Koine Greek",
@@ -864,9 +1248,9 @@
   "footnotes": [
    {
     "field": "date",
-    "text": "Late first century to the first half of the second century CE. The date is earlier if Paul is the author.",
-    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_Timothy",
-    "publisher": "Wikipedia"
+    "text": "Estimated at 100 to 150 CE. The date is earlier if Paul is the author.",
+    "url": "https://www.earlychristianwritings.com/1timothy.html",
+    "publisher": "Early Christian Writings"
    },
    {
     "field": "quote",
@@ -893,6 +1277,21 @@
     "publisher": "Wikipedia"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "unknown",
+   "person": "Paul",
+   "how": "The text names Paul. Many scholars think that a later person wrote it.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Scholars such as Kümmel say that Paul did not write it.",
+     "url": "https://www.earlychristianwritings.com/1timothy.html",
+     "publisher": "Early Christian Writings"
+    }
+   ]
+  },
   "short_title": "1 Timothy"
  },
  {
@@ -923,8 +1322,12 @@
   "earliest_manuscript": {
    "name": "Codex Alexandrinus",
    "date_start": 400,
-   "date_end": 440,
-   "url": "https://en.wikipedia.org/wiki/Codex_Alexandrinus"
+   "date_end": 499,
+   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_02",
+   "held_by": "British Library, London",
+   "contains": "1 Clement, copied after the New Testament",
+   "image_url": "https://manuscripts.csntm.org/manuscript/Group/GA_02",
+   "note": null
   },
   "disputes": [],
   "footnotes": [
@@ -954,11 +1357,50 @@
    },
    {
     "field": "earliest_manuscript",
-    "text": "Codex Alexandrinus",
-    "url": "https://en.wikipedia.org/wiki/Codex_Alexandrinus",
-    "publisher": "Wikipedia"
+    "text": "Codex Alexandrinus: date",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_02",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Codex Alexandrinus: place",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_02",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Codex Alexandrinus: contents",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_02",
+    "publisher": "Center for the Study of New Testament Manuscripts"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "met_apostles",
+   "person": "The apostles",
+   "how": "Irenaeus, in about 180 CE, says that Clement had seen the apostles. The letter itself does not give the name of its author.",
+   "certainty": "early tradition",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Irenaeus, in about 180 CE, says that Clement had seen the apostles. The letter itself does not give the name of its author.",
+     "url": "https://www.newadvent.org/fathers/0103303.htm",
+     "publisher": "New Advent"
+    },
+    {
+     "field": "link",
+     "text": "The letter puts the deaths of Peter and Paul in \"our own generation\".",
+     "url": "https://www.newadvent.org/fathers/1010.htm",
+     "publisher": "New Advent"
+    },
+    {
+     "field": "link",
+     "text": "The letter does not name Clement.",
+     "url": "https://en.wikipedia.org/wiki/First_Epistle_of_Clement",
+     "publisher": "Wikipedia"
+    }
+   ]
+  },
   "short_title": "1 Clement"
  },
  {
@@ -1014,6 +1456,21 @@
     "publisher": "Wikipedia"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "unknown",
+   "person": null,
+   "how": "The author is unknown. We know of no link to an apostle.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "The author is unknown. We know of no link to an apostle.",
+     "url": "https://www.newadvent.org/fathers/0714.htm",
+     "publisher": "New Advent"
+    }
+   ]
+  },
   "short_title": "Didache"
  },
  {
@@ -1069,6 +1526,27 @@
     "publisher": "New Advent"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "knew_their_students",
+   "person": "Polycarp",
+   "how": "Ignatius and Polycarp knew each other by letter: Polycarp says that Ignatius wrote to him. Only later tradition says that Ignatius was a student of John.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Ignatius and Polycarp knew each other by letter: Polycarp says that Ignatius wrote to him. Only later tradition says that Ignatius was a student of John.",
+     "url": "https://www.newadvent.org/fathers/0136.htm",
+     "publisher": "New Advent"
+    },
+    {
+     "field": "link",
+     "text": "Tradition names John as his teacher.",
+     "url": "https://en.wikipedia.org/wiki/Ignatius_of_Antioch",
+     "publisher": "Wikipedia"
+    }
+   ]
+  },
   "short_title": "Ignatius, Trallians"
  },
  {
@@ -1096,7 +1574,16 @@
   "summary": "Ignatius says that Jesus was born of a virgin, was baptized by John, and was nailed to the cross.",
   "scholar_view": null,
   "status": "accepted",
-  "earliest_manuscript": null,
+  "earliest_manuscript": {
+   "name": "Berlin papyrus fragment",
+   "date_start": 400,
+   "date_end": 499,
+   "url": "https://ccel.org/ccel/richardson/fathers.vi.ii.ii.html",
+   "held_by": "Berlin",
+   "contains": "A fragment of the letter to Smyrna",
+   "image_url": null,
+   "note": null
+  },
   "disputes": [],
   "footnotes": [
    {
@@ -1122,8 +1609,41 @@
     "text": "Text: Smyrnaeans 1",
     "url": "https://www.newadvent.org/fathers/0109.htm",
     "publisher": "New Advent"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Berlin papyrus fragment: date",
+    "url": "https://ccel.org/ccel/richardson/fathers.vi.ii.ii.html",
+    "publisher": "Christian Classics Ethereal Library"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Berlin papyrus fragment: place",
+    "url": "https://ccel.org/ccel/richardson/fathers.vi.ii.ii.html",
+    "publisher": "Christian Classics Ethereal Library"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "knew_their_students",
+   "person": "Polycarp",
+   "how": "Ignatius and Polycarp knew each other by letter: Polycarp says that Ignatius wrote to him. Only later tradition says that Ignatius was a student of John.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Ignatius and Polycarp knew each other by letter: Polycarp says that Ignatius wrote to him. Only later tradition says that Ignatius was a student of John.",
+     "url": "https://www.newadvent.org/fathers/0136.htm",
+     "publisher": "New Advent"
+    },
+    {
+     "field": "link",
+     "text": "Tradition names John as his teacher.",
+     "url": "https://en.wikipedia.org/wiki/Ignatius_of_Antioch",
+     "publisher": "Wikipedia"
+    }
+   ]
+  },
   "short_title": "Ignatius, Smyrnaeans"
  },
  {
@@ -1133,12 +1653,12 @@
   "kind": "primary",
   "category": "early_christian",
   "date_start": 100,
-  "date_end": 130,
-  "date_note": "Many scholars give 100 to 120 CE. Dates of 125 or 130 are also common.",
+  "date_end": 140,
+  "date_note": "Estimates run from 100 to 140 CE.",
   "date_url": "https://en.wikipedia.org/wiki/Papias_of_Hierapolis",
   "gap_years": [
    70,
-   100
+   110
   ],
   "language": "Greek",
   "reference": "Eusebius, Church History 3.39.15",
@@ -1156,9 +1676,15 @@
   "footnotes": [
    {
     "field": "date",
-    "text": "Many scholars give 100 to 120 CE. Dates of 125 or 130 are also common.",
+    "text": "Estimates run from 100 to 140 CE. Many scholars say 100 to 120.",
     "url": "https://en.wikipedia.org/wiki/Papias_of_Hierapolis",
     "publisher": "Wikipedia"
+   },
+   {
+    "field": "date",
+    "text": "Another estimate is 110 to 140 CE.",
+    "url": "https://www.earlychristianwritings.com/papias.html",
+    "publisher": "Early Christian Writings"
    },
    {
     "field": "quote",
@@ -1173,6 +1699,27 @@
     "publisher": "New Advent"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "knew_their_students",
+   "person": "Friends of the apostles",
+   "how": "Papias got his information from friends of the apostles, as Eusebius reads his words. Irenaeus says that he heard John himself.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Papias got his information from friends of the apostles, as Eusebius reads his words. Irenaeus says that he heard John himself.",
+     "url": "https://www.newadvent.org/fathers/250103.htm",
+     "publisher": "New Advent"
+    },
+    {
+     "field": "link",
+     "text": "Irenaeus says more.",
+     "url": "https://www.newadvent.org/fathers/250103.htm",
+     "publisher": "New Advent"
+    }
+   ]
+  },
   "short_title": "Papias"
  },
  {
@@ -1228,6 +1775,21 @@
     "publisher": "New Advent"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "unknown",
+   "person": null,
+   "how": "Quadratus does not say that he met an apostle. He says that some people whom Jesus healed lived into his own time.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Quadratus does not say that he met an apostle. He says that some people whom Jesus healed lived into his own time.",
+     "url": "https://www.newadvent.org/fathers/250104.htm",
+     "publisher": "New Advent"
+    }
+   ]
+  },
   "short_title": "Quadratus"
  },
  {
@@ -1288,6 +1850,21 @@
     "publisher": "Wikipedia"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "unknown",
+   "person": null,
+   "how": "Justin does not claim to know an apostle. He uses \"memoirs\" that he says the apostles wrote.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Justin does not claim to know an apostle. He uses \"memoirs\" that he says the apostles wrote.",
+     "url": "https://www.newadvent.org/fathers/0126.htm",
+     "publisher": "New Advent"
+    }
+   ]
+  },
   "short_title": "Justin, Apology"
  },
  {
@@ -1348,6 +1925,21 @@
     "publisher": "Wikipedia"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "unknown",
+   "person": null,
+   "how": "Justin does not claim to know an apostle. He reports a debate with a Jewish man named Trypho.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Justin does not claim to know an apostle. He reports a debate with a Jewish man named Trypho.",
+     "url": "https://www.newadvent.org/fathers/01287.htm",
+     "publisher": "New Advent"
+    }
+   ]
+  },
   "short_title": "Justin, Trypho"
  },
  {
@@ -1385,6 +1977,12 @@
   "footnotes": [
    {
     "field": "date",
+    "text": "Another estimate is 175 to 185 CE.",
+    "url": "https://www.earlychristianwritings.com/irenaeus.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "date",
     "text": "Written between 174 and 189 CE.",
     "url": "https://en.wikipedia.org/wiki/Against_Heresies",
     "publisher": "Wikipedia"
@@ -1408,6 +2006,21 @@
     "publisher": "Wikipedia"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "knew_their_students",
+   "person": "Polycarp",
+   "how": "Irenaeus says that he saw Polycarp when he was young.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Irenaeus says that he saw Polycarp when he was young.",
+     "url": "https://www.newadvent.org/fathers/0103303.htm",
+     "publisher": "New Advent"
+    }
+   ]
+  },
   "short_title": "Irenaeus"
  },
  {
@@ -1478,7 +2091,22 @@
     "url": "https://en.wikipedia.org/wiki/Gospel_of_Thomas",
     "publisher": "Wikipedia"
    }
-  ]
+  ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "unknown",
+   "person": null,
+   "how": "The text names Thomas, but most scholars date it to the second century.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "The text names Thomas, but most scholars date it to the second century.",
+     "url": "https://en.wikipedia.org/wiki/Gospel_of_Thomas",
+     "publisher": "Wikipedia"
+    }
+   ]
+  }
  },
  {
   "id": "gospel-of-peter",
@@ -1549,6 +2177,21 @@
     "publisher": "Wikipedia"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "unknown",
+   "person": null,
+   "how": "The text names Peter, but it is estimated at 70 to 160 CE.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "The text names Peter, but it is estimated at 70 to 160 CE.",
+     "url": "https://www.earlychristianwritings.com/gospelpeter.html",
+     "publisher": "Early Christian Writings"
+    }
+   ]
+  },
   "short_title": "Gospel of Peter"
  },
  {
@@ -1609,6 +2252,21 @@
     "publisher": "Wikipedia"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "unknown",
+   "person": null,
+   "how": "The author is unknown.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "The author is unknown.",
+     "url": "https://en.wikipedia.org/wiki/Egerton_Gospel",
+     "publisher": "Wikipedia"
+    }
+   ]
+  },
   "short_title": "Egerton Gospel"
  },
  {
@@ -1658,6 +2316,21 @@
     "publisher": "New Advent"
    }
   ],
+  "viewpoint": "follower",
+  "link": {
+   "level": "unknown",
+   "person": null,
+   "how": "We know Hegesippus from quotes in Eusebius. We did not find a proved link to an apostle.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "We know Hegesippus from quotes in Eusebius. We did not find a proved link to an apostle.",
+     "url": "https://www.newadvent.org/fathers/250102.htm",
+     "publisher": "New Advent"
+    }
+   ]
+  },
   "short_title": "Hegesippus"
  },
  {
@@ -1683,26 +2356,30 @@
   "featured": true,
   "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
   "summary": "The surviving text says that Jesus was a teacher, did wonderful works, was condemned to the cross by Pilate, and appeared alive on the third day. It also says that he was the Christ.",
-  "scholar_view": "Most scholars think that Josephus wrote a shorter text and that Christian copyists added to it.",
+  "scholar_view": "The main view is that Josephus wrote something short about Jesus and that a Christian changed it later.",
   "status": "disputed",
   "earliest_manuscript": {
    "name": "Ambrosianus 370 (F 128)",
    "date_start": 1000,
    "date_end": 1099,
-   "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
+   "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+   "held_by": "Ambrosian Library, Milan",
+   "contains": "Almost all of the second half of the Antiquities",
+   "image_url": null,
+   "note": "Eusebius quoted the passage about Jesus in the fourth century, much earlier than this copy."
   },
   "disputes": [
    {
-    "text": "Most scholars accept part of this passage and reject phrases such as \"He was the Christ\".",
-    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
+    "text": "Louis Feldman counted 52 scholars from 1937 to 1980: 4 accepted all of it, 6 accepted most of it, 29 found added words, and 13 rejected all of it.",
+    "url": "https://earlychristianwritings.com/testimonium.html"
    },
    {
-    "text": "A minority thinks that Eusebius may have invented part or all of it.",
-    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
+    "text": "Origen, who wrote before Eusebius, says that Josephus \"did not believe in Jesus as the Christ\". This does not agree with the text that we have.",
+    "url": "https://earlychristianwritings.com/testimonium.html"
    },
    {
-    "text": "T. C. Schmidt (2025) argues that Josephus wrote the passage.",
-    "url": "https://josephusandjesus.com"
+    "text": "T. C. Schmidt (2025) argues that Josephus wrote all of it.",
+    "url": "https://hrcak.srce.hr/file/501953"
    }
   ],
   "footnotes": [
@@ -1725,36 +2402,71 @@
     "publisher": "Wikisource"
    },
    {
-    "field": "scholar_view",
-    "text": "Most scholars think that Josephus wrote a shorter text and that Christian copyists added to it.",
+    "field": "earliest_manuscript",
+    "text": "Ambrosianus 370 (F 128): date",
     "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
     "publisher": "Wikipedia"
    },
    {
     "field": "earliest_manuscript",
-    "text": "Ambrosianus 370 (F 128)",
+    "text": "Ambrosianus 370 (F 128): place",
     "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
     "publisher": "Wikipedia"
    },
    {
-    "field": "dispute",
-    "text": "Most scholars accept part of this passage and reject phrases such as \"He was the Christ\".",
-    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
-    "publisher": "Wikipedia"
+    "field": "earliest_manuscript",
+    "text": "The oldest Greek copy is from the eleventh century.",
+    "url": "https://earlychristianwritings.com/testimonium.html",
+    "publisher": "Early Christian Writings (Peter Kirby)"
+   },
+   {
+    "field": "scholar_view",
+    "text": "The main view is that Josephus wrote something short about Jesus and that a Christian changed it later.",
+    "url": "https://hrcak.srce.hr/file/501953",
+    "publisher": "Hrčak open-access journal (review of T. C. Schmidt)"
    },
    {
     "field": "dispute",
-    "text": "A minority thinks that Eusebius may have invented part or all of it.",
-    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
-    "publisher": "Wikipedia"
+    "text": "Louis Feldman counted 52 scholars from 1937 to 1980: 4 accepted all of it, 6 accepted most of it, 29 found added words, and 13 rejected all of it.",
+    "url": "https://earlychristianwritings.com/testimonium.html",
+    "publisher": "Early Christian Writings (Peter Kirby)"
    },
    {
     "field": "dispute",
-    "text": "T. C. Schmidt (2025) argues that Josephus wrote the passage.",
-    "url": "https://josephusandjesus.com",
-    "publisher": "T. C. Schmidt"
+    "text": "Origen, who wrote before Eusebius, says that Josephus \"did not believe in Jesus as the Christ\". This does not agree with the text that we have.",
+    "url": "https://earlychristianwritings.com/testimonium.html",
+    "publisher": "Early Christian Writings (Peter Kirby)"
+   },
+   {
+    "field": "dispute",
+    "text": "T. C. Schmidt (2025) argues that Josephus wrote all of it.",
+    "url": "https://hrcak.srce.hr/file/501953",
+    "publisher": "Hrčak open-access journal (review of T. C. Schmidt)"
+   },
+   {
+    "field": "independence",
+    "text": "Christians copied this text, and most scholars think that they changed it. So it is weak evidence when it stands alone.",
+    "url": "https://hrcak.srce.hr/file/501953",
+    "publisher": "Hrčak open-access journal (review of T. C. Schmidt)"
    }
   ],
+  "viewpoint": "neutral",
+  "independence": "disputed",
+  "independence_note": "Christians copied this text, and most scholars think that they changed it. So it is weak evidence when it stands alone.",
+  "link": {
+   "level": "outside",
+   "person": null,
+   "how": "Josephus was a Jewish writer, born in 37 CE. He was about 25 when James was killed, but he does not say that he met James.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Josephus was a Jewish writer, born in 37 CE. He was about 25 when James was killed, but he does not say that he met James.",
+     "url": "https://www.earlychristianwritings.com/josephus.html",
+     "publisher": "Early Christian Writings"
+    }
+   ]
+  },
   "short_title": "Josephus on Jesus"
  },
  {
@@ -1780,18 +2492,26 @@
   "featured": true,
   "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
   "summary": "Josephus says that the high priest Ananus had James, the brother of Jesus who was called Christ, stoned.",
-  "scholar_view": "Modern scholars largely accept this passage as genuine.",
+  "scholar_view": "Simon Gathercole says that this passage \"is not suspicious\". Most scholars accept it.",
   "status": "accepted",
   "earliest_manuscript": {
    "name": "Ambrosianus 370 (F 128)",
    "date_start": 1000,
    "date_end": 1099,
-   "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
+   "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+   "held_by": "Ambrosian Library, Milan",
+   "contains": "Almost all of the second half of the Antiquities",
+   "image_url": null,
+   "note": "Eusebius quoted the passage about Jesus in the fourth century, much earlier than this copy."
   },
   "disputes": [
    {
     "text": "Richard Carrier argues that the words \"who was called Christ\" came from a note in the margin.",
     "url": "https://en.wikipedia.org/wiki/Christ_myth_theory"
+   },
+   {
+    "text": "Peter Kirby is inclined to reject both passages in Josephus.",
+    "url": "https://earlychristianwritings.com/testimonium.html"
    }
   ],
   "footnotes": [
@@ -1815,23 +2535,64 @@
    },
    {
     "field": "scholar_view",
-    "text": "Modern scholars largely accept this passage as genuine.",
-    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
-    "publisher": "Wikipedia"
-   },
-   {
-    "field": "earliest_manuscript",
-    "text": "Ambrosianus 370 (F 128)",
-    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
-    "publisher": "Wikipedia"
+    "text": "Simon Gathercole says that this passage \"is not suspicious\". Most scholars accept it.",
+    "url": "https://www.theguardian.com/world/2017/apr/14/what-is-the-historical-evidence-that-jesus-christ-lived-and-died",
+    "publisher": "The Guardian (Simon Gathercole, Cambridge)"
    },
    {
     "field": "dispute",
     "text": "Richard Carrier argues that the words \"who was called Christ\" came from a note in the margin.",
     "url": "https://en.wikipedia.org/wiki/Christ_myth_theory",
     "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Ambrosianus 370 (F 128): date",
+    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Ambrosianus 370 (F 128): place",
+    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "Peter Kirby is inclined to reject both passages in Josephus.",
+    "url": "https://earlychristianwritings.com/testimonium.html",
+    "publisher": "Early Christian Writings (Peter Kirby)"
+   },
+   {
+    "field": "independence",
+    "text": "Josephus gives a report about a high priest, not about Christian belief. A Christian source is not needed to explain it. This is our reading.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "scholar_view",
+    "text": "Van Voorst says that most scholars accept it.",
+    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+    "publisher": "Wikipedia"
    }
   ],
+  "viewpoint": "neutral",
+  "independence": "likely independent",
+  "independence_note": "Josephus gives a report about a high priest, not about Christian belief. A Christian source is not needed to explain it. This is our reading.",
+  "link": {
+   "level": "outside",
+   "person": null,
+   "how": "Josephus was a Jewish writer, born in 37 CE. He was about 25 when James was killed, but he does not say that he met James.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Josephus was a Jewish writer, born in 37 CE. He was about 25 when James was killed, but he does not say that he met James.",
+     "url": "https://www.earlychristianwritings.com/josephus.html",
+     "publisher": "Early Christian Writings"
+    }
+   ]
+  },
   "short_title": "Josephus on James"
  },
  {
@@ -1863,7 +2624,11 @@
    "name": "Ambrosianus 370 (F 128)",
    "date_start": 1000,
    "date_end": 1099,
-   "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
+   "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+   "held_by": "Ambrosian Library, Milan",
+   "contains": "Almost all of the second half of the Antiquities",
+   "image_url": null,
+   "note": "Eusebius quoted the passage about Jesus in the fourth century, much earlier than this copy."
   },
   "disputes": [],
   "footnotes": [
@@ -1893,11 +2658,40 @@
    },
    {
     "field": "earliest_manuscript",
-    "text": "Ambrosianus 370 (F 128)",
+    "text": "Ambrosianus 370 (F 128): date",
+    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Ambrosianus 370 (F 128): place",
+    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "independence",
+    "text": "It differs from the gospels, so scholars think that Christians did not add it.",
     "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
     "publisher": "Wikipedia"
    }
   ],
+  "viewpoint": "neutral",
+  "independence": "likely independent",
+  "independence_note": "It differs from the gospels, so scholars think that Christians did not add it.",
+  "link": {
+   "level": "outside",
+   "person": null,
+   "how": "Josephus was a Jewish writer, born in 37 CE. He was about 25 when James was killed, but he does not say that he met James.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Josephus was a Jewish writer, born in 37 CE. He was about 25 when James was killed, but he does not say that he met James.",
+     "url": "https://www.earlychristianwritings.com/josephus.html",
+     "publisher": "Early Christian Writings"
+    }
+   ]
+  },
   "short_title": "Josephus on John"
  },
  {
@@ -1956,8 +2750,31 @@
     "text": "Scholars disagree on how many Talmud passages speak of Jesus of Nazareth.",
     "url": "https://en.wikipedia.org/wiki/Jesus_in_the_Talmud",
     "publisher": "Wikipedia"
+   },
+   {
+    "field": "independence",
+    "text": "Peter Kirby thinks that the passage is an answer to the Christian story.",
+    "url": "https://www.earlychristianwritings.com/talmud.html",
+    "publisher": "Early Christian Writings"
    }
   ],
+  "viewpoint": "opponent",
+  "independence": "possibly repeats Christians",
+  "independence_note": "Peter Kirby thinks that the passage is an answer to the Christian story.",
+  "link": {
+   "level": "outside",
+   "person": null,
+   "how": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+     "url": "https://halakhah.com/sanhedrin/sanhedrin_43.html",
+     "publisher": "Halakhah.com (Soncino Talmud)"
+    }
+   ]
+  },
   "short_title": "Talmud, Sanhedrin 43a"
  },
  {
@@ -2008,8 +2825,31 @@
     "text": "Text: Embassy to Gaius 299-305",
     "url": "http://www.earlyjewishwritings.com/text/philo/book40.html",
     "publisher": "Early Jewish Writings"
+   },
+   {
+    "field": "independence",
+    "text": "Philo lived at the same time as Jesus. This text is about Pilate, not Jesus.",
+    "url": "http://www.earlyjewishwritings.com/text/philo/book40.html",
+    "publisher": "Early Jewish Writings"
    }
   ],
+  "viewpoint": "neutral",
+  "independence": "does not mention Jesus",
+  "independence_note": "Philo lived at the same time as Jesus. This text is about Pilate, not Jesus.",
+  "link": {
+   "level": "outside",
+   "person": null,
+   "how": "He lived at the same time as Jesus, but he wrote in Alexandria. This text does not name Jesus.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "He lived at the same time as Jesus, but he wrote in Alexandria. This text does not name Jesus.",
+     "url": "http://www.earlyjewishwritings.com/text/philo/book40.html",
+     "publisher": "Early Jewish Writings"
+    }
+   ]
+  },
   "short_title": "Philo on Pilate"
  },
  {
@@ -2020,8 +2860,8 @@
   "category": "roman",
   "date_start": 115,
   "date_end": 117,
-  "date_note": "Written about 116 CE.",
-  "date_url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
+  "date_note": "Written in about 115 to 117 CE.",
+  "date_url": "https://www.earlychristianwritings.com/tacitus.html",
   "gap_years": [
    85,
    87
@@ -2038,18 +2878,35 @@
   "scholar_view": "Scholars agree that the passage is genuine and useful as an independent Roman source.",
   "status": "accepted",
   "earliest_manuscript": {
-   "name": "Second Medicean manuscript (Plut. 68.2)",
+   "name": "Second Medicean manuscript",
    "date_start": 1000,
    "date_end": 1099,
-   "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus"
+   "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
+   "held_by": "Laurentian Library, Florence",
+   "contains": "Annals 11-16 and parts of the Histories",
+   "image_url": "https://www.tertullian.org/rpearse/tacitus/index.htm",
+   "note": null
   },
-  "disputes": [],
+  "disputes": [
+   {
+    "text": "Robert Van Voorst thinks that Tacitus most likely learned this from Christians, directly or indirectly.",
+    "url": "https://www.earlychristianwritings.com/tacitus.html"
+   },
+   {
+    "text": "Maurice Goguel thinks that Tacitus used a written source that was not Christian.",
+    "url": "https://www.earlychristianwritings.com/tacitus.html"
+   },
+   {
+    "text": "Tacitus calls Pilate a procurator. The correct title was prefect.",
+    "url": "https://www.earlychristianwritings.com/tacitus.html"
+   }
+  ],
   "footnotes": [
    {
     "field": "date",
-    "text": "Written about 116 CE.",
-    "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
-    "publisher": "Wikipedia"
+    "text": "Written in about 115 to 117 CE.",
+    "url": "https://www.earlychristianwritings.com/tacitus.html",
+    "publisher": "Early Christian Writings"
    },
    {
     "field": "quote",
@@ -2071,11 +2928,58 @@
    },
    {
     "field": "earliest_manuscript",
-    "text": "Second Medicean manuscript (Plut. 68.2)",
+    "text": "Second Medicean manuscript: date",
     "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
     "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Second Medicean manuscript: place",
+    "url": "https://www.tertullian.org/rpearse/tacitus/index.htm",
+    "publisher": "Roger Pearse, tertullian.org"
+   },
+   {
+    "field": "dispute",
+    "text": "Robert Van Voorst thinks that Tacitus most likely learned this from Christians, directly or indirectly.",
+    "url": "https://www.earlychristianwritings.com/tacitus.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "dispute",
+    "text": "Maurice Goguel thinks that Tacitus used a written source that was not Christian.",
+    "url": "https://www.earlychristianwritings.com/tacitus.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "dispute",
+    "text": "Tacitus calls Pilate a procurator. The correct title was prefect.",
+    "url": "https://www.earlychristianwritings.com/tacitus.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "independence",
+    "text": "Tacitus does not name his source. It may be a Roman record, or it may be what Christians said.",
+    "url": "https://www.earlychristianwritings.com/tacitus.html",
+    "publisher": "Early Christian Writings"
    }
   ],
+  "viewpoint": "opponent",
+  "independence": "possibly repeats Christians",
+  "independence_note": "Tacitus does not name his source. It may be a Roman record, or it may be what Christians said.",
+  "link": {
+   "level": "outside",
+   "person": null,
+   "how": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+     "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
+     "publisher": "Wikisource"
+    }
+   ]
+  },
   "short_title": "Tacitus, Annals"
  },
  {
@@ -2129,8 +3033,31 @@
     "text": "The ten-book collection depends on a manuscript from the late fifth century. Only six leaves of it survive.",
     "url": "https://en.wikipedia.org/wiki/Epistulae_(Pliny)",
     "publisher": "Wikipedia"
+   },
+   {
+    "field": "independence",
+    "text": "Pliny learned this when he questioned Christians. So it shows what Christians believed, not a separate report about Jesus.",
+    "url": "https://www.gutenberg.org/files/2811/2811-h/2811-h.htm",
+    "publisher": "Project Gutenberg"
    }
   ],
+  "viewpoint": "opponent",
+  "independence": "repeats Christians",
+  "independence_note": "Pliny learned this when he questioned Christians. So it shows what Christians believed, not a separate report about Jesus.",
+  "link": {
+   "level": "outside",
+   "person": null,
+   "how": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+     "url": "https://www.gutenberg.org/files/2811/2811-h/2811-h.htm",
+     "publisher": "Project Gutenberg"
+    }
+   ]
+  },
   "short_title": "Pliny to Trajan"
  },
  {
@@ -2212,8 +3139,31 @@
     "text": "It is not certain that \"Chrestus\" means Christ. It can be the name of another person.",
     "url": "https://www.earlychristianwritings.com/suetonius.html",
     "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "independence",
+    "text": "He may write about another person with the name Chrestus.",
+    "url": "https://www.earlychristianwritings.com/suetonius.html",
+    "publisher": "Early Christian Writings"
    }
   ],
+  "viewpoint": "opponent",
+  "independence": "unknown",
+  "independence_note": "He may write about another person with the name Chrestus.",
+  "link": {
+   "level": "outside",
+   "person": null,
+   "how": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+     "url": "https://www.gutenberg.org/files/6400/6400-h/6400-h.htm",
+     "publisher": "Project Gutenberg"
+    }
+   ]
+  },
   "short_title": "Suetonius, Claudius"
  },
  {
@@ -2278,8 +3228,31 @@
     "text": "Manuscript from Tours (Paris)",
     "url": "https://en.wikipedia.org/wiki/The_Twelve_Caesars",
     "publisher": "Wikipedia"
+   },
+   {
+    "field": "independence",
+    "text": "He writes about Christians and gives no fact about Jesus.",
+    "url": "https://www.gutenberg.org/files/6400/6400-h/6400-h.htm",
+    "publisher": "Project Gutenberg"
    }
   ],
+  "viewpoint": "opponent",
+  "independence": "unknown",
+  "independence_note": "He writes about Christians and gives no fact about Jesus.",
+  "link": {
+   "level": "outside",
+   "person": null,
+   "how": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+     "url": "https://www.gutenberg.org/files/6400/6400-h/6400-h.htm",
+     "publisher": "Project Gutenberg"
+    }
+   ]
+  },
   "short_title": "Suetonius, Nero"
  },
  {
@@ -2290,8 +3263,8 @@
   "category": "roman",
   "date_start": 73,
   "date_end": 200,
-  "date_note": "Written after 73 CE and before the third century. Most scholars say soon after 73.",
-  "date_url": "https://en.wikipedia.org/wiki/Mara_bar_Serapion_on_Jesus",
+  "date_note": "Written between 73 CE and the third century.",
+  "date_url": "https://www.earlychristianwritings.com/mara.html",
   "gap_years": [
    43,
    170
@@ -2322,9 +3295,9 @@
   "footnotes": [
    {
     "field": "date",
-    "text": "Written after 73 CE and before the third century. Most scholars say soon after 73.",
-    "url": "https://en.wikipedia.org/wiki/Mara_bar_Serapion_on_Jesus",
-    "publisher": "Wikipedia"
+    "text": "Written between 73 CE and the third century.",
+    "url": "https://www.earlychristianwritings.com/mara.html",
+    "publisher": "Early Christian Writings"
    },
    {
     "field": "quote",
@@ -2349,8 +3322,31 @@
     "text": "The letter may refer to Jesus, but it does not name him.",
     "url": "https://en.wikipedia.org/wiki/Mara_bar_Serapion_on_Jesus",
     "publisher": "Wikipedia"
+   },
+   {
+    "field": "independence",
+    "text": "He may have learned this from Christians.",
+    "url": "https://www.earlychristianwritings.com/mara.html",
+    "publisher": "Early Christian Writings"
    }
   ],
+  "viewpoint": "neutral",
+  "independence": "possibly repeats Christians",
+  "independence_note": "He may have learned this from Christians.",
+  "link": {
+   "level": "outside",
+   "person": null,
+   "how": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+     "url": "https://www.newadvent.org/fathers/0863.htm",
+     "publisher": "New Advent"
+    }
+   ]
+  },
   "short_title": "Mara bar Serapion"
  },
  {
@@ -2398,8 +3394,31 @@
     "text": "Text: Peregrinus 11 and 13",
     "url": "https://www.earlychristianwritings.com/text/peregrinus.html",
     "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "independence",
+    "text": "He does not give a source. By that time, Christians were well known.",
+    "url": "https://www.earlychristianwritings.com/text/peregrinus.html",
+    "publisher": "Early Christian Writings"
    }
   ],
+  "viewpoint": "opponent",
+  "independence": "unknown",
+  "independence_note": "He does not give a source. By that time, Christians were well known.",
+  "link": {
+   "level": "outside",
+   "person": null,
+   "how": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+     "url": "https://www.earlychristianwritings.com/text/peregrinus.html",
+     "publisher": "Early Christian Writings"
+    }
+   ]
+  },
   "short_title": "Lucian, Peregrinus"
  },
  {
@@ -2410,8 +3429,8 @@
   "category": "roman",
   "date_start": 170,
   "date_end": 180,
-  "date_note": "Modern scholars say about 170 to 180 CE. Origen quoted it in about 248.",
-  "date_url": "https://en.wikipedia.org/wiki/The_True_Word",
+  "date_note": "Written in about 178 CE. Other estimates run from 170 to 180.",
+  "date_url": "https://www.earlychristianwritings.com/celsus.html",
   "gap_years": [
    140,
    150
@@ -2437,9 +3456,9 @@
   "footnotes": [
    {
     "field": "date",
-    "text": "Modern scholars say about 170 to 180 CE. Origen quoted it in about 248.",
-    "url": "https://en.wikipedia.org/wiki/The_True_Word",
-    "publisher": "Wikipedia"
+    "text": "Written in about 178 CE. Other estimates run from 170 to 180.",
+    "url": "https://www.earlychristianwritings.com/celsus.html",
+    "publisher": "Early Christian Writings"
    },
    {
     "field": "quote",
@@ -2464,8 +3483,31 @@
     "text": "Celsus survives only in the quotations that Origen chose.",
     "url": "https://en.wikipedia.org/wiki/Contra_Celsum",
     "publisher": "Wikipedia"
+   },
+   {
+    "field": "independence",
+    "text": "He wrote about 140 to 150 years after the crucifixion and argued against Christian teaching. We have his words only from Origen, his opponent.",
+    "url": "https://www.earlychristianwritings.com/celsus.html",
+    "publisher": "Early Christian Writings"
    }
   ],
+  "viewpoint": "opponent",
+  "independence": "possibly repeats Christians",
+  "independence_note": "He wrote about 140 to 150 years after the crucifixion and argued against Christian teaching. We have his words only from Origen, his opponent.",
+  "link": {
+   "level": "outside",
+   "person": null,
+   "how": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+     "url": "https://www.newadvent.org/fathers/04161.htm",
+     "publisher": "New Advent"
+    }
+   ]
+  },
   "short_title": "Celsus"
  },
  {
@@ -2524,8 +3566,31 @@
     "text": "No surviving evidence shows that Thallus mentioned Jesus or the crucifixion.",
     "url": "https://en.wikipedia.org/wiki/Thallus_(historian)",
     "publisher": "Wikipedia"
+   },
+   {
+    "field": "independence",
+    "text": "His book is lost. Only a later Christian writer links his words to Jesus.",
+    "url": "https://en.wikipedia.org/wiki/Thallus_(historian)",
+    "publisher": "Wikipedia"
    }
   ],
+  "viewpoint": "neutral",
+  "independence": "unknown",
+  "independence_note": "His book is lost. Only a later Christian writer links his words to Jesus.",
+  "link": {
+   "level": "outside",
+   "person": null,
+   "how": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+     "url": "https://www.newadvent.org/fathers/0614.htm",
+     "publisher": "New Advent"
+    }
+   ]
+  },
   "short_title": "Thallus"
  },
  {
@@ -2584,8 +3649,31 @@
     "text": "Origen himself says that Phlegon confused some facts about Peter and Jesus.",
     "url": "https://www.newadvent.org/fathers/04162.htm",
     "publisher": "New Advent"
+   },
+   {
+    "field": "independence",
+    "text": "His book is lost. We have the claim only from Origen, a Christian.",
+    "url": "https://www.newadvent.org/fathers/04162.htm",
+    "publisher": "New Advent"
    }
   ],
+  "viewpoint": "neutral",
+  "independence": "unknown",
+  "independence_note": "His book is lost. We have the claim only from Origen, a Christian.",
+  "link": {
+   "level": "outside",
+   "person": null,
+   "how": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+   "certainty": "stated in the text",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Not a follower of Jesus. He does not say that he met Jesus or an apostle.",
+     "url": "https://www.newadvent.org/fathers/04162.htm",
+     "publisher": "New Advent"
+    }
+   ]
+  },
   "short_title": "Phlegon"
  },
  {
@@ -2596,8 +3684,8 @@
   "category": "manuscript",
   "date_start": 100,
   "date_end": 225,
-  "date_note": "The first editor said 100-150 CE. A later study says 125-175. Some scholars include the early third century.",
-  "date_url": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
+  "date_note": "Second century CE. The most cautious range runs from about 100 to about 225.",
+  "date_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P52",
   "gap_years": [
    70,
    195
@@ -2618,15 +3706,21 @@
   "footnotes": [
    {
     "field": "date",
-    "text": "The first editor said 100-150 CE. A later study says 125-175. Some scholars include the early third century.",
-    "url": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
-    "publisher": "Wikipedia"
+    "text": "Second century CE. The most cautious range runs from about 100 to about 225.",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P52",
+    "publisher": "Center for the Study of New Testament Manuscripts"
    },
    {
     "field": "date",
-    "text": "The first editor dated it to 100-150 CE.",
-    "url": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
-    "publisher": "Wikipedia"
+    "text": "A date before 100 or after 150 is possible, because handwriting alone cannot give an exact year.",
+    "url": "https://www.historyofinformation.com/detail.php?id=1410",
+    "publisher": "HistoryofInformation.com"
+   },
+   {
+    "field": "date",
+    "text": "Published estimates run from 125 to 160 CE, and some are wider.",
+    "url": "https://www.historyofinformation.com/detail.php?id=1410",
+    "publisher": "HistoryofInformation.com"
    },
    {
     "field": "summary",
@@ -2664,8 +3758,8 @@
   "quote_rights": null,
   "quote_checked": false,
   "featured": false,
-  "url": "https://en.wikipedia.org/wiki/Papyrus_104",
-  "summary": "A small fragment of Matthew. It is one of the oldest known copies of that gospel.",
+  "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P104",
+  "summary": "A small fragment of Matthew from the second century.",
   "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
@@ -2680,8 +3774,8 @@
    {
     "field": "summary",
     "text": "Text: Matthew 21",
-    "url": "https://en.wikipedia.org/wiki/Papyrus_104",
-    "publisher": "Wikipedia"
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P104",
+    "publisher": "Center for the Study of New Testament Manuscripts"
    }
   ]
  },
@@ -2706,7 +3800,7 @@
   "quote_rights": null,
   "quote_checked": false,
   "featured": false,
-  "url": "https://en.wikipedia.org/wiki/Papyrus_90",
+  "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P90",
   "summary": "A fragment of the trial of Jesus before Pilate.",
   "scholar_view": null,
   "status": "accepted",
@@ -2721,9 +3815,9 @@
    },
    {
     "field": "summary",
-    "text": "Text: John 18:36-19:7",
-    "url": "https://en.wikipedia.org/wiki/Papyrus_90",
-    "publisher": "Wikipedia"
+    "text": "Text: Gospel of John",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P90",
+    "publisher": "Center for the Study of New Testament Manuscripts"
    }
   ]
  },
@@ -2788,8 +3882,8 @@
   "category": "manuscript",
   "date_start": 175,
   "date_end": 225,
-  "date_note": "About 175 to 225 CE.",
-  "date_url": "https://en.wikipedia.org/wiki/Papyrus_46",
+  "date_note": "About 200 CE: late second or early third century.",
+  "date_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
   "gap_years": [
    145,
    195
@@ -2810,9 +3904,9 @@
   "footnotes": [
    {
     "field": "date",
-    "text": "About 175 to 225 CE.",
-    "url": "https://en.wikipedia.org/wiki/Papyrus_46",
-    "publisher": "Wikipedia"
+    "text": "About 200 CE: late second or early third century.",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+    "publisher": "Center for the Study of New Testament Manuscripts"
    },
    {
     "field": "summary",
@@ -2831,8 +3925,8 @@
   "category": "manuscript",
   "date_start": 150,
   "date_end": 250,
-  "date_note": "About 150 to 250 CE. Proposals differ.",
-  "date_url": "https://en.wikipedia.org/wiki/Papyrus_66",
+  "date_note": "Second or third century CE. We show 150 to 250.",
+  "date_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P66",
   "gap_years": [
    120,
    220
@@ -2844,8 +3938,8 @@
   "quote_rights": null,
   "quote_checked": false,
   "featured": false,
-  "url": "https://en.wikipedia.org/wiki/Papyrus_66",
-  "summary": "A nearly complete copy of John.",
+  "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P66",
+  "summary": "A large part of a copy of John. Parts of it are in Switzerland, Ireland and Germany.",
   "scholar_view": null,
   "status": "accepted",
   "earliest_manuscript": null,
@@ -2853,15 +3947,15 @@
   "footnotes": [
    {
     "field": "date",
-    "text": "About 150 to 250 CE. Proposals differ.",
-    "url": "https://en.wikipedia.org/wiki/Papyrus_66",
-    "publisher": "Wikipedia"
+    "text": "Second or third century CE. We show 150 to 250.",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P66",
+    "publisher": "Center for the Study of New Testament Manuscripts"
    },
    {
     "field": "summary",
     "text": "Text: Gospel of John",
-    "url": "https://en.wikipedia.org/wiki/Papyrus_66",
-    "publisher": "Wikipedia"
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P66",
+    "publisher": "Center for the Study of New Testament Manuscripts"
    }
   ]
  },
@@ -2963,12 +4057,12 @@
   "kind": "primary",
   "category": "manuscript",
   "date_start": 300,
-  "date_end": 350,
-  "date_note": "About 300 to 350 CE.",
-  "date_url": "https://en.wikipedia.org/wiki/Codex_Vaticanus",
+  "date_end": 399,
+  "date_note": "Fourth century CE.",
+  "date_url": "https://manuscripts.csntm.org/manuscript/Group/GA_03",
   "gap_years": [
    270,
-   320
+   369
   ],
   "language": "Greek",
   "reference": "Most of the Bible",
@@ -2986,9 +4080,9 @@
   "footnotes": [
    {
     "field": "date",
-    "text": "About 300 to 350 CE.",
-    "url": "https://en.wikipedia.org/wiki/Codex_Vaticanus",
-    "publisher": "Wikipedia"
+    "text": "Fourth century CE.",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_03",
+    "publisher": "Center for the Study of New Testament Manuscripts"
    },
    {
     "field": "summary",
@@ -3004,13 +4098,13 @@
   "author": "Unknown copyist",
   "kind": "primary",
   "category": "manuscript",
-  "date_start": 325,
-  "date_end": 425,
-  "date_note": "It was written after about 325 CE. The latest date is less certain.",
-  "date_url": "https://en.wikipedia.org/wiki/Codex_Sinaiticus",
+  "date_start": 300,
+  "date_end": 399,
+  "date_note": "Fourth century CE.",
+  "date_url": "https://manuscripts.csntm.org/manuscript/Group/GA_01",
   "gap_years": [
-   295,
-   395
+   270,
+   369
   ],
   "language": "Greek",
   "reference": "Complete New Testament",
@@ -3028,9 +4122,9 @@
   "footnotes": [
    {
     "field": "date",
-    "text": "It was written after about 325 CE. The latest date is less certain.",
-    "url": "https://en.wikipedia.org/wiki/Codex_Sinaiticus",
-    "publisher": "Wikipedia"
+    "text": "Fourth century CE.",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_01",
+    "publisher": "Center for the Study of New Testament Manuscripts"
    },
    {
     "field": "summary",
@@ -3083,7 +4177,8 @@
     "url": "https://artsandculture.google.com/asset/latin-dedicatory-inscription-mentioning-pontius-pilate-the-procurator-of-judea/SgGV0ad7K8m3BQ",
     "publisher": "Israel Museum (Google Arts & Culture)"
    }
-  ]
+  ],
+  "short_title": "Pilate Stone"
  },
  {
   "id": "caiaphas-ossuary",
@@ -3091,10 +4186,10 @@
   "author": "Archaeological find",
   "kind": "primary",
   "category": "archaeology",
-  "date_start": 18,
+  "date_start": 1,
   "date_end": 70,
-  "date_note": "The tomb is from the Second Temple period, which ended in 70 CE. Caiaphas became high priest in 18 CE.",
-  "date_url": "https://www.livius.org/articles/person/caiaphas/",
+  "date_note": "First century CE.",
+  "date_url": "https://artsandculture.google.com/asset/elaborate-ossuary-of-joseph-son-of-caiaphas/yAGAzBvDJz2-Kg",
   "gap_years": null,
   "language": "Aramaic",
   "reference": "Found in Jerusalem in 1990",
@@ -3103,9 +4198,9 @@
   "quote_rights": null,
   "quote_checked": false,
   "featured": false,
-  "url": "https://en.wikipedia.org/wiki/Caiaphas_ossuary",
+  "url": "https://artsandculture.google.com/asset/elaborate-ossuary-of-joseph-son-of-caiaphas/yAGAzBvDJz2-Kg",
   "summary": "A decorated bone box from a tomb in Jerusalem where the name Caiaphas was found.",
-  "scholar_view": null,
+  "scholar_view": "The Israel Museum says that the name and the rich decoration suggest that this is the Caiaphas of the New Testament.",
   "status": "disputed",
   "earliest_manuscript": null,
   "disputes": [
@@ -3117,9 +4212,9 @@
   "footnotes": [
    {
     "field": "date",
-    "text": "The tomb is from the Second Temple period, which ended in 70 CE. Caiaphas became high priest in 18 CE.",
-    "url": "https://www.livius.org/articles/person/caiaphas/",
-    "publisher": "Livius"
+    "text": "First century CE.",
+    "url": "https://artsandculture.google.com/asset/elaborate-ossuary-of-joseph-son-of-caiaphas/yAGAzBvDJz2-Kg",
+    "publisher": "Israel Museum (Google Arts & Culture)"
    },
    {
     "field": "date",
@@ -3129,15 +4224,21 @@
    },
    {
     "field": "summary",
-    "text": "Text: Found in Jerusalem in 1990",
-    "url": "https://en.wikipedia.org/wiki/Caiaphas_ossuary",
-    "publisher": "Wikipedia"
+    "text": "Museum text",
+    "url": "https://artsandculture.google.com/asset/elaborate-ossuary-of-joseph-son-of-caiaphas/yAGAzBvDJz2-Kg",
+    "publisher": "Israel Museum (Google Arts & Culture)"
    },
    {
     "field": "dispute",
     "text": "Some scholars doubt that this is the high priest named in the gospels.",
     "url": "https://en.wikipedia.org/wiki/Caiaphas_ossuary",
     "publisher": "Wikipedia"
+   },
+   {
+    "field": "scholar_view",
+    "text": "The Israel Museum says that the name and the rich decoration suggest that this is the Caiaphas of the New Testament.",
+    "url": "https://artsandculture.google.com/asset/elaborate-ossuary-of-joseph-son-of-caiaphas/yAGAzBvDJz2-Kg",
+    "publisher": "Israel Museum (Google Arts & Culture)"
    }
   ]
  },
@@ -3150,7 +4251,7 @@
   "date_start": 1,
   "date_end": 70,
   "date_note": "First century CE.",
-  "date_url": "https://en.wikipedia.org/wiki/Jehohanan",
+  "date_url": "https://www.foxnews.com/science/how-jesus-died-ancient-crucifixion-victim-offers-new-clues",
   "gap_years": null,
   "language": "Hebrew inscription",
   "reference": "Found at Giv'at ha-Mivtar, Jerusalem, in 1968",
@@ -3159,7 +4260,7 @@
   "quote_rights": null,
   "quote_checked": false,
   "featured": false,
-  "url": "https://en.wikipedia.org/wiki/Jehohanan",
+  "url": "https://www.foxnews.com/science/how-jesus-died-ancient-crucifixion-victim-offers-new-clues",
   "summary": "The heel bone of a crucified man with the nail still in it. The man was buried in a family tomb.",
   "scholar_view": "James Dunn uses this find as evidence that a crucified person could receive a burial.",
   "status": "accepted",
@@ -3169,14 +4270,14 @@
    {
     "field": "date",
     "text": "First century CE.",
-    "url": "https://en.wikipedia.org/wiki/Jehohanan",
-    "publisher": "Wikipedia"
+    "url": "https://www.foxnews.com/science/how-jesus-died-ancient-crucifixion-victim-offers-new-clues",
+    "publisher": "Fox News"
    },
    {
     "field": "summary",
-    "text": "Text: Found at Giv'at ha-Mivtar, Jerusalem, in 1968",
-    "url": "https://en.wikipedia.org/wiki/Jehohanan",
-    "publisher": "Wikipedia"
+    "text": "Report on the find",
+    "url": "https://www.foxnews.com/science/how-jesus-died-ancient-crucifixion-victim-offers-new-clues",
+    "publisher": "Fox News"
    },
    {
     "field": "scholar_view",
@@ -3917,9 +5018,9 @@
    },
    {
     "field": "summary",
-    "text": "Text: Book",
-    "url": "https://en.wikipedia.org/wiki/Christ_myth_theory",
-    "publisher": "Wikipedia"
+    "text": "Ehrman, who is not a Christian, argues against the claim that Jesus never lived.",
+    "url": "https://www.wusf.org/2012-04-01/did-jesus-exist-a-historian-makes-his-case",
+    "publisher": "NPR / WUSF (Bart Ehrman interview)"
    }
   ]
  },
@@ -4154,9 +5255,9 @@
    },
    {
     "field": "summary",
-    "text": "Text: Book",
-    "url": "https://en.wikipedia.org/wiki/Historical_Jesus",
-    "publisher": "Wikipedia"
+    "text": "Fredriksen accepts the crucifixion as history. She thinks that the prediction of it by Jesus is a later Christian story.",
+    "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/jesus/arrest.html",
+    "publisher": "PBS Frontline"
    }
   ],
   "short_title": "Fredriksen 1999"
@@ -4283,6 +5384,12 @@
     "text": "Text: Book",
     "url": "https://en.wikipedia.org/wiki/Christ_myth_theory",
     "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "John Dickson describes his argument.",
+    "url": "https://www.abc.net.au/news/2014-10-17/dickson-ill-eat-a-page-from-my-bible-if-jesus-didnt-exist/5820620",
+    "publisher": "ABC News, Australia (John Dickson)"
    }
   ],
   "short_title": "Carrier 2014"
@@ -4410,5 +5517,96 @@
     "publisher": "Wikipedia"
    }
   ]
+ },
+ {
+  "id": "polycarp",
+  "title": "Letter to the Philippians",
+  "author": "Polycarp of Smyrna",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 110,
+  "date_end": 140,
+  "date_note": "Estimated at 110 to 140 CE.",
+  "date_url": "https://www.earlychristianwritings.com/polycarp.html",
+  "gap_years": [
+   80,
+   110
+  ],
+  "language": "Greek",
+  "reference": "Polycarp, Philippians 9",
+  "quote": "For they loved not this present world, but Him who died for us, and for our sakes was raised again by God from the dead.",
+  "translation": "Roberts and Donaldson, Ante-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/0136.htm",
+  "summary": "Polycarp says that Jesus died and that God raised him. He names Paul and \"the rest of the apostles\" as examples.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Vaticanus graecus 859",
+   "date_start": 1000,
+   "date_end": 1299,
+   "url": "https://en.wikipedia.org/wiki/Epistle_of_Polycarp_to_the_Philippians",
+   "held_by": "Vatican Library",
+   "contains": "A part of the Greek text. A complete text survives only in Latin.",
+   "image_url": "https://digi.vatlib.it/view/MSS_Vat.gr.859",
+   "note": null
+  },
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 110 to 140 CE.",
+    "url": "https://www.earlychristianwritings.com/polycarp.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "quote",
+    "text": "Polycarp, Philippians 9. Roberts and Donaldson, Ante-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/0136.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Polycarp, Philippians 9",
+    "url": "https://www.newadvent.org/fathers/0136.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Vaticanus graecus 859: date",
+    "url": "https://en.wikipedia.org/wiki/Epistle_of_Polycarp_to_the_Philippians",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Vaticanus graecus 859: place",
+    "url": "https://en.wikipedia.org/wiki/Epistle_of_Polycarp_to_the_Philippians",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Polycarp",
+  "viewpoint": "follower",
+  "link": {
+   "level": "met_apostles",
+   "person": "Apostles, and others who saw Jesus",
+   "how": "Irenaeus says that apostles taught Polycarp. Irenaeus saw Polycarp in his youth.",
+   "certainty": "early tradition",
+   "footnotes": [
+    {
+     "field": "link",
+     "text": "Irenaeus says that apostles taught Polycarp. Irenaeus saw Polycarp in his youth.",
+     "url": "https://www.newadvent.org/fathers/0103303.htm",
+     "publisher": "New Advent"
+    },
+    {
+     "field": "link",
+     "text": "Irenaeus knew Polycarp himself.",
+     "url": "https://www.newadvent.org/fathers/0103303.htm",
+     "publisher": "New Advent"
+    }
+   ]
+  }
  }
 ]

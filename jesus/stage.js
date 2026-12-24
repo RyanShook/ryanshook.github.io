@@ -52,31 +52,57 @@ function robe(y) {
   return [mix(a[1], b[1], t), mix(a[2], b[2], t)];
 }
 
-// Each shape stands in the same place: [size, height above its own zero]
-const PLACE = { star: [.74, .7], manger: [1.05, -1.33], water: [1, -2.3], figure: [1, 1.45], cross: [1, .5], tomb: [1.14, -3.08] };
-const LAMP = [[0, .7, 2.6], [0, -1.6, 1.4], [0, -.9, 1.4], [0, 3.85, 1.7], [0, 2.5, -1.9], [0, -3.7, 1.2]]; // the light in each scene
+// A standing person in a robe, without the arms
+function person(m) {
+  // the robe, folded like paper
+  m.grid(ROBE.map(([y, rx, rz], r) => { const row = []; for (let c = 0; c <= 22; c++) { const a = (c % 22) / 22 * TAU + .07, f = 1 + (c % 2 ? 1 : -1) * (.015 + .105 * Math.pow(r / 7, 1.2)); row.push([Math.cos(a) * rx * f + .05 * Math.sin(r * 1.2), y + (r === 7 ? (c % 2 ? -.04 : .06) : 0), Math.sin(a) * rz * f]); } return row; }));
+  // the cloak across the chest
+  m.grid([0, .16, .34, .52, .70, .86, 1].map((v, r) => [0, .35, .7, 1].map((w, c) => { const x = mix(-.88 + w * .5, 1.0 - w * .06, v), y = mix(1.50 + w * .04, -.55 - w * 1.9, v) - Math.sin(v * Math.PI) * (.2 + w * .34), [rx, rz] = robe(y), k = Math.min(.985, Math.abs(x / (rx * 1.1))); return [x, y, Math.sqrt(1 - k * k) * rz * 1.12 + .09 + (c + r) % 2 * .08]; })));
+  // a head with no features, only planes
+  m.tube([[2.86, .10, .12, .10], [2.76, .26, .30, .10], [2.52, .33, .37, .12], [2.26, .31, .36, .13], [2.04, .24, .30, .16], [1.80, .13, .17, .22]].map(([y, rx, rz, z]) => Array.from({ length: 9 }, (_, c) => { const a = c / 9 * TAU + Math.PI / 2; return [Math.cos(a) * rx, y, z + Math.sin(a) * rz]; })));
+  // hair to the shoulders, open at the front
+  m.grid([[2.98, .05, .05], [2.90, .28, .32], [2.62, .43, .46], [2.24, .47, .48], [1.86, .52, .46], [1.50, .62, .44], [1.24, .56, .40]].map(([y, rx, rz], r) => Array.from({ length: 11 }, (_, c) => { const open = r < 2 ? .25 : .62 + r * .05, a = Math.PI / 2 + open + c / 10 * (TAU - 2 * open), f = 1 + (c % 2 ? .05 : -.05) * r / 4; return [Math.cos(a) * rx * f, y - (r === 6 && c % 2 ? .14 : 0), .06 + Math.sin(a) * rz * f]; })));
+}
 
-const ORDER = ['star', 'manger', 'water', 'figure', 'cross', 'tomb'], LAST = ORDER.length - 1;
+// An open arm with a wide sleeve, on the side s
+function openArm(m, s) {
+  const arm = v => { const q = 1 - v; return [s * (q * q * .80 + 2 * q * v * 1.42 + v * v * 2.20), q * q * 1.12 + 2 * q * v * -.50 + v * v * -.62, 2 * q * v * .15 + v * v * 1.15]; };
+  m.tube([0, .26, .5, .74, .97].map((v, r) => { const [x, y, z] = arm(v), drop = .30 + 1.45 * Math.pow(v, 1.7), ring = []; for (let c = 0; c < 8; c++) { const a = c / 8 * TAU + .39, up = Math.sin(a); ring.push([x - s * (up < 0 ? -up * .42 * v : 0) + s * Math.cos(a) * .04, y + (up > 0 ? up * .27 : up * drop), z + Math.cos(a) * (.26 + .06 * v) - (up < 0 ? -up * .22 * v : 0)]); } return ring; }), false);
+  const [x, y, z] = arm(.97), P = (a, b, c) => [x + s * a, y + b, z + c];
+  const palm = [P(-.15, .13, .02), P(-.15, -.02, .15), P(-.15, -.13, 0), P(-.15, -.02, -.15)], mid = [P(.18, .13, .16), P(.16, .03, .32), P(.18, -.03, .16), P(.24, .05, .0)];
+  m.tube([palm, mid, [P(.46, .16, .28), P(.44, .12, .38), P(.46, .08, .28), P(.52, .12, .18)]]);
+}
+
+// Each shape stands in the same place: [size, height above its own zero]
+const PLACE = { jesus: [1.12, 1.55], manger: [.95, -1.67], water: [1, -2.3], figure: [1, 1.45], cross: [1, .5], tomb: [1.14, -3.08] };
+const LAMP = [[.6, 4.6, 2.4], [0, -1.6, 1.4], [0, -.9, 1.4], [0, 3.85, 1.7], [0, 2.5, -1.9], [0, -3.7, 1.2]]; // the light in each scene
+
+const ORDER = ['jesus', 'manger', 'water', 'figure', 'cross', 'tomb'], LAST = ORDER.length - 1;
 
 const SHAPES = {
-  figure() {
-    const m = mesh();
-    // the robe, folded like paper
-    m.grid(ROBE.map(([y, rx, rz], r) => { const row = []; for (let c = 0; c <= 22; c++) { const a = (c % 22) / 22 * TAU + .07, f = 1 + (c % 2 ? 1 : -1) * (.015 + .105 * Math.pow(r / 7, 1.2)); row.push([Math.cos(a) * rx * f + .05 * Math.sin(r * 1.2), y + (r === 7 ? (c % 2 ? -.04 : .06) : 0), Math.sin(a) * rz * f]); } return row; }));
-    // the cloak across the chest
-    m.grid([0, .16, .34, .52, .70, .86, 1].map((v, r) => [0, .35, .7, 1].map((w, c) => { const x = mix(-.88 + w * .5, 1.0 - w * .06, v), y = mix(1.50 + w * .04, -.55 - w * 1.9, v) - Math.sin(v * Math.PI) * (.2 + w * .34), [rx, rz] = robe(y), k = Math.min(.985, Math.abs(x / (rx * 1.1))); return [x, y, Math.sqrt(1 - k * k) * rz * 1.12 + .09 + (c + r) % 2 * .08]; })));
-    // a head with no features, only planes
-    m.tube([[2.86, .10, .12, .10], [2.76, .26, .30, .10], [2.52, .33, .37, .12], [2.26, .31, .36, .13], [2.04, .24, .30, .16], [1.80, .13, .17, .22]].map(([y, rx, rz, z]) => Array.from({ length: 9 }, (_, c) => { const a = c / 9 * TAU + Math.PI / 2; return [Math.cos(a) * rx, y, z + Math.sin(a) * rz]; })));
-    // hair to the shoulders, open at the front
-    m.grid([[2.98, .05, .05], [2.90, .28, .32], [2.62, .43, .46], [2.24, .47, .48], [1.86, .52, .46], [1.50, .62, .44], [1.24, .56, .40]].map(([y, rx, rz], r) => Array.from({ length: 11 }, (_, c) => { const open = r < 2 ? .25 : .62 + r * .05, a = Math.PI / 2 + open + c / 10 * (TAU - 2 * open), f = 1 + (c % 2 ? .05 : -.05) * r / 4; return [Math.cos(a) * rx * f, y - (r === 6 && c % 2 ? .14 : 0), .06 + Math.sin(a) * rz * f]; })));
-    // open arms with wide sleeves
-    for (const s of [1, -1]) {
-      const arm = v => { const q = 1 - v; return [s * (q * q * .80 + 2 * q * v * 1.42 + v * v * 2.20), q * q * 1.12 + 2 * q * v * -.50 + v * v * -.62, 2 * q * v * .15 + v * v * 1.15]; };
-      m.tube([0, .26, .5, .74, .97].map((v, r) => { const [x, y, z] = arm(v), drop = .30 + 1.45 * Math.pow(v, 1.7), ring = []; for (let c = 0; c < 8; c++) { const a = c / 8 * TAU + .39, up = Math.sin(a); ring.push([x - s * (up < 0 ? -up * .42 * v : 0) + s * Math.cos(a) * .04, y + (up > 0 ? up * .27 : up * drop), z + Math.cos(a) * (.26 + .06 * v) - (up < 0 ? -up * .22 * v : 0)]); } return ring; }), false);
-      const [x, y, z] = arm(.97), P = (a, b, c) => [x + s * a, y + b, z + c];
-      const palm = [P(-.15, .13, .02), P(-.15, -.02, .15), P(-.15, -.13, 0), P(-.15, -.02, -.15)], mid = [P(.18, .13, .16), P(.16, .03, .32), P(.18, -.03, .16), P(.24, .05, .0)];
-      m.tube([palm, mid, [P(.46, .16, .28), P(.44, .12, .38), P(.46, .08, .28), P(.52, .12, .18)]]);
+  // the first shape: he holds out one hand, in front of rays
+  jesus(n) {
+    const m = mesh(); person(m);
+    const unit = v => { const l = Math.hypot(...v); return v.map(x => x / l); }, cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+    openArm(m, -1);
+    { const [from, bend, to, cuff] = [[.78, 1.12, 0], [1.42, -.35, .05], [1.12, -1.75, .95], .84];
+      const at = v => [0, 1, 2].map(k => { const q = 1 - v; return q * q * from[k] + 2 * q * v * bend[k] + v * v * to[k]; });
+      const ring = (v, r, fall = 0, count = 8) => { const c = at(v), t = unit(at(v + .01).map((x, k) => x - at(v - .01)[k])), a = unit(cross(t, [0, 0, 1])), b = cross(t, a); return Array.from({ length: count }, (_, i) => { const u = i / count * TAU + .39, o = [0, 1, 2].map(k => a[k] * Math.cos(u) * r + b[k] * Math.sin(u) * r); return [c[0] + o[0], c[1] + o[1] - (o[1] - o[2] * .4 < 0 ? fall : 0), c[2] + o[2]]; }); };
+      m.tube([0, .25, .5, .75, 1].map(q => ring(Math.max(.02, q * cuff), .27 + .20 * q * q, q ** 3 * .75)), false);
+      m.tube([ring(cuff - .12, .19, 0, 6), ring(.97, .13, 0, 6)]);
+      // the hand: a palm and joined fingers
+      const c = at(.97), t = unit(at(.98).map((x, k) => x - at(.94)[k])), a = unit(cross(t, [0, 0, 1])), b = cross(t, a), slab = (d, w, h) => [[-w, -h], [w, -h], [w, h], [-w, h]].map(([x, y]) => [0, 1, 2].map(k => c[k] + t[k] * d + a[k] * x + b[k] * y));
+      m.tube([slab(0, .11, .08), slab(.20, .18, .08), slab(.42, .17, .07), slab(.72, .10, .04)]);
     }
+    // rays behind the head
+    for (let i = 0; i < 28; i++) { const a = i / 28 * TAU + .11, l = i % 2 ? 1.95 : 2.7, P = (r, d, z) => [Math.cos(a + d) * r, 2.45 + Math.sin(a + d) * r, z]; m.tri(P(1.02, -.055, -.75), P(1.02, .055, -.75), P(l, 0, -.95), GLOW); }
+    m.ground(-6.35, 12);
+    m.bits(Math.min(420, n - m.T.length), () => { const r = 3.2 + Math.pow(R(), .7) * 9, a = R() * TAU; return [Math.cos(a) * r, 1 + Math.sin(a) * r, spread(5) - 2, .14]; });
+    return m.T;
+  },
+  figure() {
+    const m = mesh(); person(m);
+    openArm(m, 1); openArm(m, -1);
     m.ground(-6.35, 12);
     return m.T;
   },
@@ -93,15 +119,14 @@ const SHAPES = {
     m.bits(260, () => [(R() * 2 - 1) * 2.35, -.2 + R() * .3, (R() * 2 - 1) * .95, .36]);
     { const rows = []; for (let r = 0; r <= 6; r++) { const v = r / 6, ra = [.05, .30, .46, .50, .40, .36, .05][r], ring = []; for (let c = 0; c < 8; c++) { const a = c / 8 * TAU + r * .2; ring.push([mix(-1.25, 1.2, v), .22 + Math.sin(a) * ra * .85, Math.cos(a) * ra]); } rows.push(ring); } m.tube(rows, false, GLOW); }
     m.ground(-3.4, 11);
+    // the stable behind it: posts, beams and an open roof
+    for (const x of [-4.1, 4.1]) for (const z of [-2.4, .9]) board([x, -3.4, z], [x, 1.55, z], .15, .15);
+    for (const z of [-2.4, .9]) { board([-4.6, 1.5, z], [4.6, 1.5, z], .13, .13); for (const s of [1, -1]) board([s * 4.9, 1.35, z], [0, 3.25, z], .13, .13); }
+    for (const s of [1, -1]) m.grid([-2.9, -1.4, 0, 1.3].map(z => [5.2, 3.5, 1.75, 0].map(x => [s * x, 3.42 - x * .388 + spread(.1), z])));
+    // the houses of the town
+    for (const [x, z, w, t] of [[-8.6, -6.5, 1.5, 2.3], [-6.2, -8, 1.3, 3.3], [-3.2, -8.6, 1.6, 2.5], [.2, -9, 1.4, 3.1], [3.4, -8.4, 1.5, 2.2], [6.3, -7.6, 1.4, 3.2], [8.9, -6.2, 1.5, 2.4]]) m.tube([-3.5, -3.5 + t].map(y => [[-w, -1.2], [w, -1.2], [w, 1.2], [-w, 1.2]].map(([a, b]) => [x + a, y, z + b])));
     // the star, far above
-    for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4, l = k === 6 ? 1.5 : k % 2 ? .38 : .85, q = d => [Math.cos(a + d) * .15, 4.1 + Math.sin(a + d) * .15, -2]; m.tri(q(-.39), q(.39), [Math.cos(a) * l, 4.1 + Math.sin(a) * l, -2], GLOW); m.tri(q(-.39), q(.39), [0, 4.1, -2], GLOW); }
-    return m.T;
-  },
-  star() {
-    const m = mesh(), tips = [5.0, 2.3, 5.2, 2.3, 5.0, 2.3, 7.4, 2.3], at = (r, a, z = 0) => [Math.cos(a) * r, Math.sin(a) * r, z];
-    tips.forEach((r, k) => { const a = k * Math.PI / 4, l = at(.86, a - Math.PI / 8), n = at(.86, a + Math.PI / 8), tip = at(r, a), half = at(r * .42, a, r * .055 + .18), back = at(r * .42, a, -r * .055 - .18);
-      for (const [h, z] of [[half, .85], [back, -.85]]) { const c = [0, 0, z]; m.tri(c, l, h); m.tri(c, h, n); m.tri(l, tip, h); m.tri(h, tip, n); } });
-    m.bits(900, () => { const r = 2.6 + Math.pow(R(), .7) * 11, a = R() * TAU; return [...at(r, a), .16].toSpliced(2, 1, spread(5) - 2); });
+    for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4, l = k === 6 ? 1.5 : k % 2 ? .38 : .85, q = d => [Math.cos(a + d) * .15, 5.0 + Math.sin(a + d) * .15, -2]; m.tri(q(-.39), q(.39), [Math.cos(a) * l, 5.0 + Math.sin(a) * l, -2], GLOW); m.tri(q(-.39), q(.39), [0, 5.0, -2], GLOW); }
     return m.T;
   },
   water(n) {
@@ -128,7 +153,7 @@ const SHAPES = {
     const open = (x, y) => Math.abs(x) < 1.1 && y < (Math.abs(x) < .5 ? 1.05 : .8);
     m.grid([0, .17, .34, .47, .62, .82, 1].map((l, r) => xs.map(x => { const top = hill(x), rough = r && r < 6 && Math.abs(x) > 1.8 ? 1 : 0; return [x + spread(.3) * rough, low + (top - low) * l + spread(.35) * rough, (1 - l) * 1.1 - l * l * 3.4 - Math.abs(x) * .10 + spread(.7) * rough]; })), 0, f => !open(f.reduce((s, q) => s + q[0], 0) / 3, f.reduce((s, q) => s + q[1], 0) / 3));
     // the doorway and the light in it
-    const arch = w => [[-w, low], [-w, -.7], [-w, 0], ...[.75, .5, .25].map(a => [Math.cos(a * Math.PI) * w, Math.sin(a * Math.PI) * w]), [w, 0], [w, -.7], [w, low]];
+    const arch = w => [[-w, low], [-w, -.7], [-w, 0], ...[.75, .5, .25].map(a => [Math.cos(a * Math.PI), Math.sin(a * Math.PI) * w]), [w, 0], [w, -.7], [w, low]];
     const A = arch(1.02), B = arch(1.42); m.grid([A.map(q => [...q, -.6]), A.map(q => [...q, 1.35]), B.map(q => [...q, 1.25]), B.map(q => [...q, -.3])]);
     A.slice(1).forEach((q, i) => m.tri([0, -.5, -.6], [...A[i], -.6], [...q, -.6], GLOW)); m.tri([0, -.5, -.6], [...A[0], -.6], [...A.at(-1), -.6], GLOW);
     // the round stone, rolled to the side
@@ -147,9 +172,12 @@ function pieces(name, n) {
     cut([a, m, c], Math.ceil(k / 2), e); cut([m, b, c], Math.floor(k / 2), e); };
   // the 4th and 5th numbers give the place in the whole surface, so only its real edges are drawn
   T.forEach(([a, b, c, e], i) => { run += A[i] / sum * (n - T.length); const k = 1 + Math.round(run) - given; given += k - 1; cut([[...a, 1, 0], [...b, 0, 1], [...c, 0, 0]], k, e); });
-  const keyed = out.map(o => [o[0][0][1] + spread(1.6), o]).sort((p, q) => q[0] - p[0]);
+  // Give each piece a place that matches in every shape: from top to bottom in bands, then from left to right.
+  // So the top of one shape becomes the top of the next, and each piece has a short way to go.
+  const mid = (t, k) => (t[0][k] + t[1][k] + t[2][k]) / 3, tall = out.map(o => [mid(o[0], 1) + spread(.3), o]).sort((p, q) => q[0] - p[0]).slice(0, n), keyed = [];
+  for (let i = 0; i < n; i += 180) keyed.push(...tall.slice(i, i + 180).sort((p, q) => mid(p[1][0], 0) - mid(q[1][0], 0)));
   const cen = new Float32Array(n * 12), off = new Float32Array(n * 12);
-  keyed.slice(0, n).forEach(([, [t, e]], i) => { const m = [0, 1, 2].map(k => (t[0][k] + t[1][k] + t[2][k]) / 3); t.forEach((v, j) => { const o = (i * 3 + j) * 4; cen.set([m[0] * size, m[1] * size + rise, m[2] * size, v[3] + e], o); off.set([...[0, 1, 2].map(k => (v[k] - m[k]) * size * 1.012), v[4]], o); }); });
+  keyed.forEach(([, [t, e]], i) => { const m = [0, 1, 2].map(k => (t[0][k] + t[1][k] + t[2][k]) / 3); t.forEach((v, j) => { const o = (i * 3 + j) * 4; cen.set([m[0] * size, m[1] * size + rise, m[2] * size, v[3] + e], o); off.set([...[0, 1, 2].map(k => (v[k] - m[k]) * size * 1.012), v[4]], o); }); });
   return [cen, off];
 }
 
@@ -162,11 +190,11 @@ mat3 turn(vec3 a, float r){ float c=cos(r), s=sin(r), d=1.-c; return mat3(c+a.x*
 void main(){
   float year=info.x, kind=info.y; vec3 axis=normalize(seed.xyz-.5);
   // each piece leaves at its own time and turns on the way
-  float m=clamp(morph*1.7-seed.w*.35-(cenA.y+6.)*.028,0.,1.); m=m*m*m*(m*(m*6.-15.)+10.); float mid=sin(m*3.1416);
+  float m=clamp(morph*1.6-seed.w*.12-(7.-cenA.y)*.034,0.,1.); m=m*m*(3.-2.*m); float mid=sin(m*3.1416);
   float eA=step(1.5,cenA.w), eB=step(1.5,cenB.w);
   vec3 c=mix(cenA.xyz,cenB.xyz,m), o=mix(offA.xyz,offB.xyz,m);
-  c+=(seed.xyz-.5)*vec3(5.,3.,5.)*mid; c.xz=mat2(cos(mid*.6),-sin(mid*.6),sin(mid*.6),cos(mid*.6))*c.xz;
-  o=turn(axis,mid*(2.+seed.x*3.))*o*(1.-mid*.35);
+  c+=(seed.xyz-.5)*vec3(.9,.7,1.6)*mid;
+  o=turn(axis,mid*(.5+seed.x*.9))*o;
   edge=vec4(mix(cenA.w-2.*eA,cenB.w-2.*eB,step(.5,m)), mix(offA.w,offB.w,step(.5,m)), 0., 1.-smoothstep(0.,.12,mid)); edge.z=1.-edge.x-edge.y; glow=mix(eA,eB,m);
   // water waves
   vec3 v=c+o; float r=length(v.xz), w=water*(1.-mid)*step(v.y,-4.4);
@@ -334,7 +362,7 @@ export function initStage({ root, texts, manuscripts, tradColor, onOpen, label }
   root.addEventListener('pointerdown', e => { const r = sticky.getBoundingClientRect(); hover = [e.clientX - r.left, e.clientY - r.top]; });
   root.addEventListener('pointerleave', e => { if (e.pointerType === 'touch') { tx = ty = 0; return; } hover = null; tx = ty = 0; });
   // The shape is locked while the text of one step goes past, and it changes between two steps
-  const target = () => { let v = 0; for (let j = 1; j < steps.length; j++) { const y = steps[j].getBoundingClientRect().top; if (y > h) break; v = j - 1 + Math.min(1, (h - y) / (h * .82)); } return still ? Math.round(v) : v; };
+  const target = () => { let v = 0; for (let j = 1; j < steps.length; j++) { const y = steps[j].getBoundingClientRect().top; if (y > h * 1.4) break; v = j - 1 + Math.min(1, (h * 1.4 - y) / (h * 1.25)); } return still ? Math.round(v) : v; };
 
   function frame(ms) {
     if (!running) return;
@@ -352,7 +380,7 @@ export function initStage({ root, texts, manuscripts, tradColor, onOpen, label }
     const loose = 1 - sm(4.2, 5, q), sway = still ? 0 : Math.sin(clock * .25) * 1.7 * loose;
     eye[0] += sway + mx * (3 * loose + .8); eye[1] -= my * (1.6 * loose + .5);
     const vp = mul(perspective(FOV, aspect, .05, 200), lookAt(eye, at));
-    const form = still ? 1 : sm(0, 1, (clock - born - .2) / 4), gather = sm(4.12, 4.7, q), flow = sm(5.12, 6.02, q), morph = k < LAST ? sm(.22, .82, p - k) : 0;
+    const form = still ? 1 : sm(0, 1, (clock - born - .2) / 4), gather = sm(4.12, 4.7, q), flow = sm(5.12, 6.02, q), morph = k < LAST ? sm(0, 1, p - k) : 0;
     const zoom = sm(5.08, 5.8, q), scale = Math.exp(mix(Math.log(scaleA), Math.log(scaleB), zoom));
     const now = q < 5.05 ? mix(T0, lastYear + 4, sm(4.5, 5.02, q)) : lastYear + 4;
 
@@ -379,7 +407,7 @@ if (gather < 1 || flow > 0) {
 
     // on a narrow screen the text goes over the shape, so the shape gets darker there
     if (!wide) { const j = Math.round(p), r = steps[j].getBoundingClientRect(), deep = steps[j].classList.contains('event') ? sm(.15, .75, -r.top / h) * sm(.2, .7, r.bottom / h) : 0; canvas.style.opacity = 1 - .72 * deep; pause.style.opacity = 1 - deep; pause.inert = deep > .5; } else { canvas.style.opacity = pause.style.opacity = 1; pause.inert = false; }
-    const project = (x, y, z) => { const c = [0, 1, 3].map(r => vp[r] * x + vp[4 + r] * y + vp[8 + r] * z + vp[12 + r]); return [(c[0] / c[2] + 1) / 2 * w, (1 - c[1] / c[2]) / 2 * h]; };
+    const project = (x, y, z) => { const c = [0, 1, 3].map(r => vp[r] * x + vp[4 + r] * y + vp[8 + r] * z + vp[12 + r]); return [(c[0] / c[2] + 1) / 2, (1 - c[1] / c[2]) / 2 * h]; };
     const showL = sm(4.7, 4.9, q) * (1 - sm(5.1, 5.3, q)); layer.style.visibility = showL > .02 ? 'visible' : 'hidden';
     if (showL > .02) for (const n of nodes) {
       const on = n.show && now >= n.s.date_start, flip = n.s.date_end > T0 + (lastYear - T0) * (wide ? .72 : .55);

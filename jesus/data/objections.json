@@ -1,1 +1,375 @@
-[]
+[
+ {
+  "id": "no-one-wrote",
+  "objection": "No one wrote about Jesus while he was alive.",
+  "answer": "That is true of every text that we have. The oldest letters of Paul came about 20 to 30 years after his death, and few historians from that time and place left us any books.",
+  "limit": "Silence does not prove that he lived. It only shows that silence is weak evidence against him.",
+  "source_ids": [
+   "galatians",
+   "1-thessalonians",
+   "philo-pilate"
+  ],
+  "footnotes": [
+   {
+    "field": "answer",
+    "text": "The letters of Paul are dated to about 50 to 60 CE.",
+    "url": "https://www.earlychristianwritings.com/1thessalonians.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "answer",
+    "text": "Don Stewart, a Christian writer, says that no non-Christian text from his lifetime mentions him.",
+    "url": "https://www.blueletterbible.org/faq/don_stewart/don_stewart_186.cfm",
+    "publisher": "Blue Letter Bible (Don Stewart, a Christian writer)"
+   },
+   {
+    "field": "answer",
+    "text": "Few historians of that time left work that we have.",
+    "url": "https://www.blueletterbible.org/faq/don_stewart/don_stewart_186.cfm",
+    "publisher": "Blue Letter Bible (Don Stewart, a Christian writer)"
+   },
+   {
+    "field": "limit",
+    "text": "Skeptics use this silence as an argument.",
+    "url": "https://www.wusf.org/2012-04-01/did-jesus-exist-a-historian-makes-his-case",
+    "publisher": "NPR / WUSF (Bart Ehrman interview)"
+   }
+  ]
+ },
+ {
+  "id": "no-originals",
+  "objection": "We have no original texts, only copies.",
+  "answer": "That is correct: we have copies only. The oldest large copy of the letters of Paul is from about 200 CE, and one small piece of John is from the second century.",
+  "limit": "An early copy shows that the text is old. It does not show that the text is true.",
+  "source_ids": [
+   "papyrus-46",
+   "papyrus-52"
+  ],
+  "footnotes": [
+   {
+    "field": "answer",
+    "text": "Papyrus 46 is from about 200 CE.",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "answer",
+    "text": "The University of Michigan calls it the oldest known copy of the writings of Paul.",
+    "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/index.html",
+    "publisher": "University of Michigan Library"
+   },
+   {
+    "field": "answer",
+    "text": "Papyrus 52 is from the second century.",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P52",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "answer",
+    "text": "The originals of all New Testament books are lost.",
+    "url": "https://www.blueletterbible.org/Comm/stewart_don/faq/words-bible/question15-different-sources-establish-text-of-new-testament.cfm",
+    "publisher": "Blue Letter Bible (Don Stewart)"
+   },
+   {
+    "field": "answer",
+    "text": "A thesis at George Fox University says the same.",
+    "url": "https://digitalcommons.georgefox.edu/wes_theses/271",
+    "publisher": "George Fox University (Henry Karg, 1955)"
+   }
+  ]
+ },
+ {
+  "id": "paul-never-met",
+  "objection": "Paul never met Jesus during his life.",
+  "answer": "That is true. But Paul says that he met Peter, and also James, whom he calls the brother of the Lord.",
+  "limit": "Paul gives few facts about the life of Jesus. He says that he saw Jesus only after the resurrection.",
+  "source_ids": [
+   "galatians",
+   "1-corinthians"
+  ],
+  "footnotes": [
+   {
+    "field": "answer",
+    "text": "Paul stayed with Peter for fifteen days and saw James.",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "answer",
+    "text": "Bart Ehrman uses this as evidence that Jesus lived.",
+    "url": "https://www.wusf.org/2012-04-01/did-jesus-exist-a-historian-makes-his-case",
+    "publisher": "NPR / WUSF (Bart Ehrman interview)"
+   },
+   {
+    "field": "limit",
+    "text": "Paul puts his own meeting with Jesus last, after the resurrection.",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A3-8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ]
+ },
+ {
+  "id": "gospels-copy",
+  "objection": "The Gospels copy each other, so they are one source.",
+  "answer": "Matthew and Luke do use Mark, so they do not count as three full witnesses. But Paul wrote before Mark, and John, Josephus and Tacitus also report his death.",
+  "limit": "Scholars disagree on how independent John is, and Tacitus may repeat Christians.",
+  "source_ids": [
+   "mark",
+   "matthew",
+   "luke",
+   "john",
+   "galatians",
+   "josephus-james",
+   "tacitus-annals"
+  ],
+  "footnotes": [
+   {
+    "field": "answer",
+    "text": "Matthew used Mark as a source.",
+    "url": "https://www.pbs.org/wgbh/pages/frontline/shows/religion/story/mmfour.html",
+    "publisher": "PBS Frontline (Marilyn Mellowes)"
+   },
+   {
+    "field": "answer",
+    "text": "Most scholars think that Mark was first and that the others used it.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Mark",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "answer",
+    "text": "The letters of Paul are earlier: about 50 to 60 CE.",
+    "url": "https://www.earlychristianwritings.com/galatians.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "limit",
+    "text": "Van Voorst thinks that Tacitus learned this from Christians.",
+    "url": "https://www.earlychristianwritings.com/tacitus.html",
+    "publisher": "Early Christian Writings"
+   }
+  ]
+ },
+ {
+  "id": "gospels-late",
+  "objection": "The Gospels were written too late to trust.",
+  "answer": "The Gospel of Mark came about 40 years after his death. Simon Gathercole says that people who saw the events could still be alive.",
+  "limit": "Forty years is enough time for stories to change. Scholars do not accept every detail.",
+  "source_ids": [
+   "mark",
+   "matthew",
+   "luke",
+   "john"
+  ],
+  "footnotes": [
+   {
+    "field": "answer",
+    "text": "Gathercole dates the Gospels from about 40 years after his death.",
+    "url": "https://www.theguardian.com/world/2017/apr/14/what-is-the-historical-evidence-that-jesus-christ-lived-and-died",
+    "publisher": "The Guardian (Simon Gathercole, Cambridge)"
+   },
+   {
+    "field": "answer",
+    "text": "He says that they appeared within the lifetimes of many eyewitnesses.",
+    "url": "https://www.theguardian.com/world/2017/apr/14/what-is-the-historical-evidence-that-jesus-christ-lived-and-died",
+    "publisher": "The Guardian (Simon Gathercole, Cambridge)"
+   },
+   {
+    "field": "limit",
+    "text": "Ehrman says that the Gospels also contain things that are not historical.",
+    "url": "https://www.wusf.org/2012-04-01/did-jesus-exist-a-historian-makes-his-case",
+    "publisher": "NPR / WUSF (Bart Ehrman interview)"
+   }
+  ]
+ },
+ {
+  "id": "josephus-changed",
+  "objection": "Christians changed what Josephus wrote about Jesus.",
+  "answer": "Most scholars agree that they did, in one passage. But a second passage names James as the brother of Jesus, and most scholars accept it.",
+  "limit": "A few writers reject both passages, and our oldest Greek copy is from the eleventh century.",
+  "source_ids": [
+   "josephus-testimonium",
+   "josephus-james",
+   "schmidt-josephus"
+  ],
+  "footnotes": [
+   {
+    "field": "answer",
+    "text": "The main view is that a Christian changed the first passage.",
+    "url": "https://hrcak.srce.hr/file/501953",
+    "publisher": "Hrčak open-access journal (review of T. C. Schmidt)"
+   },
+   {
+    "field": "answer",
+    "text": "Gathercole says that the James passage \"is not suspicious\".",
+    "url": "https://www.theguardian.com/world/2017/apr/14/what-is-the-historical-evidence-that-jesus-christ-lived-and-died",
+    "publisher": "The Guardian (Simon Gathercole, Cambridge)"
+   },
+   {
+    "field": "answer",
+    "text": "Van Voorst says that most scholars accept the James passage.",
+    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "limit",
+    "text": "Peter Kirby is inclined to reject both.",
+    "url": "https://earlychristianwritings.com/testimonium.html",
+    "publisher": "Early Christian Writings (Peter Kirby)"
+   },
+   {
+    "field": "limit",
+    "text": "The oldest Greek copy is from the eleventh century.",
+    "url": "https://earlychristianwritings.com/testimonium.html",
+    "publisher": "Early Christian Writings (Peter Kirby)"
+   }
+  ]
+ },
+ {
+  "id": "tacitus-repeats",
+  "objection": "Tacitus only repeated what Christians told him.",
+  "answer": "That is possible, because he does not name his source. But he despised Christians, and he states the execution under Pilate as a fact.",
+  "limit": "Tacitus wrote about 85 years after the event. He does not prove it alone.",
+  "source_ids": [
+   "tacitus-annals"
+  ],
+  "footnotes": [
+   {
+    "field": "answer",
+    "text": "Tacitus does not name his source.",
+    "url": "https://www.earlychristianwritings.com/tacitus.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "answer",
+    "text": "He calls their religion a destructive superstition.",
+    "url": "https://www.theguardian.com/world/2017/apr/14/what-is-the-historical-evidence-that-jesus-christ-lived-and-died",
+    "publisher": "The Guardian (Simon Gathercole, Cambridge)"
+   },
+   {
+    "field": "answer",
+    "text": "Goguel thinks that his source was not Christian.",
+    "url": "https://www.earlychristianwritings.com/tacitus.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "limit",
+    "text": "Van Voorst thinks that it came from Christians, directly or indirectly.",
+    "url": "https://www.earlychristianwritings.com/tacitus.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "limit",
+    "text": "He wrote in about 116 CE. The 85 years are our calculation.",
+    "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "christian-sources",
+  "objection": "Most of the sources are Christian, so they are biased.",
+  "answer": "They are biased, and historians know this. But several facts were hard for Christians to explain, such as his baptism by John and his death on a cross.",
+  "limit": "This argument supports a few events only. It does not prove the miracles.",
+  "source_ids": [
+   "mark",
+   "josephus-john-baptist",
+   "1-corinthians"
+  ],
+  "footnotes": [
+   {
+    "field": "answer",
+    "text": "The baptism was awkward, because it put John above Jesus.",
+    "url": "https://en.wikipedia.org/wiki/Baptism_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "answer",
+    "text": "Paul says that the cross was an offense to Jews and foolish to Greeks.",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+1%3A23&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "limit",
+    "text": "Only the baptism and the crucifixion have almost universal agreement.",
+    "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "myth",
+  "objection": "Jesus was a myth, like the pagan gods.",
+  "answer": "Almost all scholars of the period reject this, and some of its strongest critics are atheists. A brother whom Paul met does not fit a figure who never lived on earth.",
+  "limit": "A few writers, such as Richard Carrier and Robert Price, still hold it.",
+  "source_ids": [
+   "galatians",
+   "carrier-historicity",
+   "ehrman-did-jesus-exist"
+  ],
+  "footnotes": [
+   {
+    "field": "answer",
+    "text": "Virtually all mainstream scholars of antiquity reject it.",
+    "url": "https://en.wikipedia.org/wiki/Christ_myth_theory",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "answer",
+    "text": "Two main critics, Maurice Casey and Bart Ehrman, are atheists.",
+    "url": "https://www.theguardian.com/world/2017/apr/14/what-is-the-historical-evidence-that-jesus-christ-lived-and-died",
+    "publisher": "The Guardian (Simon Gathercole, Cambridge)"
+   },
+   {
+    "field": "answer",
+    "text": "Paul met James, the brother of the Lord.",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "limit",
+    "text": "Carrier has published the argument with peer review.",
+    "url": "https://www.abc.net.au/news/2014-10-17/dickson-ill-eat-a-page-from-my-bible-if-jesus-didnt-exist/5820620",
+    "publisher": "ABC News, Australia (John Dickson)"
+   },
+   {
+    "field": "limit",
+    "text": "Price thinks that Jesus did not exist.",
+    "url": "https://en.wikipedia.org/wiki/Robert_M._Price",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "no-archaeology",
+  "objection": "No object proves that Jesus lived.",
+  "answer": "That is correct. No find carries his name with certainty, but finds do confirm people and places in his story, such as Pontius Pilate and the Pool of Siloam.",
+  "limit": "These finds show that the setting is real. They do not show that each event happened.",
+  "source_ids": [
+   "pilate-stone",
+   "caiaphas-ossuary",
+   "pool-of-siloam",
+   "yehohanan",
+   "james-ossuary"
+  ],
+  "footnotes": [
+   {
+    "field": "answer",
+    "text": "An inscription from Caesarea names Pontius Pilate.",
+    "url": "https://artsandculture.google.com/asset/latin-dedicatory-inscription-mentioning-pontius-pilate-the-procurator-of-judea/SgGV0ad7K8m3BQ",
+    "publisher": "Israel Museum (Google Arts & Culture)"
+   },
+   {
+    "field": "answer",
+    "text": "Skeptics say that no archaeological evidence for Jesus exists.",
+    "url": "https://www.wusf.org/2012-04-01/did-jesus-exist-a-historian-makes-his-case",
+    "publisher": "NPR / WUSF (Bart Ehrman interview)"
+   },
+   {
+    "field": "limit",
+    "text": "The Israel Museum says that the bone box suggests the Caiaphas of the New Testament.",
+    "url": "https://artsandculture.google.com/asset/elaborate-ossuary-of-joseph-son-of-caiaphas/yAGAzBvDJz2-Kg",
+    "publisher": "Israel Museum (Google Arts & Culture)"
+   }
+  ]
+ }
+]

@@ -32,7 +32,8 @@
     "url": "https://www.wikidata.org/wiki/Q5776",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "birth"
  },
  {
   "id": "nazareth",
@@ -67,7 +68,8 @@
     "url": "https://www.wikidata.org/wiki/Q430776",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "birth"
  },
  {
   "id": "baptism-site",
@@ -103,6 +105,7 @@
     "publisher": "Wikidata"
    }
   ],
+  "event": "baptism",
   "short_title": "Bethany past the Jordan"
  },
  {
@@ -137,7 +140,8 @@
     "url": "https://www.wikidata.org/wiki/Q59174",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "teaching"
  },
  {
   "id": "sea-of-galilee",
@@ -172,7 +176,8 @@
     "url": "https://www.wikidata.org/wiki/Q126982",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "teaching"
  },
  {
   "id": "magdala",
@@ -207,7 +212,8 @@
     "url": "https://www.wikidata.org/wiki/Q4880851",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "teaching"
  },
  {
   "id": "cana-kafr-kanna",
@@ -241,7 +247,8 @@
     "url": "https://www.wikidata.org/wiki/Q2633158",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "teaching"
  },
  {
   "id": "cana-khirbet-qana",
@@ -275,7 +282,8 @@
     "url": "https://www.wikidata.org/wiki/Q17199012",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "teaching"
  },
  {
   "id": "bethsaida",
@@ -309,7 +317,8 @@
     "url": "https://www.wikidata.org/wiki/Q501773",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "teaching"
  },
  {
   "id": "chorazin",
@@ -343,7 +352,8 @@
     "url": "https://www.wikidata.org/wiki/Q2456076",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "teaching"
  },
  {
   "id": "temple-mount",
@@ -378,7 +388,8 @@
     "url": "https://www.wikidata.org/wiki/Q193163",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "crucifixion"
  },
  {
   "id": "bethesda",
@@ -413,7 +424,8 @@
     "url": "https://www.wikidata.org/wiki/Q831297",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "teaching"
  },
  {
   "id": "siloam",
@@ -448,7 +460,8 @@
     "url": "https://www.wikidata.org/wiki/Q1483483",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "teaching"
  },
  {
   "id": "gethsemane",
@@ -482,7 +495,8 @@
     "url": "https://www.wikidata.org/wiki/Q205333",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "crucifixion"
  },
  {
   "id": "golgotha",
@@ -517,7 +531,8 @@
     "url": "https://www.wikidata.org/wiki/Q187702",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "crucifixion"
  },
  {
   "id": "garden-tomb",
@@ -551,7 +566,8 @@
     "url": "https://www.wikidata.org/wiki/Q1494672",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "crucifixion"
  },
  {
   "id": "emmaus-nicopolis",
@@ -585,7 +601,8 @@
     "url": "https://www.wikidata.org/wiki/Q847246",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "resurrection"
  },
  {
   "id": "emmaus-qubeiba",
@@ -619,7 +636,8 @@
     "url": "https://www.wikidata.org/wiki/Q6041947",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "resurrection"
  },
  {
   "id": "caesarea",
@@ -653,7 +671,8 @@
     "url": "https://www.wikidata.org/wiki/Q319242",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "crucifixion"
  },
  {
   "id": "givat-hamivtar",
@@ -687,7 +706,8 @@
     "url": "https://www.wikidata.org/wiki/Q2919853",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "crucifixion"
  },
  {
   "id": "caiaphas-tomb",
@@ -722,6 +742,7 @@
     "publisher": "Wikidata"
    }
   ],
+  "event": "crucifixion",
   "short_title": "Caiaphas tomb"
  },
  {
@@ -756,7 +777,8 @@
     "url": "https://www.wikidata.org/wiki/Q16933094",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "resurrection"
  },
  {
   "id": "sinai",
@@ -791,6 +813,7 @@
     "publisher": "Wikidata"
    }
   ],
+  "event": null,
   "short_title": "St Catherine's, Sinai"
  },
  {
@@ -827,7 +850,8 @@
     "url": "https://www.wikidata.org/wiki/Q622640",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": null
  },
  {
   "id": "nag-hammadi",
@@ -861,7 +885,8 @@
     "url": "https://www.wikidata.org/wiki/Q270754",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": null
  },
  {
   "id": "akhmim",
@@ -895,7 +920,8 @@
     "url": "https://www.wikidata.org/wiki/Q340572",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": null
  },
  {
   "id": "palatine",
@@ -929,7 +955,8 @@
     "url": "https://www.wikidata.org/wiki/Q200642",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "resurrection"
  },
  {
   "id": "rome",
@@ -964,7 +991,8 @@
     "url": "https://www.wikidata.org/wiki/Q220",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": "resurrection"
  },
  {
   "id": "corinth",
@@ -998,7 +1026,8 @@
     "url": "https://www.wikidata.org/wiki/Q1363688",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": null
  },
  {
   "id": "philippi",
@@ -1032,7 +1061,8 @@
     "url": "https://www.wikidata.org/wiki/Q379652",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": null
  },
  {
   "id": "thessalonica",
@@ -1066,7 +1096,8 @@
     "url": "https://www.wikidata.org/wiki/Q17151",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": null
  },
  {
   "id": "antioch",
@@ -1101,7 +1132,8 @@
     "url": "https://www.wikidata.org/wiki/Q200441",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": null
  },
  {
   "id": "hierapolis",
@@ -1135,7 +1167,8 @@
     "url": "https://www.wikidata.org/wiki/Q7428276",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": null
  },
  {
   "id": "lyon",
@@ -1169,6 +1202,7 @@
     "url": "https://www.wikidata.org/wiki/Q456",
     "publisher": "Wikidata"
    }
-  ]
+  ],
+  "event": null
  }
 ]
