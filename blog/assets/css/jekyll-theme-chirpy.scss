@@ -1,0 +1,618 @@
+---
+---
+
+@import 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* ─── design tokens (from design.md) ──────────────────────── */
+/* Inter Tight + JetBrains Mono are loaded via _data/origin/cors.yml so
+   they get a real <link> in <head> (faster than @import inside CSS). */
+
+:root {
+  --rs-accent: #fc5f2b;
+  --rs-accent-soft: #feaf95;
+  --rs-charcoal: #18181b;
+  --rs-text-muted: #71717a;
+  --rs-border: #e4e4e7;
+  --rs-surface: #f4f4f5;
+  --rs-bg: #ffffff;
+
+  --rs-font-sans: "Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+  --rs-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, monospace;
+}
+
+/* ─── Chirpy variable overrides — light ──────────────────────
+ * Chirpy 7.0.1 marks the chosen mode with `data-mode` on <html>.
+ * With `theme_mode: light` in _config.yml, every page renders with
+ * data-mode="light", so this block is the one that drives the look.
+ */
+html[data-mode="light"],
+html:not([data-mode]) {
+  --main-bg: var(--rs-bg);
+  --mask-bg: var(--rs-bg);
+  --main-border-color: var(--rs-border);
+
+  --text-color: var(--rs-charcoal);
+  --text-muted-color: var(--rs-text-muted);
+  --text-muted-hightlight-color: var(--rs-charcoal);
+  --heading-color: var(--rs-charcoal);
+  --label-color: var(--rs-text-muted);
+
+  --link-color: var(--rs-accent);
+  --link-underline-color: var(--rs-accent-soft);
+
+  --blockquote-text-color: var(--rs-text-muted);
+  --blockquote-border-color: var(--rs-accent);
+
+  --button-bg: #ffffff;
+  --btn-border-color: var(--rs-border);
+  --btn-backtotop-color: var(--rs-charcoal);
+  --btn-backtotop-border-color: var(--rs-border);
+  --btn-paginator-text-color: var(--rs-charcoal);
+  --btn-paginator-border-color: var(--rs-border);
+  --btn-patinator-text-color: var(--rs-charcoal);
+  --btn-paginator-hover-color: var(--rs-surface);
+  --btn-box-shadow: rgba(24, 24, 27, 0.05);
+
+  --site-title-color: var(--rs-charcoal);
+  --site-subtitle-color: var(--rs-text-muted);
+  --sidebar-bg: var(--rs-surface);
+  --sidebar-border-color: var(--rs-border);
+  --sidebar-muted-color: var(--rs-text-muted);
+  --sidebar-active-color: var(--rs-charcoal);
+  --sidebar-hover-bg: rgba(252, 95, 43, 0.08);
+  --sidebar-btn-bg: #ffffff;
+  --sidebar-btn-color: var(--rs-text-muted);
+  --avatar-border-color: var(--rs-border);
+
+  --topbar-bg: rgba(255, 255, 255, 0.92);
+  --topbar-text-color: var(--rs-charcoal);
+  --search-border-color: var(--rs-border);
+  --search-icon-color: var(--rs-text-muted);
+  --input-focus-border-color: var(--rs-charcoal);
+
+  --post-list-text-color: var(--rs-text-muted);
+
+  --code-bg: #fafafa;
+  --code-color: var(--rs-charcoal);
+  --code-header-text-color: var(--rs-text-muted);
+  --code-header-muted-color: var(--rs-text-muted);
+  --code-header-icon-color: var(--rs-text-muted);
+  --inline-code-bg: var(--rs-surface);
+  --highlight-bg-color: #fafafa;
+  --highlighter-rouge-color: var(--rs-charcoal);
+  --highlight-lineno-color: var(--rs-text-muted);
+  --filepath-text-color: var(--rs-text-muted);
+
+  --card-bg: #ffffff;
+  --card-hovor-bg: var(--rs-surface);
+  --card-header-bg: var(--rs-surface);
+  --card-border-color: var(--rs-border);
+  --card-shadow: rgba(24, 24, 27, 0.05) 0 2px 6px 0,
+    rgba(228, 228, 231, 0.6) 0 0 0 1px;
+
+  --tag-border: var(--rs-border);
+  --tag-shadow: rgba(0, 0, 0, 0.04);
+  --tag-hover: rgba(252, 95, 43, 0.08);
+  --search-tag-bg: var(--rs-surface);
+
+  --toc-highlight: var(--rs-accent);
+  --toc-popup-border-color: var(--rs-border);
+
+  --categories-border: var(--rs-border);
+  --categories-hover-bg: var(--rs-surface);
+}
+
+/* ─── typography ─────────────────────────────────────────── */
+body,
+.post-content,
+.post-meta,
+.sidebar,
+#sidebar,
+#topbar,
+.navbar,
+input,
+button,
+select,
+textarea {
+  font-family: var(--rs-font-sans) !important;
+  letter-spacing: -0.011em;
+}
+
+h1, h2, h3, h4, h5, h6,
+.site-title,
+.site-subtitle {
+  font-family: var(--rs-font-sans) !important;
+  font-weight: 700;
+  letter-spacing: -0.022em;
+  line-height: 1.15;
+}
+
+.site-title {
+  letter-spacing: -0.024em;
+}
+
+.post h1,
+article h1,
+#post-list .card .card-title {
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+}
+
+code, pre, kbd, samp,
+.highlight,
+.filepath {
+  font-family: var(--rs-font-mono) !important;
+}
+
+/* ─── shape: pills + 16px cards ──────────────────────────── */
+.btn,
+button.btn,
+.paginator .page-item .page-link,
+#search-input,
+.btn-box-shadow {
+  border-radius: 9999px !important;
+}
+
+.card,
+.tag-cloud-tags,
+#search-result-wrapper,
+.popup,
+dialog,
+.preview-img,
+img.preview-img {
+  border-radius: 16px !important;
+}
+
+#topbar-wrapper,
+#topbar {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: saturate(180%) blur(8px);
+  -webkit-backdrop-filter: saturate(180%) blur(8px);
+  border-bottom: 1px solid var(--rs-border);
+}
+
+/* sidebar polish */
+#sidebar .site-title a,
+#sidebar .site-subtitle {
+  font-family: var(--rs-font-sans) !important;
+}
+
+/* avatar: square with subtle rounded corners (overrides Bootstrap
+   .rounded-circle that the theme bakes into sidebar.html) */
+#sidebar #avatar,
+#sidebar #avatar.rounded-circle {
+  border-radius: 8px !important;
+  overflow: hidden;
+  box-shadow: none !important;
+}
+#sidebar #avatar img {
+  border-radius: 8px !important;
+  object-fit: cover;
+}
+#sidebar .nav-link {
+  border-radius: 9999px;
+  margin: 2px 12px;
+  transition: background 120ms ease, color 120ms ease;
+}
+#sidebar .nav-link:hover {
+  background: rgba(252, 95, 43, 0.08);
+  color: var(--rs-accent);
+}
+#sidebar .nav-link.active {
+  background: var(--rs-charcoal);
+  color: #ffffff !important;
+  box-shadow: 0 2px 6px rgba(24, 24, 27, 0.18);
+}
+
+/* tag chips: pill outline */
+.post-tag {
+  border-radius: 9999px !important;
+  padding: 4px 12px !important;
+  font-size: 12px !important;
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  border: 1px solid var(--rs-border);
+  background: transparent;
+  transition: color 120ms ease, border-color 120ms ease, background 120ms ease;
+}
+.post-tag:hover {
+  color: var(--rs-accent) !important;
+  border-color: var(--rs-accent);
+  background: rgba(252, 95, 43, 0.06);
+}
+
+/* code blocks */
+.highlight,
+div.highlighter-rouge {
+  border-radius: 16px !important;
+  box-shadow: 0 2px 2px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--rs-border);
+}
+.highlight pre,
+div.highlighter-rouge pre {
+  border-radius: 0 0 16px 16px !important;
+}
+
+:not(pre) > code {
+  border-radius: 6px !important;
+  padding: 1px 6px !important;
+  font-size: 0.9em;
+}
+
+blockquote {
+  padding: 4px 0 4px 20px !important;
+}
+blockquote.prompt-tip,
+blockquote.prompt-info,
+blockquote.prompt-warning,
+blockquote.prompt-danger {
+  border-radius: 16px !important;
+}
+
+/* post meta + read time */
+.post-meta,
+.post-meta a {
+  font-family: var(--rs-font-mono) !important;
+  font-size: 12px !important;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+/* post listing card */
+#post-list .card-img {
+  border-radius: 16px !important;
+}
+#post-list .card.row {
+  border-radius: 16px;
+  border: 1px solid var(--rs-border);
+  box-shadow: 0 2px 2px rgba(0, 0, 0, 0.05);
+  transition: transform 160ms ease, box-shadow 160ms ease,
+    border-color 160ms ease;
+}
+#post-list .card.row:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(24, 24, 27, 0.08);
+  border-color: var(--rs-accent-soft);
+}
+
+/* Hide preview thumbnail on the listing (image still renders on the
+   post page). When a post has post.image, Chirpy splits the card into
+   a 5/7 grid; collapse to a single full-width body. */
+#post-list .post-preview > .col-md-5 { display: none !important; }
+#post-list .post-preview > .col-md-7 {
+  flex: 0 0 100% !important;
+  max-width: 100% !important;
+}
+
+/* ─── inline mobile Table of Contents ──────────────────────
+ * post.html renders a <details class="rs-toc-mobile"> right between
+ * the header image and the body. Visible only when the right-rail
+ * TOC isn't (Chirpy hides #panel-wrapper below xl breakpoint).
+ * Hide Chirpy's dialog/sticky-bar mechanism on those widths too. */
+.rs-toc-mobile { display: none; }
+
+@media (max-width: 1199.98px) {
+  .rs-toc-mobile {
+    display: block;
+    margin: 24px 0 32px;
+    padding: 0;
+    border: 1px solid var(--rs-border);
+    border-radius: 12px;
+    background: var(--rs-surface);
+    overflow: hidden;
+  }
+  .rs-toc-mobile > summary {
+    padding: 12px 18px;
+    cursor: pointer;
+    list-style: none;
+    font-family: var(--rs-font-mono);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--rs-text-muted);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .rs-toc-mobile > summary::-webkit-details-marker { display: none; }
+  .rs-toc-mobile > summary::after {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-right: 1.5px solid var(--rs-text-muted);
+    border-bottom: 1.5px solid var(--rs-text-muted);
+    transform: rotate(45deg);
+    transition: transform 160ms ease;
+  }
+  .rs-toc-mobile[open] > summary::after { transform: rotate(-135deg); }
+  .rs-toc-mobile #rs-toc-mobile-nav {
+    padding: 8px 18px 16px;
+    border-top: 1px solid var(--rs-border);
+  }
+  .rs-toc-mobile #rs-toc-mobile-nav a {
+    display: block;
+    padding: 4px 0;
+    color: var(--rs-text-muted);
+    border-bottom: none;
+    font-size: 14px;
+  }
+  .rs-toc-mobile #rs-toc-mobile-nav a:hover,
+  .rs-toc-mobile #rs-toc-mobile-nav a.toc-link.active {
+    color: var(--rs-accent) !important;
+  }
+  .rs-toc-mobile #rs-toc-mobile-nav .toc-list { padding-left: 0; list-style: none; margin: 0; }
+  .rs-toc-mobile #rs-toc-mobile-nav .toc-list .toc-list { padding-left: 16px; }
+
+  /* Suppress Chirpy's sticky-bar trigger + popup dialog on these
+     widths since the inline <details> replaces them. */
+  #toc-bar,
+  #toc-solo-trigger,
+  dialog#toc-popup { display: none !important; }
+}
+
+/* link underline subtle */
+.content a:not(.img-link):not(.popup):not(.btn) {
+  text-decoration: none;
+  border-bottom: 1px solid var(--rs-accent-soft);
+  transition: color 120ms ease, border-color 120ms ease;
+}
+.content a:not(.img-link):not(.popup):not(.btn):hover {
+  color: var(--rs-accent);
+  border-bottom-color: var(--rs-accent);
+}
+
+/* ─── landing-page top nav (mirrors ryanshook.org/index.html) ──
+ * Full-width fixed bar across the top. Sidebar pushed down to start
+ * below the bar so the two stack instead of overlapping.
+ */
+#topbar-wrapper.rs-nav,
+.rs-nav {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 1000;
+  height: 64px !important;
+  background: rgba(255, 255, 255, 0.92) !important;
+  backdrop-filter: saturate(180%) blur(8px);
+  -webkit-backdrop-filter: saturate(180%) blur(8px);
+  border-bottom: 1px solid var(--rs-border);
+  padding: 0 24px;
+}
+.rs-nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* Sidebar removed — collapse the left rail and pull main back to 0. */
+#sidebar { display: none !important; }
+#main-wrapper {
+  margin-left: 0 !important;
+  width: 100% !important;
+  padding-top: 64px;
+}
+@media (min-width: 1200px) {
+  #main-wrapper { margin-left: 0 !important; }
+}
+/* Also nudge the back-to-top button up so it doesn't collide with the nav. */
+#back-to-top { z-index: 999; }
+.rs-nav-mark {
+  font-family: var(--rs-font-sans);
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: -0.022em;
+  color: var(--rs-charcoal) !important;
+  text-decoration: none;
+}
+.rs-nav-mark .dot { color: var(--rs-accent); }
+.rs-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.rs-nav-links a:not(.btn) {
+  padding: 8px 14px;
+  border-radius: 9999px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--rs-charcoal);
+  text-decoration: none;
+  border-bottom: none;
+  transition: color 120ms ease, background 120ms ease;
+}
+.rs-nav-links a:not(.btn):hover {
+  color: var(--rs-accent);
+  background: var(--rs-surface);
+}
+.rs-nav-links a.rs-nav-active { color: var(--rs-accent); }
+.rs-nav-links a.accent {
+  color: var(--rs-accent) !important;
+  font-weight: 700;
+}
+.rs-nav-links a.accent:hover {
+  color: var(--rs-accent) !important;
+  background: rgba(252, 95, 43, 0.08) !important;
+}
+.rs-nav-cta.btn.btn-primary,
+a.btn.btn-primary.rs-nav-cta {
+  margin-left: 8px;
+  padding: 10px 18px !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  font-family: var(--rs-font-sans) !important;
+  background: var(--rs-accent) !important;
+  color: #ffffff !important;
+  border: 1px solid var(--rs-accent) !important;
+  border-radius: 9999px !important;
+  min-height: 36px !important;
+  letter-spacing: -0.011em !important;
+  line-height: 1 !important;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+.rs-nav-cta.btn.btn-primary:hover {
+  color: #ffffff !important;
+  box-shadow: 0 6px 16px rgba(252, 95, 43, 0.32);
+  transform: translateY(-1px);
+}
+
+/* Chirpy 7.5+ ships shimmer markup on the listing page but doesn't load
+   home.min.js to remove it once the image is loaded — so the gradient
+   sweep loops forever. Just kill the sweep; the underlying image is
+   already there. */
+.preview-img.shimmer::before,
+.shimmer::before {
+  animation: none !important;
+  display: none !important;
+  background: none !important;
+}
+.preview-img.shimmer,
+.shimmer {
+  background: transparent !important;
+}
+
+/* hide the search markup we keep around for search-loader.html */
+.rs-search-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Mobile: keep only Blog + Contact in the nav (hide Work, Speaking). */
+@media (max-width: 720px) {
+  .rs-nav-links li:nth-child(-n+2) { display: none; }
+}
+
+/* footer: breathing room above + below the social row + credit line */
+#footer,
+footer#footer {
+  margin-top: 64px;
+  padding-bottom: 48px;
+  border-top: 0 !important;
+}
+.footer-stack {
+  gap: 16px;
+}
+.footer-line {
+  font-size: 13px;
+}
+
+/* social icons (bigger; no divider above) */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  font-size: 22px;
+}
+.social-icons a { line-height: 1; }
+.social-icons .fa-lg { font-size: inherit !important; }
+.social-icons a {
+  transition: color 0.3s ease, transform 0.2s ease;
+  display: inline-block;
+}
+.social-icons a:hover,
+.social-icons .fa-x-twitter:hover,
+.social-icons .fa-facebook:hover,
+.social-icons .fa-linkedin:hover,
+.social-icons .fa-instagram:hover {
+  color: var(--rs-accent) !important;
+  transform: translateY(-2px);
+}
+
+/* ─── /partners/ page: card grid ────────────────────────────
+ * Standalone page, not in nav or any collection. Mirrors the
+ * "Cards (competency)" component described in design.md.
+ */
+.partners-intro {
+  font-size: 17px;
+  color: var(--rs-text-muted);
+  max-width: 680px;
+}
+
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin: 32px 0;
+}
+
+@media (max-width: 600px) {
+  .partners-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.partner-card {
+  background: #ffffff;
+  border: 1px solid var(--rs-border);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 2px 2px rgba(0, 0, 0, 0.05);
+  transition: transform 160ms ease, box-shadow 160ms ease,
+    border-color 160ms ease;
+}
+.partner-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(24, 24, 27, 0.08);
+  border-color: var(--rs-accent-soft);
+}
+
+.partner-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  background: var(--rs-surface);
+  padding: 10px;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.partner-logo img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.partner-card h2 {
+  font-size: 22px;
+  margin: 0 0 8px;
+}
+
+.partner-card p {
+  color: var(--rs-text-muted);
+  margin: 0 0 12px;
+}
+
+.partner-card .partner-link {
+  font-family: var(--rs-font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}

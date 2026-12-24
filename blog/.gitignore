@@ -1,0 +1,16 @@
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+.bundle/
+
+.DS_Store
+.firecrawl/
+.playwright-mcp/
+.tmp-screenshots/
+firebase-debug.log
+Gemfile.lock
+
+# Complete-log standard: runtime logs are never committed.
+logs/
