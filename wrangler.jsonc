@@ -4,6 +4,13 @@
   "name": "ryanshook-org",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
+  // A route sits in front of the DNS target, so a smaller pattern gives traffic back to it.
+  "routes": [
+    { "pattern": "ryanshook.org/chokepoints/*", "zone_name": "ryanshook.org" }
+  ],
+  // Needed for the preview build of each pull request.
+  "preview_urls": true,
+  "previews": {},
   "assets": {
     "directory": "./_site",
     "html_handling": "auto-trailing-slash",
