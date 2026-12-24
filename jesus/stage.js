@@ -429,7 +429,7 @@ if (gather < 1 || flow > 0) {
     set(core, { time: clock, px: dpr, cy: 0, cz: 0, core: mix(0, mix(1, .34, sm(4.7, 5.1, q)), gather) }); draw(core, 3);
 
     // on a narrow screen the text goes over the shape, so the shape gets darker there
-    if (!wide) { const j = Math.round(p), text = steps[j].closest('.step'), r = text.getBoundingClientRect(), deep = text.classList.contains('event') ? sm(.15, .75, -r.top / h) * sm(.2, .7, r.bottom / h) : 0; canvas.style.opacity = 1 - .72 * deep; pause.style.opacity = 1 - deep; pause.inert = deep > .5; } else { canvas.style.opacity = pause.style.opacity = 1; pause.inert = false; }
+    if (!wide) { const j = Math.round(p), text = steps[j].closest('.step'), r = text.getBoundingClientRect(), deep = steps[j].matches('.turn') ? sm(.55, 1, steps[j].getBoundingClientRect().top / h) * .9 : text.classList.contains('event') ? sm(.15, .75, -r.top / h) * sm(.2, .7, r.bottom / h) : 0; canvas.style.opacity = 1 - .72 * deep; pause.style.opacity = 1 - deep; pause.inert = deep > .5; } else { canvas.style.opacity = pause.style.opacity = 1; pause.inert = false; }
     const project = (x, y, z) => { const c = [0, 1, 3].map(r => vp[r] * x + vp[4 + r] * y + vp[8 + r] * z + vp[12 + r]); return [(c[0] / c[2] + 1) / 2 * w, (1 - c[1] / c[2]) / 2 * h]; };
     const showL = sm(4.7, 4.9, q) * (1 - sm(5.1, 5.3, q)); layer.style.visibility = showL > .02 ? 'visible' : 'hidden';
     if (showL > .02) for (const n of nodes) {

@@ -169,10 +169,12 @@ function plot(box, { groups, x0, x1, ticks, life, dark }) {
         r.end && h('span', { class: 'bar end', style: `left:${px(r.end[0])}%;width:${px(r.end[1]) - px(r.end[0])}%` }),
         r.tag && h('span', { class: left ? 'tag left' : 'tag', style: left ? `left:${px(r.end ? r.end[0] : first)}%` : `left:${px(s)}%;margin-left:6px` }, r.tag)));
   };
+  // a long group shows its first rows, and a button opens the others
+  const more = rest => { const box = h('div', { hidden: true }, rest.map(row)), b = h('button', { class: 'chip showmore', type: 'button', 'aria-expanded': 'false', on: () => { box.hidden = !box.hidden; b.setAttribute('aria-expanded', String(!box.hidden)); b.textContent = box.hidden ? `Show ${rest.length} more` : 'Show fewer'; } }, `Show ${rest.length} more`); return [box, b]; };
   const cursor = h('span', { class: 'cursor', hidden: true }, h('b'));
   const grid = h('div', { class: 'grid' }, life && h('span', { class: 'life', style: `left:${px(life[0])}%;width:${px(life[1]) - px(life[0])}%` }), ticks.map(t => h('i', { style: `left:${px(t)}%` })), cursor);
   const el = h('div', { class: 'plot' }, grid,
-    groups.map(g => [g.title && h('div', { class: 'group' }, h('span', { class: 'dot', style: `--c:${g.c}` }), g.title), g.rows.map(row)]),
+    groups.map(g => [g.title && h('div', { class: 'group' }, h('span', { class: 'dot', style: `--c:${g.c}` }), g.title), g.rows.length > SHORT + 2 ? [g.rows.slice(0, SHORT).map(row), more(g.rows.slice(SHORT))] : g.rows.map(row)]),
     h('div', { class: 'axis', 'aria-hidden': 'true' }, h('div', {}, ticks.map(t => h('span', { style: `left:${px(t)}%` }, x0 >= 1500 ? t : year(t))))));
   el.addEventListener('pointermove', e => {
     const r = grid.getBoundingClientRect(), f = (e.clientX - r.left) / r.width; cursor.hidden = f < 0 || f > 1;
@@ -182,6 +184,7 @@ function plot(box, { groups, x0, x1, ticks, life, dark }) {
   box.replaceChildren(el); watcher.observe(el);
 }
 
+const SHORT = 5;
 const N = rows => rows.reduce((s, m) => s + m.papyri + m.majuscules + m.minuscules + m.lectionaries, 0);
 // The data uses CE and BCE. The page uses AD and BC. Quotes stay as they are.
 const era = (v, k) => typeof v === 'string' ? (/quote|url|^id$|_id$/.test(k) ? v : v.replace(/(\d+s?(?:(?:-| to | or |\/)\d+)*) CE\b/g, 'AD $1').replace(/\bBCE\b/g, 'BC')) : Array.isArray(v) ? v.map(x => era(x, k)) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([a, b]) => [a, era(b, a)])) : v;
@@ -267,12 +270,13 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
       box.firstChild.after(use); return box;
     };
     const side = w => byId.get(w.ids[0]).viewpoint === 'follower', christian = sources.filter(s => trad(s) === 'christian').map(s => s.id), gospels = ['mark', 'matthew', 'luke', 'john'];
+    const set = (id, title, list) => fold(`writers-${id}`, title, h('span', { class: 'agree' }, `${list.length} writers: ${list.map(w => w.name).join(', ')}`), list.map(one), false, 'claim set');
     const pick = (label, ids) => h('button', { class: 'chip', type: 'button', on: () => { out.clear(); leave(ids, true); } }, label);
     $('witnesses').firstElementChild.append(h('div', { class: 'evidence' },
       h('div', { class: 'tally' }, h('h3', {}, 'What your selection supports'), KEY.map(i => claimAt.get(i)).filter(Boolean).map(c => { const n = h('b'); const e = h('p', {}, n, h('span', {}, c.statement)); redo.push(() => { const k = stands(c); n.textContent = k; e.classList.toggle('none', !k); }); return e; }),
         h('p', { class: 'small' }, 'The number is how many of your sources support the statement.')),
       h('div', { class: 'chips' }, pick('Use all', []), pick('No Gospels', gospels), pick('No Christian writers', christian)),
-      h('h3', { class: 'who' }, 'Writers who followed Jesus'), people.filter(side).map(one), h('h3', { class: 'who', 'data-shape': 'jesus' }, 'Writers who did not'), people.filter(w => !side(w)).map(one)), notesLink('witnesses'));
+      set('followers', 'Writers who followed Jesus', people.filter(side)), set('others', 'Writers who did not', people.filter(w => !side(w)))), notesLink('witnesses'), h('div', { class: 'turn', 'data-shape': 'jesus' }));
   }
   const  placed = new Set(Object.values(EVENTS).flat());
   for (const [name, ids] of Object.entries(EVENTS)) {
@@ -406,7 +410,7 @@ function start({ sources, claims, events, places, manuscripts, map, sayings, obj
   function drawLib() {
     const q = $('search').value.trim().toLowerCase();
     const list = sources.filter(s => (cat === 'all' || s.category === cat) && (!q || [s.title, s.author, s.quote, s.summary, s.reference].join(' ').toLowerCase().includes(q))).sort(byDate);
-    const cutTo = !full && cat === 'all' && !q ? 12 : list.length;
+    const cutTo = !full && cat === 'all' && !q ? 6 : list.length;
     $('lib-body').replaceChildren(...list.slice(0, cutTo).map(s => h('tr', {},
       h('td', {}, h('button', { type: 'button', on: () => open(s.id) }, s.title), out.has(s.id) && h('strong', { class: 'was-out' }, ' Left out'), s.status === 'disputed' && h('span', { class: 'flag' }, ' Disputed'), h('div', { style: 'color:var(--muted);font-size:14px' }, s.author || 'Author unknown')),
       h('td', {}, h('span', { class: 'cat', style: color(s) }, h('span', { class: 'dot' }), CAT[s.category].label)),
