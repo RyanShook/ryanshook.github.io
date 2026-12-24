@@ -1,129 +1,1338 @@
 [
-  {
-    "id": "brother-james",
-    "statement": "He had a brother named James",
-    "group": "life",
-    "agreement": "near_universal",
-    "agreement_note": "Paul writes that he met James. Josephus names James in a separate account.",
-    "agreement_url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
-    "support": [
-      {
-        "source_id": "galatians",
-        "relation": "states",
-        "reference": "Galatians 1:19",
-        "quote": null
-      },
-      {
-        "source_id": "mark",
-        "relation": "states",
-        "reference": "Mark 6:3",
-        "quote": "Isn’t this the carpenter, the son of Mary, and brother of James, Joses, Judah, and Simon?"
-      },
-      {
-        "source_id": "josephus-james",
-        "relation": "states",
-        "reference": "Antiquities 20.9.1",
-        "quote": null
-      }
-    ],
-    "note": "Some churches read “brother” as a cousin or a stepbrother."
-  },
-  {
-    "id": "baptized-by-john",
-    "statement": "John the Baptist baptized him",
-    "group": "ministry",
-    "agreement": "near_universal",
-    "agreement_note": "The baptism is one of two events that almost all scholars accept.",
-    "agreement_url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
-    "support": [
-      {
-        "source_id": "mark",
-        "relation": "states",
-        "reference": "Mark 1:9",
-        "quote": "In those days, Jesus came from Nazareth of Galilee, and was baptized by John in the Jordan."
-      }
-    ],
-    "note": null
-  },
-  {
-    "id": "crucified",
-    "statement": "He was crucified under Pontius Pilate",
-    "group": "death",
-    "agreement": "near_universal",
-    "agreement_note": "The crucifixion is the other event that almost all scholars accept.",
-    "agreement_url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
-    "support": [
-      {
-        "source_id": "mark",
-        "relation": "states",
-        "reference": "Mark 15:15",
-        "quote": null
-      },
-      {
-        "source_id": "1-corinthians",
-        "relation": "implies",
-        "reference": "1 Corinthians 15:3",
-        "quote": "Christ died for our sins according to the Scriptures"
-      },
-      {
-        "source_id": "josephus-testimonium",
-        "relation": "states",
-        "reference": "Antiquities 18.3.3",
-        "quote": null
-      },
-      {
-        "source_id": "tacitus-annals",
-        "relation": "states",
-        "reference": "Annals 15.44",
-        "quote": null
-      },
-      {
-        "source_id": "pilate-stone",
-        "relation": "implies",
-        "reference": "Inscription",
-        "quote": null
-      }
-    ],
-    "note": "The Pilate Stone does not name Jesus. It confirms that Pilate governed Judea."
-  },
-  {
-    "id": "appearances",
-    "statement": "His followers said that they saw him alive after his death",
-    "group": "after",
-    "agreement": null,
-    "agreement_note": "Historians can study what the followers reported. They do not agree that historical method can decide the cause.",
-    "agreement_url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
-    "support": [
-      {
-        "source_id": "1-corinthians",
-        "relation": "states",
-        "reference": "1 Corinthians 15:5-8",
-        "quote": null
-      },
-      {
-        "source_id": "josephus-testimonium",
-        "relation": "states",
-        "reference": "Antiquities 18.3.3",
-        "quote": "he appeared to them alive again the third day"
-      }
-    ],
-    "note": "The Josephus sentence is in the part of the passage that many scholars think was added later."
-  },
-  {
-    "id": "worship",
-    "statement": "Early Christians prayed to him as to a god",
-    "group": "after",
-    "agreement": null,
-    "agreement_note": "Pliny reports it as a Roman official who was not a Christian.",
-    "agreement_url": "https://en.wikipedia.org/wiki/Pliny_the_Younger_on_Christians",
-    "support": [
-      {
-        "source_id": "pliny-letter",
-        "relation": "states",
-        "reference": "Letters 10.96",
-        "quote": null
-      }
-    ],
-    "note": null
-  }
+ {
+  "id": "existence",
+  "statement": "Jesus of Nazareth was a real person.",
+  "group": "life",
+  "agreement": "near_universal",
+  "agreement_note": "Virtually all scholars of antiquity accept that Jesus existed.",
+  "agreement_url": "https://en.wikipedia.org/wiki/Historical_Jesus",
+  "support": [
+   {
+    "source_id": "galatians",
+    "relation": "states",
+    "reference": "Galatians 1:18-19",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "James, the Lord’s brother"
+   },
+   {
+    "source_id": "josephus-james",
+    "relation": "states",
+    "reference": "Antiquities 20.200",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
+    "publisher": "Wikisource"
+   },
+   {
+    "source_id": "tacitus-annals",
+    "relation": "states",
+    "reference": "Annals 15.44",
+    "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
+    "publisher": "Wikisource"
+   },
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 6:3",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+6%3A3&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "lucian-peregrinus",
+    "relation": "implies",
+    "reference": "Peregrinus 11",
+    "url": "https://www.earlychristianwritings.com/text/peregrinus.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "source_id": "ehrman-did-jesus-exist",
+    "relation": "states",
+    "reference": "Book",
+    "url": "https://en.wikipedia.org/wiki/Christ_myth_theory",
+    "publisher": "Wikipedia"
+   },
+   {
+    "source_id": "carrier-historicity",
+    "relation": "disputes",
+    "reference": "Book",
+    "url": "https://en.wikipedia.org/wiki/Christ_myth_theory",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "note": "Richard Carrier argues that Jesus was first known only through visions and scripture. This view is on the edge of scholarship.",
+  "footnotes": [
+   {
+    "field": "agreement",
+    "text": "Virtually all scholars of antiquity accept that Jesus existed.",
+    "url": "https://en.wikipedia.org/wiki/Historical_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "Richard Carrier argues that Jesus was first known only through visions and scripture. This view is on the edge of scholarship.",
+    "url": "https://en.wikipedia.org/wiki/Christ_myth_theory",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "birth-date",
+  "statement": "Jesus was born before the death of Herod the Great, in about 6 to 4 BCE.",
+  "group": "life",
+  "agreement": "majority",
+  "agreement_note": "Most scholars prefer a birth year from 6 to 4 BCE.",
+  "agreement_url": "https://en.wikipedia.org/wiki/Chronology_of_Jesus",
+  "support": [
+   {
+    "source_id": "matthew",
+    "relation": "states",
+    "reference": "Matthew 2:1",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A1&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "in the days of King Herod"
+   },
+   {
+    "source_id": "luke",
+    "relation": "implies",
+    "reference": "Luke 1:5",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A5&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "in the days of Herod, the king of Judea"
+   },
+   {
+    "source_id": "luke",
+    "relation": "disputes",
+    "reference": "Luke 2:1-5",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A1-5&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "when Quirinius was governor of Syria"
+   }
+  ],
+  "note": "Luke also starts his story in the days of Herod, but he links the birth to a census under Quirinius. That census was in 6 CE, after Herod died. Most critical scholars think that Luke is in error; some defend him.",
+  "footnotes": [
+   {
+    "field": "agreement",
+    "text": "Most scholars prefer a birth year from 6 to 4 BCE.",
+    "url": "https://en.wikipedia.org/wiki/Chronology_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "Luke also starts his story in the days of Herod, but he links the birth to a census under Quirinius. That census was in 6 CE, after Herod died. Most critical scholars think that Luke is in error; some defend him.",
+    "url": "https://en.wikipedia.org/wiki/Census_of_Quirinius",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "bethlehem",
+  "statement": "Jesus was born in Bethlehem.",
+  "group": "life",
+  "agreement": "disputed",
+  "agreement_note": "Most critical historians do not think that Jesus was born in Bethlehem. Matthew and Luke both say that he was.",
+  "agreement_url": "https://en.wikipedia.org/wiki/Nativity_of_Jesus",
+  "support": [
+   {
+    "source_id": "matthew",
+    "relation": "states",
+    "reference": "Matthew 2:1",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A1&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "Jesus was born in Bethlehem of Judea"
+   },
+   {
+    "source_id": "luke",
+    "relation": "states",
+    "reference": "Luke 2:1-5",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A1-5&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "note": "In John 7, some people object that Jesus is from Galilee and not from Bethlehem. The gospel does not answer them.",
+  "footnotes": [
+   {
+    "field": "agreement",
+    "text": "Most critical historians do not think that Jesus was born in Bethlehem. Matthew and Luke both say that he was.",
+    "url": "https://en.wikipedia.org/wiki/Nativity_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "In John 7, some people object that Jesus is from Galilee and not from Bethlehem. The gospel does not answer them.",
+    "url": "https://www.biblegateway.com/passage/?search=John+7%3A41-42&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ]
+ },
+ {
+  "id": "virgin-conception",
+  "statement": "Mary conceived Jesus while she was a virgin.",
+  "group": "life",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "matthew",
+    "relation": "states",
+    "reference": "Matthew 1:18-25",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+1%3A18-25&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "luke",
+    "relation": "states",
+    "reference": "Luke 1:34-35",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+1%3A34-35&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "ignatius-smyrnaeans",
+    "relation": "states",
+    "reference": "Smyrnaeans 1",
+    "url": "https://www.newadvent.org/fathers/0109.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "source_id": "celsus",
+    "relation": "disputes",
+    "reference": "Against Celsus 1.32",
+    "url": "https://www.newadvent.org/fathers/04161.htm",
+    "publisher": "New Advent",
+    "quote": "she bore a child to a certain soldier named Panthera"
+   }
+  ],
+  "note": "Celsus gives a hostile story: that the father was a soldier. Historical methods cannot test a miracle claim, so we give no level of agreement.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Celsus gives a hostile story: that the father was a soldier. Historical methods cannot test a miracle claim, so we give no level of agreement.",
+    "url": "https://www.newadvent.org/fathers/04161.htm",
+    "publisher": "New Advent"
+   }
+  ]
+ },
+ {
+  "id": "david",
+  "statement": "Jesus came from the family of David.",
+  "group": "life",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "romans",
+    "relation": "states",
+    "reference": "Romans 1:3-4",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+1%3A3-4&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "who was born of the offspring of David according to the flesh"
+   },
+   {
+    "source_id": "matthew",
+    "relation": "states",
+    "reference": "Matthew 1:16",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+1%3A16&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "hebrews",
+    "relation": "implies",
+    "reference": "Hebrews 7:14",
+    "url": "https://www.biblegateway.com/passage/?search=Hebrews+7%3A14&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "ignatius-trallians",
+    "relation": "states",
+    "reference": "Trallians 9",
+    "url": "https://www.newadvent.org/fathers/0106.htm",
+    "publisher": "New Advent"
+   }
+  ],
+  "note": null,
+  "footnotes": []
+ },
+ {
+  "id": "nazareth",
+  "statement": "Jesus came from Nazareth in Galilee.",
+  "group": "life",
+  "agreement": "near_universal",
+  "agreement_note": "The modern consensus places Jesus in Galilee.",
+  "agreement_url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+  "support": [
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 1:9",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A9&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "Jesus came from Nazareth of Galilee"
+   },
+   {
+    "source_id": "john",
+    "relation": "states",
+    "reference": "John 19:19",
+    "url": "https://www.biblegateway.com/passage/?search=John+19%3A19&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "JESUS OF NAZARETH"
+   },
+   {
+    "source_id": "nazareth-house",
+    "relation": "implies",
+    "reference": "House found in 2009",
+    "url": "https://www.nbcnews.com/id/wbna34511072",
+    "publisher": "NBC News / Associated Press"
+   }
+  ],
+  "note": "The dig in 2009 shows that Nazareth was a small Jewish village at that time.",
+  "footnotes": [
+   {
+    "field": "agreement",
+    "text": "The modern consensus places Jesus in Galilee.",
+    "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "The dig in 2009 shows that Nazareth was a small Jewish village at that time.",
+    "url": "https://www.nbcnews.com/id/wbna34511072",
+    "publisher": "NBC News / Associated Press"
+   }
+  ]
+ },
+ {
+  "id": "brother-james",
+  "statement": "Jesus had a brother named James.",
+  "group": "life",
+  "agreement": "majority",
+  "agreement_note": "Scholars largely accept the passage in Josephus that names James as the brother of Jesus.",
+  "agreement_url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+  "support": [
+   {
+    "source_id": "galatians",
+    "relation": "states",
+    "reference": "Galatians 1:18-19",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "James, the Lord’s brother"
+   },
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 6:3",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+6%3A3&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "brother of James, Joses, Judah, and Simon"
+   },
+   {
+    "source_id": "josephus-james",
+    "relation": "states",
+    "reference": "Antiquities 20.200",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
+    "publisher": "Wikisource"
+   },
+   {
+    "source_id": "hegesippus",
+    "relation": "states",
+    "reference": "Church History 2.23",
+    "url": "https://www.newadvent.org/fathers/250102.htm",
+    "publisher": "New Advent"
+   }
+  ],
+  "note": "Christians disagree on the word \"brother\": a full brother, a step-brother, or a cousin.",
+  "footnotes": [
+   {
+    "field": "agreement",
+    "text": "Scholars largely accept the passage in Josephus that names James as the brother of Jesus.",
+    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "Christians disagree on the word \"brother\": a full brother, a step-brother, or a cousin.",
+    "url": "https://en.wikipedia.org/wiki/Brothers_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "baptism",
+  "statement": "John the Baptist baptized Jesus.",
+  "group": "ministry",
+  "agreement": "near_universal",
+  "agreement_note": "James Dunn says that the baptism and the crucifixion \"command almost universal assent\".",
+  "agreement_url": "https://en.wikipedia.org/wiki/Baptism_of_Jesus",
+  "support": [
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 1:9",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A9&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "was baptized by John in the Jordan"
+   },
+   {
+    "source_id": "matthew",
+    "relation": "states",
+    "reference": "Matthew 3:13-17",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+3%3A13-17&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "josephus-john-baptist",
+    "relation": "implies",
+    "reference": "Antiquities 18.116-119",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   },
+   {
+    "source_id": "ignatius-smyrnaeans",
+    "relation": "states",
+    "reference": "Smyrnaeans 1",
+    "url": "https://www.newadvent.org/fathers/0109.htm",
+    "publisher": "New Advent",
+    "quote": "baptized by John"
+   },
+   {
+    "source_id": "dunn-jesus-remembered",
+    "relation": "states",
+    "reference": "Book",
+    "url": "https://en.wikipedia.org/wiki/Baptism_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "note": "Josephus tells about John but does not say that he baptized Jesus.",
+  "footnotes": [
+   {
+    "field": "agreement",
+    "text": "James Dunn says that the baptism and the crucifixion \"command almost universal assent\".",
+    "url": "https://en.wikipedia.org/wiki/Baptism_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "Josephus tells about John but does not say that he baptized Jesus.",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   }
+  ]
+ },
+ {
+  "id": "kingdom",
+  "statement": "Jesus taught about the Kingdom of God and used parables.",
+  "group": "ministry",
+  "agreement": "majority",
+  "agreement_note": "Amy-Jill Levine says that most scholars agree that Jesus taught in parables.",
+  "agreement_url": "https://en.wikipedia.org/wiki/Historical_Jesus",
+  "support": [
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 1:14-17",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A14-17&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "God’s Kingdom is at hand! Repent, and believe in the Good News."
+   },
+   {
+    "source_id": "luke",
+    "relation": "states",
+    "reference": "Luke 11:20",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+11%3A20&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "gospel-of-thomas",
+    "relation": "states",
+    "reference": "Gospel of Thomas 20",
+    "url": "https://www.earlychristianwritings.com/text/thomas-lambdin.html",
+    "publisher": "Early Christian Writings"
+   }
+  ],
+  "note": "Scholars agree that Jesus used the term \"Kingdom of God\". They do not agree on its meaning.",
+  "footnotes": [
+   {
+    "field": "agreement",
+    "text": "Amy-Jill Levine says that most scholars agree that Jesus taught in parables.",
+    "url": "https://en.wikipedia.org/wiki/Historical_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "Scholars agree that Jesus used the term \"Kingdom of God\". They do not agree on its meaning.",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_God_(Christianity)",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "disciples",
+  "statement": "Jesus gathered followers, both men and women.",
+  "group": "ministry",
+  "agreement": "majority",
+  "agreement_note": "Amy-Jill Levine says that most scholars agree on this.",
+  "agreement_url": "https://en.wikipedia.org/wiki/Historical_Jesus",
+  "support": [
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 3:14-19",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+3%3A14-19&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "luke",
+    "relation": "states",
+    "reference": "Luke 8:1-3",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+8%3A1-3&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "1-corinthians",
+    "relation": "states",
+    "reference": "1 Corinthians 15:3-8",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A3-8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "then to the twelve"
+   },
+   {
+    "source_id": "galatians",
+    "relation": "implies",
+    "reference": "Galatians 2:9",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+2%3A9&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "note": "Some scholars ask if \"the Twelve\" was a fixed group.",
+  "footnotes": [
+   {
+    "field": "agreement",
+    "text": "Amy-Jill Levine says that most scholars agree on this.",
+    "url": "https://en.wikipedia.org/wiki/Historical_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "Some scholars ask if \"the Twelve\" was a fixed group.",
+    "url": "https://en.wikipedia.org/wiki/Historical_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "healer",
+  "statement": "People in his time saw Jesus as a healer and exorcist.",
+  "group": "ministry",
+  "agreement": "majority",
+  "agreement_note": "There is a scholarly consensus that people saw Jesus as a miracle-worker during his life.",
+  "agreement_url": "https://en.wikipedia.org/wiki/Miracles_of_Jesus",
+  "support": [
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 1:32-34",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A32-34&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "mark",
+    "relation": "implies",
+    "reference": "Mark 3:21-22",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+3%3A21-22&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "josephus-testimonium",
+    "relation": "states",
+    "reference": "Antiquities 18.63",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource",
+    "quote": "a doer of wonderful works"
+   },
+   {
+    "source_id": "talmud-sanhedrin-43a",
+    "relation": "implies",
+    "reference": "Sanhedrin 43a",
+    "url": "https://halakhah.com/sanhedrin/sanhedrin_43.html",
+    "publisher": "Halakhah.com (Soncino Talmud)",
+    "quote": "he has practised sorcery"
+   },
+   {
+    "source_id": "celsus",
+    "relation": "implies",
+    "reference": "Against Celsus 1.28",
+    "url": "https://www.newadvent.org/fathers/04161.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "source_id": "quadratus",
+    "relation": "states",
+    "reference": "Church History 4.3.2",
+    "url": "https://www.newadvent.org/fathers/250104.htm",
+    "publisher": "New Advent"
+   }
+  ],
+  "note": "His opponents did not deny the reports. They said that the cause was magic or demons. Historians commonly do not judge if a miracle occurred.",
+  "footnotes": [
+   {
+    "field": "agreement",
+    "text": "There is a scholarly consensus that people saw Jesus as a miracle-worker during his life.",
+    "url": "https://en.wikipedia.org/wiki/Miracles_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "His opponents did not deny the reports. They said that the cause was magic or demons. Historians commonly do not judge if a miracle occurred.",
+    "url": "https://en.wikipedia.org/wiki/Miracles_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "temple",
+  "statement": "Jesus caused an incident in the Temple in Jerusalem.",
+  "group": "death",
+  "agreement": "majority",
+  "agreement_note": "Most scholars agree that it is \"overwhelmingly probable\" that Jesus did something in the Temple.",
+  "agreement_url": "https://en.wikipedia.org/wiki/Cleansing_of_the_Temple",
+  "support": [
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 11:15-17",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+11%3A15-17&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "matthew",
+    "relation": "states",
+    "reference": "Matthew 21:12-13",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+21%3A12-13&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "john",
+    "relation": "states",
+    "reference": "John 2:13-16",
+    "url": "https://www.biblegateway.com/passage/?search=John+2%3A13-16&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ],
+  "note": "Mark puts the incident in the last week. John puts it near the start.",
+  "footnotes": [
+   {
+    "field": "agreement",
+    "text": "Most scholars agree that it is \"overwhelmingly probable\" that Jesus did something in the Temple.",
+    "url": "https://en.wikipedia.org/wiki/Cleansing_of_the_Temple",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "Mark puts the incident in the last week. John puts it near the start.",
+    "url": "https://www.biblegateway.com/passage/?search=John+2%3A13-16&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   }
+  ]
+ },
+ {
+  "id": "last-supper",
+  "statement": "Jesus had a last meal with his followers and spoke about bread and a cup.",
+  "group": "death",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "1-corinthians",
+    "relation": "states",
+    "reference": "1 Corinthians 11:23-25",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+11%3A23-25&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "This is my body, which is broken for you. Do this in memory of me."
+   },
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 14:22-25",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A22-25&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "justin-apology",
+    "relation": "states",
+    "reference": "First Apology 66",
+    "url": "https://www.newadvent.org/fathers/0126.htm",
+    "publisher": "New Advent",
+    "quote": "This do in remembrance of Me"
+   }
+  ],
+  "note": "Paul gives the oldest written account of the words, about 20 to 27 years after the death of Jesus. This number is our calculation.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Paul gives the oldest written account of the words, about 20 to 27 years after the death of Jesus. This number is our calculation.",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Corinthians",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "jewish-leaders",
+  "statement": "Some leaders in Jerusalem, with the high priest Caiaphas, had a part in his arrest.",
+  "group": "death",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "john",
+    "relation": "states",
+    "reference": "John 11:49-50",
+    "url": "https://www.biblegateway.com/passage/?search=John+11%3A49-50&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 14:61-62",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A61-62&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "josephus-testimonium",
+    "relation": "states",
+    "reference": "Antiquities 18.64",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource",
+    "quote": "at the suggestion of the principal men amongst us"
+   },
+   {
+    "source_id": "1-thessalonians",
+    "relation": "states",
+    "reference": "1 Thessalonians 2:14-15",
+    "url": "https://www.biblegateway.com/passage/?search=1+Thessalonians+2%3A14-15&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "caiaphas-ossuary",
+    "relation": "implies",
+    "reference": "Bone box from Jerusalem",
+    "url": "https://en.wikipedia.org/wiki/Caiaphas_ossuary",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "note": "Verses 1 Thessalonians 2:13-16 and the passage in Josephus are both debated. The execution itself was Roman.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Verses 1 Thessalonians 2:13-16 and the passage in Josephus are both debated. The execution itself was Roman.",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "crucifixion",
+  "statement": "Jesus was crucified under Pontius Pilate.",
+  "group": "death",
+  "agreement": "near_universal",
+  "agreement_note": "The baptism and the crucifixion are the two most certain facts about Jesus.",
+  "agreement_url": "https://en.wikipedia.org/wiki/Crucifixion_of_Jesus",
+  "support": [
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 15:15",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A15&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "handed over Jesus, when he had flogged him, to be crucified"
+   },
+   {
+    "source_id": "1-corinthians",
+    "relation": "states",
+    "reference": "1 Corinthians 1:23",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+1%3A23&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "we preach Christ crucified"
+   },
+   {
+    "source_id": "tacitus-annals",
+    "relation": "states",
+    "reference": "Annals 15.44",
+    "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
+    "publisher": "Wikisource"
+   },
+   {
+    "source_id": "josephus-testimonium",
+    "relation": "states",
+    "reference": "Antiquities 18.64",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   },
+   {
+    "source_id": "1-timothy",
+    "relation": "implies",
+    "reference": "1 Timothy 6:13",
+    "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A13&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "ignatius-trallians",
+    "relation": "states",
+    "reference": "Trallians 9",
+    "url": "https://www.newadvent.org/fathers/0106.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "source_id": "lucian-peregrinus",
+    "relation": "implies",
+    "reference": "Peregrinus 11",
+    "url": "https://www.earlychristianwritings.com/text/peregrinus.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "source_id": "pilate-stone",
+    "relation": "implies",
+    "reference": "Inscription from Caesarea",
+    "url": "https://artsandculture.google.com/asset/latin-dedicatory-inscription-mentioning-pontius-pilate-the-procurator-of-judea/SgGV0ad7K8m3BQ",
+    "publisher": "Israel Museum (Google Arts & Culture)"
+   },
+   {
+    "source_id": "talmud-sanhedrin-43a",
+    "relation": "implies",
+    "reference": "Sanhedrin 43a",
+    "url": "https://halakhah.com/sanhedrin/sanhedrin_43.html",
+    "publisher": "Halakhah.com (Soncino Talmud)"
+   },
+   {
+    "source_id": "crossan-revolutionary-biography",
+    "relation": "states",
+    "reference": "Book",
+    "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "note": null,
+  "footnotes": [
+   {
+    "field": "agreement",
+    "text": "The baptism and the crucifixion are the two most certain facts about Jesus.",
+    "url": "https://en.wikipedia.org/wiki/Crucifixion_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "death-date",
+  "statement": "Jesus died on a Friday in the spring of 30 or 33 CE.",
+  "group": "death",
+  "agreement": "majority",
+  "agreement_note": "Most estimates are from 30 to 33 CE. Rainer Riesner says that most scholars prefer 7 April 30. Others prefer 3 April 33.",
+  "agreement_url": "https://en.wikipedia.org/wiki/Crucifixion_of_Jesus",
+  "support": [
+   {
+    "source_id": "luke",
+    "relation": "implies",
+    "reference": "Luke 3:1-3",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+3%3A1-3&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "in the fifteenth year of the reign of Tiberius Caesar"
+   },
+   {
+    "source_id": "tacitus-annals",
+    "relation": "implies",
+    "reference": "Annals 15.44",
+    "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
+    "publisher": "Wikisource",
+    "quote": "during the reign of Tiberius"
+   },
+   {
+    "source_id": "humphreys-waddington",
+    "relation": "states",
+    "reference": "Nature 306",
+    "url": "https://link.springer.com/article/10.1038/306743a0",
+    "publisher": "Nature",
+    "quote": "3 April AD 33"
+   }
+  ],
+  "note": "Pilate governed from 26 to 36 CE, so the death must be inside those years.",
+  "footnotes": [
+   {
+    "field": "agreement",
+    "text": "Most estimates are from 30 to 33 CE. Rainer Riesner says that most scholars prefer 7 April 30. Others prefer 3 April 33.",
+    "url": "https://en.wikipedia.org/wiki/Crucifixion_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "Pilate governed from 26 to 36 CE, so the death must be inside those years.",
+    "url": "https://www.livius.org/articles/person/pontius-pilate/",
+    "publisher": "Livius"
+   }
+  ]
+ },
+ {
+  "id": "burial",
+  "statement": "Joseph of Arimathea buried Jesus in a tomb.",
+  "group": "death",
+  "agreement": "disputed",
+  "agreement_note": "Dale Allison and James Dunn support a burial. Bart Ehrman and John Dominic Crossan doubt the role of Joseph.",
+  "agreement_url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
+  "support": [
+   {
+    "source_id": "1-corinthians",
+    "relation": "states",
+    "reference": "1 Corinthians 15:3-8",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A3-8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "that he was buried"
+   },
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 15:43-46",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A43-46&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "john",
+    "relation": "states",
+    "reference": "John 19:38-42",
+    "url": "https://www.biblegateway.com/passage/?search=John+19%3A38-42&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "acts",
+    "relation": "implies",
+    "reference": "Acts 13:29-31",
+    "url": "https://www.biblegateway.com/passage/?search=Acts+13%3A29-31&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "laid him in a tomb"
+   },
+   {
+    "source_id": "yehohanan",
+    "relation": "implies",
+    "reference": "Heel bone from Jerusalem",
+    "url": "https://en.wikipedia.org/wiki/Jehohanan",
+    "publisher": "Wikipedia"
+   },
+   {
+    "source_id": "crossan-revolutionary-biography",
+    "relation": "disputes",
+    "reference": "Book",
+    "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "note": "Ehrman doubts that Joseph of Arimathea buried Jesus.",
+  "footnotes": [
+   {
+    "field": "agreement",
+    "text": "Dale Allison and James Dunn support a burial. Bart Ehrman and John Dominic Crossan doubt the role of Joseph.",
+    "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "Ehrman doubts that Joseph of Arimathea buried Jesus.",
+    "url": "https://en.wikipedia.org/wiki/Burial_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "empty-tomb",
+  "statement": "Some women found the tomb of Jesus empty.",
+  "group": "after",
+  "agreement": "disputed",
+  "agreement_note": "Schröter and Jacobi say that the empty tomb has wide support among New Testament scholars. Bart Ehrman rejects it.",
+  "agreement_url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
+  "support": [
+   {
+    "source_id": "mark",
+    "relation": "states",
+    "reference": "Mark 16:4-8",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+16%3A4-8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "luke",
+    "relation": "states",
+    "reference": "Luke 24:1-12",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+24%3A1-12&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "john",
+    "relation": "states",
+    "reference": "John 20:1-8",
+    "url": "https://www.biblegateway.com/passage/?search=John+20%3A1-8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "matthew",
+    "relation": "implies",
+    "reference": "Matthew 28:11-15",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+28%3A11-15&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "justin-trypho",
+    "relation": "implies",
+    "reference": "Dialogue with Trypho 108",
+    "url": "https://www.newadvent.org/fathers/01287.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "source_id": "habermas-survey",
+    "relation": "states",
+    "reference": "Survey, 2005",
+    "url": "https://www.garyhabermas.com/articles/J_Study_Historical_Jesus_3-2_2005/J_Study_Historical_Jesus_3-2_2005.htm",
+    "publisher": "Gary Habermas"
+   },
+   {
+    "source_id": "wright-resurrection",
+    "relation": "states",
+    "reference": "Book",
+    "url": "https://en.wikipedia.org/wiki/Empty_tomb",
+    "publisher": "Wikipedia"
+   },
+   {
+    "source_id": "allison-resurrection",
+    "relation": "states",
+    "reference": "Book",
+    "url": "https://en.wikipedia.org/wiki/Empty_tomb",
+    "publisher": "Wikipedia"
+   },
+   {
+    "source_id": "ludemann-resurrection",
+    "relation": "disputes",
+    "reference": "Book",
+    "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "note": "The story that the disciples stole the body agrees that the tomb was empty, but we have it only from Christian writers.",
+  "footnotes": [
+   {
+    "field": "agreement",
+    "text": "Schröter and Jacobi say that the empty tomb has wide support among New Testament scholars. Bart Ehrman rejects it.",
+    "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "The story that the disciples stole the body agrees that the tomb was empty, but we have it only from Christian writers.",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+28%3A11-15&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "dispute",
+    "text": "Bart Ehrman rejects the story of the empty tomb.",
+    "url": "https://en.wikipedia.org/wiki/Empty_tomb",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "appearances",
+  "statement": "Followers of Jesus believed that they saw him alive after his death.",
+  "group": "after",
+  "agreement": "majority",
+  "agreement_note": "The view that the disciples were convinced that they saw Jesus has wide support among scholars. They disagree on the cause.",
+  "agreement_url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
+  "support": [
+   {
+    "source_id": "1-corinthians",
+    "relation": "states",
+    "reference": "1 Corinthians 15:3-8",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A3-8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "he appeared to Cephas, then to the twelve"
+   },
+   {
+    "source_id": "luke",
+    "relation": "states",
+    "reference": "Luke 24:36-43",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+24%3A36-43&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "john",
+    "relation": "states",
+    "reference": "John 20:24-29",
+    "url": "https://www.biblegateway.com/passage/?search=John+20%3A24-29&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "matthew",
+    "relation": "states",
+    "reference": "Matthew 28:9",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+28%3A9&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "sanders-historical-figure",
+    "relation": "states",
+    "reference": "Epilogue",
+    "url": "https://www.christianitytoday.com/ct/2020/april-web-only/justin-bass-bedrock-christianity-resurrection-appearances.html",
+    "publisher": "Christianity Today"
+   },
+   {
+    "source_id": "ludemann-resurrection",
+    "relation": "states",
+    "reference": "Book",
+    "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "source_id": "celsus",
+    "relation": "disputes",
+    "reference": "Against Celsus 2.55",
+    "url": "https://www.newadvent.org/fathers/04162.htm",
+    "publisher": "New Advent",
+    "quote": "A half-frantic woman, as you state"
+   }
+  ],
+  "note": "It is widely accepted that the list in 1 Corinthians 15 is older than the letter.",
+  "footnotes": [
+   {
+    "field": "agreement",
+    "text": "The view that the disciples were convinced that they saw Jesus has wide support among scholars. They disagree on the cause.",
+    "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "It is widely accepted that the list in 1 Corinthians 15 is older than the letter.",
+    "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "resurrection",
+  "statement": "God raised Jesus from the dead.",
+  "group": "after",
+  "agreement": "disputed",
+  "agreement_note": "The New Testament writers state this as fact. N. T. Wright argues that history supports it. Gerd Lüdemann explains the appearances as visions in the mind.",
+  "agreement_url": "https://en.wikipedia.org/wiki/Empty_tomb",
+  "support": [
+   {
+    "source_id": "1-corinthians",
+    "relation": "states",
+    "reference": "1 Corinthians 15:3-8",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A3-8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "he was raised on the third day"
+   },
+   {
+    "source_id": "romans",
+    "relation": "states",
+    "reference": "Romans 1:3-4",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+1%3A3-4&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "acts",
+    "relation": "states",
+    "reference": "Acts 2:32",
+    "url": "https://www.biblegateway.com/passage/?search=Acts+2%3A32&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "1-clement",
+    "relation": "states",
+    "reference": "1 Clement 42",
+    "url": "https://www.newadvent.org/fathers/1010.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "source_id": "ignatius-smyrnaeans",
+    "relation": "states",
+    "reference": "Smyrnaeans 1",
+    "url": "https://www.newadvent.org/fathers/0109.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "source_id": "wright-resurrection",
+    "relation": "states",
+    "reference": "Book",
+    "url": "https://en.wikipedia.org/wiki/Empty_tomb",
+    "publisher": "Wikipedia"
+   },
+   {
+    "source_id": "ludemann-resurrection",
+    "relation": "disputes",
+    "reference": "Book",
+    "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "source_id": "celsus",
+    "relation": "disputes",
+    "reference": "Against Celsus 2.55",
+    "url": "https://www.newadvent.org/fathers/04162.htm",
+    "publisher": "New Advent",
+    "quote": "A half-frantic woman, as you state"
+   }
+  ],
+  "note": "E. P. Sanders accepts that the experiences occurred, and says that he does not know what caused them.",
+  "footnotes": [
+   {
+    "field": "agreement",
+    "text": "The New Testament writers state this as fact. N. T. Wright argues that history supports it. Gerd Lüdemann explains the appearances as visions in the mind.",
+    "url": "https://en.wikipedia.org/wiki/Empty_tomb",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "E. P. Sanders accepts that the experiences occurred, and says that he does not know what caused them.",
+    "url": "https://www.christianitytoday.com/ct/2020/april-web-only/justin-bass-bedrock-christianity-resurrection-appearances.html",
+    "publisher": "Christianity Today"
+   }
+  ]
+ },
+ {
+  "id": "worship",
+  "statement": "Early Christians gave Jesus honor as divine.",
+  "group": "after",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "philippians",
+    "relation": "states",
+    "reference": "Philippians 2:6-8",
+    "url": "https://www.biblegateway.com/passage/?search=Philippians+2%3A6-8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "existing in the form of God"
+   },
+   {
+    "source_id": "1-corinthians",
+    "relation": "states",
+    "reference": "1 Corinthians 8:6",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+8%3A6&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "source_id": "pliny-trajan",
+    "relation": "states",
+    "reference": "Letters 10.96",
+    "url": "https://www.gutenberg.org/files/2811/2811-h/2811-h.htm",
+    "publisher": "Project Gutenberg"
+   },
+   {
+    "source_id": "lucian-peregrinus",
+    "relation": "states",
+    "reference": "Peregrinus 13",
+    "url": "https://www.earlychristianwritings.com/text/peregrinus.html",
+    "publisher": "Early Christian Writings",
+    "quote": "worshipping that crucified sophist himself"
+   },
+   {
+    "source_id": "megiddo-mosaic",
+    "relation": "states",
+    "reference": "Mosaic text",
+    "url": "https://www.christianitytoday.com/2025/01/megiddo-mosaic-church-floor-archaeology-god-jesus-christ-bible-museum/",
+    "publisher": "Christianity Today"
+   },
+   {
+    "source_id": "alexamenos-graffito",
+    "relation": "implies",
+    "reference": "Drawing in Rome",
+    "url": "https://haaimagehosting.omeka.fas.harvard.edu/items/show/1296",
+    "publisher": "Harvard University"
+   }
+  ],
+  "note": "Paul wrote Philippians between about 52 and 62 CE, so this belief was in writing within about 32 years. This number is our calculation.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Paul wrote Philippians between about 52 and 62 CE, so this belief was in writing within about 32 years. This number is our calculation.",
+    "url": "https://en.wikipedia.org/wiki/Epistle_to_the_Philippians",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "james-death",
+  "statement": "James, the brother of Jesus, was killed in Jerusalem in the 60s.",
+  "group": "after",
+  "agreement": null,
+  "agreement_note": null,
+  "agreement_url": null,
+  "support": [
+   {
+    "source_id": "josephus-james",
+    "relation": "states",
+    "reference": "Antiquities 20.200",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
+    "publisher": "Wikisource"
+   },
+   {
+    "source_id": "hegesippus",
+    "relation": "states",
+    "reference": "Church History 2.23",
+    "url": "https://www.newadvent.org/fathers/250102.htm",
+    "publisher": "New Advent"
+   }
+  ],
+  "note": "Josephus gives a date of 62 CE. Hegesippus puts the death nearer to 69 CE and tells a different story.",
+  "footnotes": [
+   {
+    "field": "note",
+    "text": "Josephus gives a date of 62 CE. Hegesippus puts the death nearer to 69 CE and tells a different story.",
+    "url": "https://en.wikipedia.org/wiki/James,_brother_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "rome-64",
+  "statement": "There were Christians in Rome by 64 CE, and Nero punished them.",
+  "group": "after",
+  "agreement": "majority",
+  "agreement_note": "Scholars agree that the passage in Tacitus is genuine.",
+  "agreement_url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
+  "support": [
+   {
+    "source_id": "tacitus-annals",
+    "relation": "states",
+    "reference": "Annals 15.44",
+    "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
+    "publisher": "Wikisource"
+   },
+   {
+    "source_id": "suetonius-nero",
+    "relation": "states",
+    "reference": "Nero 16.2",
+    "url": "https://www.gutenberg.org/files/6400/6400-h/6400-h.htm",
+    "publisher": "Project Gutenberg"
+   },
+   {
+    "source_id": "romans",
+    "relation": "states",
+    "reference": "Romans 1:7",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+1%3A7&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)",
+    "quote": "to all who are in Rome"
+   }
+  ],
+  "note": "The great fire began on 18-19 July 64 CE.",
+  "footnotes": [
+   {
+    "field": "agreement",
+    "text": "Scholars agree that the passage in Tacitus is genuine.",
+    "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "The great fire began on 18-19 July 64 CE.",
+    "url": "https://en.wikipedia.org/wiki/Great_Fire_of_Rome",
+    "publisher": "Wikipedia"
+   }
+  ]
+ }
 ]

@@ -29,66 +29,89 @@
 <section class="stage" id="stage" aria-label="From one life to thousands of copies"><div class="sticky">
   <canvas aria-hidden="true"></canvas>
   <div class="labels"></div><div class="years" aria-hidden="true"></div>
+  <div class="year" aria-hidden="true"><span>AD</span><span>30</span></div>
+  <div class="tip" hidden></div>
+  <button class="motion" type="button" aria-pressed="false" aria-label="Pause motion"><span class="ic"></span><span class="tx">Pause motion</span></button>
+</div>
+<div class="steps">
   <div class="step first"><div>
     <h1>Who was Jesus?</h1>
-    <p>Scroll to follow the evidence from one life to thousands of copies.</p>
+    <p>Scroll to see the evidence that he lived.</p>
+    <dl class="totals" id="totals"></dl>
   </div></div>
-  <div class="step"><div>
+  <div class="step event" id="birth" data-event="birth"><div>
     <p class="when">About 6 to 4 BC<sup data-fn="birth"></sup></p>
     <h2>He was born</h2>
     <p>Matthew says that he was born in Bethlehem while Herod was king, and that wise men followed a star.<sup data-fn="star"></sup></p>
   </div></div>
-  <div class="step"><div>
+  <div class="step event" id="baptism" data-event="baptism"><div>
     <p class="when">About AD 27 to 29<sup data-fn="ministry"></sup></p>
     <h2>John baptized him in the Jordan</h2>
     <p>Mark reports it.<sup data-fn="mark19"></sup> It is one of two events in his life that almost all scholars accept.<sup data-fn="assent"></sup></p>
   </div></div>
-  <div class="step"><div>
+  <div class="step event" id="teaching" data-event="teaching"><div>
+    <p class="when">Until AD 30 or 33<sup data-fn="death"></sup></p>
+    <h2>He taught, and people followed</h2>
+    <p>Most scholars agree that he gathered followers and taught in parables.<sup data-fn="levine"></sup></p>
+  </div></div>
+  <div class="step event" id="crucifixion" data-event="crucifixion"><div>
     <p class="when">AD 30 or 33<sup data-fn="death"></sup></p>
     <h2>Rome crucified him</h2>
     <p>This is the other event that almost all scholars accept.<sup data-fn="assent"></sup> The Roman writer Tacitus says that it happened under Pontius Pilate.<sup data-fn="tacitus"></sup></p>
   </div></div>
-  <div class="step"><div>
+  <div class="step event" id="resurrection" data-event="resurrection"><div>
     <p class="when">The third day<sup data-fn="cor"></sup></p>
     <h2>His followers said that he rose</h2>
     <p>Paul lists people who said that they saw him alive.<sup data-fn="cor"></sup> He wrote the list in about AD 53 to 57.<sup data-fn="cordate"></sup></p>
   </div></div>
-  <div class="step"><div>
+  <div class="step short" id="writers"><div>
     <h2>Then people wrote about him</h2>
-    <p>Each line goes from his death to the years when a text was written. Select a name to read the text.</p>
+    <p>These are 12 of the texts. Each line goes from his death to the years when a text was written. Select a name to read it.</p>
   </div></div>
-  <div class="step"><div>
+  <div class="step short" id="copies-by-hand"><div>
     <h2>They copied the words by hand</h2>
-    <p>Each streak of light is one copy. You are among the copies of the 1300s, and the oldest are far ahead. Only 2 of these copies are from the 2nd century.<sup data-fn="aland"></sup></p>
+    <p>Each piece is one copy. You are among the copies of the 1300s, and the oldest are far ahead. Only 2 of these copies are from the 2nd century.<sup data-fn="aland"></sup></p>
   </div></div>
-  <div class="step"><div>
+  <div class="step short" id="river"><div>
     <h2>The copies became a river</h2>
     <p>84% of these copies are from the 11th century or later.<sup data-fn="aland"></sup> The number shows how far the text spread. It does not show that the text is true. Touch the stream to count the copies.</p>
   </div></div>
-  <div class="year" aria-hidden="true"><span>AD</span><span>30</span></div>
-  <div class="tip" hidden></div>
-  <button class="motion" type="button" aria-pressed="false" aria-label="Pause motion"><span class="ic"></span><span class="tx">Pause motion</span></button>
 </div></section>
 
 <section class="dark" id="timeline-section"><div class="wrap">
-  <h2>The timeline</h2>
-  <p class="intro">What happened, and how soon people wrote about it. Each bar covers the range of years that scholars give.</p>
+  <h2>The full timeline</h2>
+  <p class="intro">What happened, and how soon people wrote about it. Select an event or a text to see its evidence.</p>
   <div class="chips" id="tl-chips" role="group" aria-label="Filter the timeline" style="margin-bottom:24px"></div>
   <div id="timeline"></div>
   <p class="note">The shaded band is the lifetime of Jesus, from about 6 to 4 BC<sup data-fn="birth"></sup> until AD 30 or 33.<sup data-fn="death"></sup> The number beside a text is the time from his death to the writing.<span id="hyp-note" hidden> A striped bar is a source that scholars propose but that nobody has found.</span></p>
 </div></section>
 
-<section class="gray" id="claims"><div class="wrap">
-  <h2>What do the sources say?</h2>
-  <p class="intro">Each square is one source. Open a statement to read the words of each source side by side.</p>
-  <div class="key" id="claim-key"></div>
-  <div id="claim-list"></div>
+<section class="gray" id="close"><div class="wrap light">
+  <h2>How close were the writers to Jesus?</h2>
+  <p class="intro">The original pages are lost.<sup data-fn="lost"></sup> We read copies, made by hand. A short time between the writing and the oldest copy leaves less time for changes.</p>
+  <div class="sample"><span class="s-d">He is crucified<b>AD 30 or 33</b></span><span class="s-w"><i></i>The text is written<b>Scholars estimate a range</b></span><span class="s-g"><i></i>The gap<b>No copy survives from these years</b></span><span class="s-c"><i></i>The oldest copy that we have<b>Experts estimate its age from the handwriting<sup data-fn="hand"></sup></b></span></div>
+  <div id="close-plot"></div>
 </div></section>
 
-<section class="ember" id="quotes" aria-label="Quotes from the sources"><div class="wrap">
-  <h2>In their own words</h2>
-  <div class="reel" id="reel" tabindex="0" role="group" aria-label="Quotes. Use the arrow keys to move."></div>
-  <div class="turn"><button type="button" id="prev" aria-label="Previous quote">←</button><button type="button" id="next" aria-label="Next quote">→</button><span id="count"></span></div>
+<section class="dark" id="outside"><div class="wrap">
+  <h2>What if you had no Bible?</h2>
+  <p class="intro">These writers were not followers of Jesus. Each square shows a writer who supports the statement. Select a square to read the text.</p>
+  <div id="matrix"></div>
+  <div class="key" id="matrix-key"></div>
+  <div class="cards" id="outside-cards"></div>
+  <p class="note" id="outside-limit"></p>
+</div></section>
+
+<section id="matches"><div class="wrap">
+  <h2>What the Bible says, and what we found</h2>
+  <p class="intro">People, places and customs in the New Testament that evidence from outside it confirms.</p>
+  <div class="matches" id="match-list"></div>
+</div></section>
+
+<section class="gray" id="objections"><div class="wrap">
+  <h2>What would a skeptic say?</h2>
+  <p class="intro">The strongest objections, an answer to each one, and what the answer does not prove.</p>
+  <div id="objection-list"></div>
 </div></section>
 
 <section class="dark" id="map"><div class="wrap">
@@ -100,18 +123,10 @@
 </div></section>
 
 <section id="copies"><div class="wrap light">
-  <h2>How old are the oldest copies?</h2>
-  <p class="intro">We read these texts in copies. The line shows the time between the writing of a text and its oldest known copy.</p>
-  <div id="gaps"></div>
-  <p class="note" id="gap-note"></p>
-  <details><summary>See the count of Greek New Testament copies by century</summary><div id="counts" style="overflow-x:auto"></div></details>
+  <h2>When was the evidence found?</h2>
+  <p class="intro">Many of these objects and copies came to light in the last 200 years.</p>
   <div id="finds"></div>
-</div></section>
-
-<section class="gray" id="debates"><div class="wrap">
-  <h2>Where do scholars disagree?</h2>
-  <p class="intro">A source can be useful and still have open questions.</p>
-  <div class="debates" id="debate-list"></div>
+  <details><summary>See the count of Greek New Testament copies by century</summary><div id="counts" style="overflow-x:auto"></div></details>
 </div></section>
 
 <section id="library"><div class="wrap">
@@ -119,23 +134,16 @@
   <p class="intro" id="lib-intro"></p>
   <div class="tools"><input id="search" type="search" placeholder="Search titles, authors and quotes" aria-label="Search sources"><div class="chips" id="lib-chips" role="group" aria-label="Filter sources"></div></div>
   <table class="lib"><thead><tr><th>Source</th><th>Type</th><th>Date</th><th>What it says</th></tr></thead><tbody id="lib-body"></tbody></table>
+  <button class="btn" type="button" id="lib-more" style="margin-top:24px" hidden></button>
   <p id="lib-empty" class="fail" hidden>No source matches this search. Try a different word or select All.</p>
-</div></section>
-
-<section class="dark"><div class="wrap method">
-  <h2>How to read this page</h2>
-  <div><h3>Primary and secondary</h3><p>A primary source is an ancient text or object. A secondary source is later work that studies it.<sup data-fn="primary"></sup></p></div>
-  <div><h3>Dates are ranges</h3><p>Scholars estimate the date of most of these texts, so the page shows a range and not one year.<sup data-fn="dating"></sup></p></div>
-  <div><h3>Sources are not all independent</h3><p>Matthew and Luke share much material with Mark.<sup data-fn="synoptic"></sup> Two squares do not always mean two separate witnesses.</p></div>
-  <div><h3>Every fact has a footnote</h3><p>Select a number to see where a fact comes from. A value with no source is shown as unknown.</p></div>
 </div></section>
 
 <section id="notes"><div class="wrap">
   <h2 style="margin-bottom:32px">Notes</h2>
-  <ol class="notes" id="note-list"></ol>
+  <div id="note-list"></div>
 </div></section>
 </main>
-<footer><div class="wrap">Ryan Shook</div></footer>
+<footer><div class="wrap">Created by <a href="https://ryanshook.org">Ryan Shook</a></div></footer>
 
 <dialog id="dlg" aria-labelledby="dlg-title"></dialog>
 <div id="pop" popover></div>

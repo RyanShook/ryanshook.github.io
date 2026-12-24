@@ -1,223 +1,4414 @@
 [
-  {
-    "id": "galatians",
-    "title": "Galatians",
-    "author": "Paul",
-    "kind": "primary",
-    "category": "new_testament",
-    "date_start": 48,
-    "date_end": 55,
-    "date_note": null,
-    "date_url": "https://en.wikipedia.org/wiki/Dating_the_Bible",
-    "language": "Greek",
-    "reference": "Galatians 1:18-19",
-    "quote": "But of the other apostles I saw no one, except James, the Lord’s brother.",
-    "translation": "World English Bible",
+ {
+  "id": "1-thessalonians",
+  "title": "First Letter to the Thessalonians",
+  "author": "Paul",
+  "kind": "primary",
+  "category": "new_testament",
+  "date_start": 49,
+  "date_end": 51,
+  "date_note": "Usually dated about 49 to 51 CE.",
+  "date_url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians",
+  "gap_years": [
+   19,
+   21
+  ],
+  "language": "Koine Greek",
+  "reference": "1 Thessalonians 2:14-15",
+  "quote": "the Jews who killed both the Lord Jesus and their own prophets",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.biblegateway.com/passage/?search=1+Thessalonians+2%3A14-15&version=WEB",
+  "summary": "Paul says that Jesus was killed, that God raised him from the dead, and that believers wait for him.",
+  "scholar_view": "Most scholars accept Paul as the author, but some debate whether 2:13-16 is original.",
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Papyrus 46",
+   "date_start": 175,
+   "date_end": 225,
+   "url": "https://en.wikipedia.org/wiki/Papyrus_46"
+  },
+  "disputes": [
+   {
+    "text": "Verses 2:13-16 are debated.",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Usually dated about 49 to 51 CE.",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "1 Thessalonians 2:14-15. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=1+Thessalonians+2%3A14-15&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "summary",
+    "text": "Text: 1 Thessalonians 2:14-15",
+    "url": "https://www.biblegateway.com/passage/?search=1+Thessalonians+2%3A14-15&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "scholar_view",
+    "text": "Most scholars accept Paul as the author, but some debate whether 2:13-16 is original.",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 46",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_46",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "Verses 2:13-16 are debated.",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "1 Thessalonians"
+ },
+ {
+  "id": "galatians",
+  "title": "Letter to the Galatians",
+  "author": "Paul",
+  "kind": "primary",
+  "category": "new_testament",
+  "date_start": 50,
+  "date_end": 60,
+  "date_note": "Estimated at 50 to 60 CE.",
+  "date_url": "https://www.earlychristianwritings.com/galatians.html",
+  "gap_years": [
+   20,
+   30
+  ],
+  "language": "Koine Greek",
+  "reference": "Galatians 1:18-19",
+  "quote": "But of the other apostles I saw no one except James, the Lord’s brother.",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": true,
+  "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
+  "summary": "Paul says that he stayed with Peter for fifteen days and met James, the brother of the Lord.",
+  "scholar_view": "Paul was in contact with people who knew Jesus within a few years of the crucifixion.",
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Papyrus 46",
+   "date_start": 175,
+   "date_end": 225,
+   "url": "https://en.wikipedia.org/wiki/Papyrus_46"
+  },
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 50 to 60 CE.",
+    "url": "https://www.earlychristianwritings.com/galatians.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "quote",
+    "text": "Galatians 1:18-19. World English Bible (public domain)",
     "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
-    "summary": "Paul writes that he stayed with Peter in Jerusalem and also met James, the brother of Jesus.",
-    "earliest_manuscript": {
-      "name": "Papyrus 46",
-      "date_start": 175,
-      "date_end": 225,
-      "url": "https://en.wikipedia.org/wiki/Papyrus_46"
-    },
-    "disputes": []
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Galatians 1:18-19",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+1%3A18-19&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "scholar_view",
+    "text": "Paul was in contact with people who knew Jesus within a few years of the crucifixion.",
+    "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 46",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_46",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Galatians"
+ },
+ {
+  "id": "1-corinthians",
+  "title": "First Letter to the Corinthians",
+  "author": "Paul",
+  "kind": "primary",
+  "category": "new_testament",
+  "date_start": 53,
+  "date_end": 57,
+  "date_note": "Usually placed in the range 53 to 57 CE.",
+  "date_url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Corinthians",
+  "gap_years": [
+   23,
+   27
+  ],
+  "language": "Koine Greek",
+  "reference": "1 Corinthians 15:3-8",
+  "quote": "that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures, and that he appeared to Cephas, then to the twelve",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": true,
+  "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A3-8&version=WEB",
+  "summary": "Paul repeats a tradition that he received: Christ died, was buried, was raised, and appeared to named people and groups. Paul adds himself to the list.",
+  "scholar_view": "Many scholars think that this tradition is older than the letter and began in the first years after the crucifixion.",
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Papyrus 46",
+   "date_start": 175,
+   "date_end": 225,
+   "url": "https://en.wikipedia.org/wiki/Papyrus_46"
   },
-  {
-    "id": "1-corinthians",
-    "title": "1 Corinthians",
-    "author": "Paul",
-    "kind": "primary",
-    "category": "new_testament",
-    "date_start": 53,
-    "date_end": 57,
-    "date_note": null,
-    "date_url": "https://en.wikipedia.org/wiki/Dating_the_Bible",
-    "language": "Greek",
-    "reference": "1 Corinthians 15:3-8",
-    "quote": "For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures, and that he appeared to Cephas, then to the twelve.",
-    "translation": "World English Bible",
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Usually placed in the range 53 to 57 CE.",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Corinthians",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "1 Corinthians 15:3-8. World English Bible (public domain)",
     "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A3-8&version=WEB",
-    "summary": "Paul repeats a summary of the death, burial and appearances of Jesus. He says that he received it from others.",
-    "earliest_manuscript": {
-      "name": "Papyrus 46",
-      "date_start": 175,
-      "date_end": 225,
-      "url": "https://en.wikipedia.org/wiki/Papyrus_46"
-    },
-    "disputes": []
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "summary",
+    "text": "Text: 1 Corinthians 15:3-8",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A3-8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "scholar_view",
+    "text": "Many scholars think that this tradition is older than the letter and began in the first years after the crucifixion.",
+    "url": "https://en.wikipedia.org/wiki/Empty_tomb",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 46",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_46",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "1 Corinthians"
+ },
+ {
+  "id": "romans",
+  "title": "Letter to the Romans",
+  "author": "Paul",
+  "kind": "primary",
+  "category": "new_testament",
+  "date_start": 55,
+  "date_end": 57,
+  "date_note": "Dated late 55 to early 57 CE.",
+  "date_url": "https://en.wikipedia.org/wiki/Epistle_to_the_Romans",
+  "gap_years": [
+   25,
+   27
+  ],
+  "language": "Koine Greek",
+  "reference": "Romans 1:3-4",
+  "quote": "who was born of the offspring of David according to the flesh",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.biblegateway.com/passage/?search=Romans+1%3A3-4&version=WEB",
+  "summary": "Paul says that Jesus was a descendant of David and was declared Son of God by the resurrection.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Papyrus 46",
+   "date_start": 175,
+   "date_end": 225,
+   "url": "https://en.wikipedia.org/wiki/Papyrus_46"
   },
-  {
-    "id": "mark",
-    "title": "Gospel of Mark",
-    "author": "Mark (by tradition)",
-    "kind": "primary",
-    "category": "new_testament",
-    "date_start": 65,
-    "date_end": 73,
-    "date_note": null,
-    "date_url": "https://en.wikipedia.org/wiki/Dating_the_Bible",
-    "language": "Greek",
-    "reference": "Mark 15:15",
-    "quote": "Pilate, wishing to please the multitude, released Barabbas to them, and handed over Jesus, when he had flogged him, to be crucified.",
-    "translation": "World English Bible",
-    "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A15&version=WEB",
-    "summary": "A narrative of the public work, trial and death of Jesus.",
-    "earliest_manuscript": {
-      "name": "Papyrus 137",
-      "date_start": 150,
-      "date_end": 250,
-      "url": "https://en.wikipedia.org/wiki/Papyrus_137"
-    },
-    "disputes": []
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Dated late 55 to early 57 CE.",
+    "url": "https://en.wikipedia.org/wiki/Epistle_to_the_Romans",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Romans 1:3-4. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+1%3A3-4&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Romans 1:3-4",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+1%3A3-4&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 46",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_46",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Romans"
+ },
+ {
+  "id": "philippians",
+  "title": "Letter to the Philippians",
+  "author": "Paul",
+  "kind": "primary",
+  "category": "new_testament",
+  "date_start": 52,
+  "date_end": 62,
+  "date_note": "Dates run from 52 to about 62 CE. The date depends on where Paul was in prison.",
+  "date_url": "https://en.wikipedia.org/wiki/Epistle_to_the_Philippians",
+  "gap_years": [
+   22,
+   32
+  ],
+  "language": "Koine Greek",
+  "reference": "Philippians 2:6-8",
+  "quote": "becoming obedient to the point of death, yes, the death of the cross",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.biblegateway.com/passage/?search=Philippians+2%3A6-8&version=WEB",
+  "summary": "A poetic passage says that Jesus existed in the form of God, became human, and died on a cross.",
+  "scholar_view": "Bart Ehrman suggests that this passage is an early Christian poem that is older than the letter.",
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Papyrus 46",
+   "date_start": 175,
+   "date_end": 225,
+   "url": "https://en.wikipedia.org/wiki/Papyrus_46"
   },
-  {
-    "id": "josephus-james",
-    "title": "Antiquities of the Jews, Book 20",
-    "author": "Flavius Josephus",
-    "kind": "primary",
-    "category": "jewish",
-    "date_start": 93,
-    "date_end": 94,
-    "date_note": null,
-    "date_url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
-    "language": "Greek",
-    "reference": "Antiquities 20.9.1",
-    "quote": "the brother of Jesus, who was called Christ, whose name was James",
-    "translation": "William Whiston, 1737",
-    "url": "https://www.gutenberg.org/files/2848/2848-h/2848-h.htm",
-    "summary": "Josephus reports the execution of James. He identifies James by his brother, Jesus.",
-    "earliest_manuscript": null,
-    "disputes": [
-      {
-        "text": "Almost all modern scholars accept this passage as authentic. A few question it.",
-        "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
-      }
-    ]
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Dates run from 52 to about 62 CE. The date depends on where Paul was in prison.",
+    "url": "https://en.wikipedia.org/wiki/Epistle_to_the_Philippians",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Philippians 2:6-8. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Philippians+2%3A6-8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Philippians 2:6-8",
+    "url": "https://www.biblegateway.com/passage/?search=Philippians+2%3A6-8&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "scholar_view",
+    "text": "Bart Ehrman suggests that this passage is an early Christian poem that is older than the letter.",
+    "url": "https://en.wikipedia.org/wiki/Epistle_to_the_Philippians",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 46",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_46",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Philippians"
+ },
+ {
+  "id": "mark",
+  "title": "Gospel of Mark",
+  "author": "Anonymous. Church tradition names Mark, a companion of Peter",
+  "kind": "primary",
+  "category": "new_testament",
+  "date_start": 65,
+  "date_end": 80,
+  "date_note": "Estimated at 65 to 80 CE. Many scholars place it near the year 70.",
+  "date_url": "https://www.earlychristianwritings.com/mark.html",
+  "gap_years": [
+   35,
+   50
+  ],
+  "language": "Koine Greek",
+  "reference": "Mark 15:43-46",
+  "quote": "He bought a linen cloth, and taking him down, wound him in the linen cloth and laid him in a tomb which had been cut out of a rock.",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A43-46&version=WEB",
+  "summary": "The shortest gospel. It tells of the baptism, teaching, healings, temple incident, crucifixion, burial and empty tomb.",
+  "scholar_view": "The author is not named in the text, and scholars debate who the author was.",
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Papyrus 137",
+   "date_start": 150,
+   "date_end": 250,
+   "url": "https://en.wikipedia.org/wiki/Papyrus_137"
   },
-  {
-    "id": "josephus-testimonium",
-    "title": "Antiquities of the Jews, Book 18",
-    "author": "Flavius Josephus",
-    "kind": "primary",
-    "category": "jewish",
-    "date_start": 93,
-    "date_end": 94,
-    "date_note": null,
-    "date_url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
-    "language": "Greek",
-    "reference": "Antiquities 18.3.3",
-    "quote": "And when Pilate, at the suggestion of the principal men amongst us, had condemned him to the cross, those that loved him at the first did not forsake him",
-    "translation": "William Whiston, 1737",
-    "url": "https://www.gutenberg.org/files/2848/2848-h/2848-h.htm",
-    "summary": "A short passage about Jesus, his teaching and his death under Pilate.",
-    "earliest_manuscript": {
-      "name": "Ambrosianus 370",
-      "date_start": 1000,
-      "date_end": 1100,
-      "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
-    },
-    "disputes": [
-      {
-        "text": "Most scholars think that Josephus wrote a core passage and that Christian copyists added to it. A minority think that all of it is a later addition.",
-        "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
-      }
-    ]
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 65 to 80 CE. Many scholars place it near the year 70.",
+    "url": "https://www.earlychristianwritings.com/mark.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "date",
+    "text": "Rafael Rodriguez says that most scholars choose 65 to 70 CE and many others 71 to 75.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Mark",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Mark 15:43-46. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A43-46&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Mark 15:43-46",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+15%3A43-46&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "scholar_view",
+    "text": "The author is not named in the text, and scholars debate who the author was.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Mark",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 137",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_137",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "matthew",
+  "title": "Gospel of Matthew",
+  "author": "Anonymous. Church tradition names Matthew the apostle",
+  "kind": "primary",
+  "category": "new_testament",
+  "date_start": 80,
+  "date_end": 100,
+  "date_note": "Estimated at 80 to 100 CE. N. T. Wright and John Wenham argue for an earlier date.",
+  "date_url": "https://www.earlychristianwritings.com/matthew.html",
+  "gap_years": [
+   50,
+   70
+  ],
+  "language": "Koine Greek",
+  "reference": "Matthew 28:11-15",
+  "quote": "Say that his disciples came by night and stole him away while we slept.",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.biblegateway.com/passage/?search=Matthew+28%3A11-15&version=WEB",
+  "summary": "It tells of the birth in Bethlehem, the teaching of Jesus, his death and his resurrection. It also reports a rival story that the disciples stole the body.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Papyrus 104",
+   "date_start": 100,
+   "date_end": 200,
+   "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P104"
   },
-  {
-    "id": "pliny-letter",
-    "title": "Letter to Emperor Trajan",
-    "author": "Pliny the Younger",
-    "kind": "primary",
-    "category": "roman",
-    "date_start": 110,
-    "date_end": 113,
-    "date_note": null,
-    "date_url": "https://en.wikipedia.org/wiki/Pliny_the_Younger_on_Christians",
-    "language": "Latin",
-    "reference": "Letters 10.96",
-    "quote": "they met on a stated day before it was light, and addressed a form of prayer to Christ, as to a divinity",
-    "translation": "William Melmoth, revised by F. C. T. Bosanquet",
-    "url": "https://www.gutenberg.org/ebooks/2811",
-    "summary": "A Roman governor asks the emperor how to try Christians. He describes what they do when they meet.",
-    "earliest_manuscript": null,
-    "disputes": [
-      {
-        "text": "Scholars generally accept the letter as authentic. A 2017 study of its style suggested that text was added to it.",
-        "url": "https://en.wikipedia.org/wiki/Pliny_the_Younger_on_Christians"
-      }
-    ]
+  "disputes": [
+   {
+    "text": "N. T. Wright and John Wenham argue for a date in the 40s or 50s.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Matthew"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 80 to 100 CE. N. T. Wright and John Wenham argue for an earlier date.",
+    "url": "https://www.earlychristianwritings.com/matthew.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "date",
+    "text": "The usual date is 80 to 90 CE.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Matthew",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Matthew 28:11-15. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+28%3A11-15&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Matthew 28:11-15",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+28%3A11-15&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 104",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P104",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "dispute",
+    "text": "N. T. Wright and John Wenham argue for a date in the 40s or 50s.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Matthew",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "luke",
+  "title": "Gospel of Luke",
+  "author": "Anonymous. Church tradition names Luke, a companion of Paul",
+  "kind": "primary",
+  "category": "new_testament",
+  "date_start": 80,
+  "date_end": 130,
+  "date_note": "Estimated at 80 to 130 CE. Many scholars prefer 80 to 90.",
+  "date_url": "https://www.earlychristianwritings.com/luke.html",
+  "gap_years": [
+   50,
+   100
+  ],
+  "language": "Koine Greek",
+  "reference": "Luke 3:1-3",
+  "quote": "Now in the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judea",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.biblegateway.com/passage/?search=Luke+3%3A1-3&version=WEB",
+  "summary": "The author says that the account comes from eyewitness reports. It links the story of Jesus to named rulers.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Papyrus 4",
+   "date_start": 150,
+   "date_end": 300,
+   "url": "https://en.wikipedia.org/wiki/Papyrus_4"
   },
-  {
-    "id": "tacitus-annals",
-    "title": "Annals, Book 15",
-    "author": "Tacitus",
-    "kind": "primary",
-    "category": "roman",
-    "date_start": 115,
-    "date_end": 116,
-    "date_note": null,
-    "date_url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
-    "language": "Latin",
-    "reference": "Annals 15.44",
-    "quote": "Christus, from whom the name had its origin, suffered the extreme penalty during the reign of Tiberius at the hands of one of our procurators, Pontius Pilatus",
-    "translation": "Church and Brodribb, 1876",
-    "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
-    "summary": "The Roman historian explains who the Christians were when he describes the fire of Rome under Nero.",
-    "earliest_manuscript": {
-      "name": "Second Medicean manuscript",
-      "date_start": 1000,
-      "date_end": 1100,
-      "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus"
-    },
-    "disputes": [
-      {
-        "text": "Most scholars accept the passage as authentic. Tacitus calls Pilate a procurator, but the Pilate Stone calls him a prefect.",
-        "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus"
-      }
-    ]
+  "disputes": [
+   {
+    "text": "Most critical scholars think that Luke is wrong about the census of Quirinius.",
+    "url": "https://en.wikipedia.org/wiki/Census_of_Quirinius"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 80 to 130 CE. Many scholars prefer 80 to 90.",
+    "url": "https://www.earlychristianwritings.com/luke.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "date",
+    "text": "The most common date is about 80 to 90 CE.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Luke",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Luke 3:1-3. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+3%3A1-3&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Luke 3:1-3",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+3%3A1-3&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 4",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_4",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "Most critical scholars think that Luke is wrong about the census of Quirinius.",
+    "url": "https://en.wikipedia.org/wiki/Census_of_Quirinius",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "acts",
+  "title": "Acts of the Apostles",
+  "author": "Anonymous. The same author as the Gospel of Luke",
+  "kind": "primary",
+  "category": "new_testament",
+  "date_start": 80,
+  "date_end": 130,
+  "date_note": "Estimated at 80 to 130 CE. Many scholars prefer 80 to 90.",
+  "date_url": "https://www.earlychristianwritings.com/acts.html",
+  "gap_years": [
+   50,
+   100
+  ],
+  "language": "Koine Greek",
+  "reference": "Acts 2:32",
+  "quote": "This Jesus God raised up, to which we all are witnesses.",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.biblegateway.com/passage/?search=Acts+2%3A32&version=WEB",
+  "summary": "It tells of the first followers after the death of Jesus. Their speeches say that he was killed and that God raised him.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Papyrus 29",
+   "date_start": 200,
+   "date_end": 299,
+   "url": "https://en.wikipedia.org/wiki/Papyrus_29"
   },
-  {
-    "id": "p52",
-    "title": "Rylands Papyrus P52",
-    "author": "Unknown copyist",
-    "kind": "primary",
-    "category": "manuscript",
-    "date_start": 100,
-    "date_end": 200,
-    "date_note": null,
-    "date_url": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
-    "language": "Greek",
-    "reference": "John 18:31-33, 37-38",
-    "quote": null,
-    "translation": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 80 to 130 CE. Many scholars prefer 80 to 90.",
+    "url": "https://www.earlychristianwritings.com/acts.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "date",
+    "text": "The usual date is 80 to 90 CE.",
+    "url": "https://en.wikipedia.org/wiki/Acts_of_the_Apostles",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Acts 2:32. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Acts+2%3A32&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Acts 2:32",
+    "url": "https://www.biblegateway.com/passage/?search=Acts+2%3A32&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 29",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_29",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "john",
+  "title": "Gospel of John",
+  "author": "Anonymous. The text points to a disciple whom Jesus loved",
+  "kind": "primary",
+  "category": "new_testament",
+  "date_start": 90,
+  "date_end": 120,
+  "date_note": "Estimated at 90 to 120 CE. Most scholars say 90 to 100.",
+  "date_url": "https://www.earlychristianwritings.com/john.html",
+  "gap_years": [
+   60,
+   90
+  ],
+  "language": "Koine Greek",
+  "reference": "John 19:19",
+  "quote": "Pilate wrote a title also, and put it on the cross. There was written, “JESUS OF NAZARETH, THE KING OF THE JEWS.”",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.biblegateway.com/passage/?search=John+19%3A19&version=WEB",
+  "summary": "It gives a different order and style from the other gospels, and it names places in Jerusalem such as Bethesda and Siloam.",
+  "scholar_view": "There is no agreement on who the beloved disciple was. Many scholars still accept the tradition that John the apostle wrote it.",
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Papyrus 52",
+   "date_start": 100,
+   "date_end": 225,
+   "url": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52"
+  },
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 90 to 120 CE. Most scholars say 90 to 100.",
+    "url": "https://www.earlychristianwritings.com/john.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "date",
+    "text": "Most scholars say 90 to 100 CE.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_John",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "John 19:19. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=John+19%3A19&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "summary",
+    "text": "Text: John 19:19",
+    "url": "https://www.biblegateway.com/passage/?search=John+19%3A19&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "scholar_view",
+    "text": "There is no agreement on who the beloved disciple was. Many scholars still accept the tradition that John the apostle wrote it.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_John",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 52",
     "url": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
-    "summary": "A small piece of the Gospel of John. It contains part of the trial before Pilate.",
-    "earliest_manuscript": null,
-    "disputes": [
-      {
-        "text": "Proposed dates go from the first half of the 2nd century to about AD 200. Handwriting alone cannot give a narrow date.",
-        "url": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52"
-      }
-    ]
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "hebrews",
+  "title": "Letter to the Hebrews",
+  "author": "Unknown",
+  "kind": "primary",
+  "category": "new_testament",
+  "date_start": 50,
+  "date_end": 95,
+  "date_note": "Estimated at 50 to 95 CE.",
+  "date_url": "https://www.earlychristianwritings.com/hebrews.html",
+  "gap_years": [
+   20,
+   65
+  ],
+  "language": "Koine Greek",
+  "reference": "Hebrews 5:7",
+  "quote": "having offered up prayers and petitions with strong crying and tears to him who was able to save him from death",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.biblegateway.com/passage/?search=Hebrews+5%3A7&version=WEB",
+  "summary": "The author says that Jesus came from the tribe of Judah and prayed with tears before his death.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Papyrus 46",
+   "date_start": 175,
+   "date_end": 225,
+   "url": "https://en.wikipedia.org/wiki/Papyrus_46"
   },
-  {
-    "id": "pilate-stone",
-    "title": "Pilate Stone",
-    "author": "Inscription of Pontius Pilate",
-    "kind": "primary",
-    "category": "archaeology",
-    "date_start": 26,
-    "date_end": 36,
-    "date_note": "The range is the time when Pilate was in office.",
-    "date_url": "https://en.wikipedia.org/wiki/Pilate_stone",
-    "language": "Latin",
-    "reference": "Caesarea Maritima, found 1961",
-    "quote": "[...PONTI]US PILATUS [...PRAEF]ECTUS IUDA[EA]E",
-    "translation": null,
-    "url": "https://en.wikipedia.org/wiki/Pilate_stone",
-    "summary": "A limestone block that names Pontius Pilate as prefect of Judea. It is the only inscription from his lifetime that names him and his office.",
-    "earliest_manuscript": null,
-    "disputes": []
-  }
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 50 to 95 CE.",
+    "url": "https://www.earlychristianwritings.com/hebrews.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "quote",
+    "text": "Hebrews 5:7. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=Hebrews+5%3A7&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Hebrews 5:7",
+    "url": "https://www.biblegateway.com/passage/?search=Hebrews+5%3A7&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 46",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_46",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Hebrews"
+ },
+ {
+  "id": "1-peter",
+  "title": "First Letter of Peter",
+  "author": "The text names Peter. Authorship is disputed",
+  "kind": "primary",
+  "category": "new_testament",
+  "date_start": 80,
+  "date_end": 110,
+  "date_note": "Estimated at 80 to 110 CE. The date is earlier if Peter is the author.",
+  "date_url": "https://www.earlychristianwritings.com/1peter.html",
+  "gap_years": [
+   50,
+   80
+  ],
+  "language": "Koine Greek",
+  "reference": "1 Peter 2:21-24",
+  "quote": "When he was cursed, he didn’t curse back. When he suffered, he didn’t threaten",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.biblegateway.com/passage/?search=1+Peter+2%3A21-24&version=WEB",
+  "summary": "The letter describes the suffering of Jesus as an example to follow.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Papyrus 72",
+   "date_start": 200,
+   "date_end": 400,
+   "url": "https://en.wikipedia.org/wiki/Papyrus_72"
+  },
+  "disputes": [
+   {
+    "text": "Bart Ehrman and others reject Peter as the author. Other scholars accept him.",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_of_Peter"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 80 to 110 CE. The date is earlier if Peter is the author.",
+    "url": "https://www.earlychristianwritings.com/1peter.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "quote",
+    "text": "1 Peter 2:21-24. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=1+Peter+2%3A21-24&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "summary",
+    "text": "Text: 1 Peter 2:21-24",
+    "url": "https://www.biblegateway.com/passage/?search=1+Peter+2%3A21-24&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 72",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_72",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "Bart Ehrman and others reject Peter as the author. Other scholars accept him.",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_of_Peter",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "1 Peter"
+ },
+ {
+  "id": "1-timothy",
+  "title": "First Letter to Timothy",
+  "author": "The text names Paul. Authorship is disputed",
+  "kind": "primary",
+  "category": "new_testament",
+  "date_start": 80,
+  "date_end": 150,
+  "date_note": "Late first century to the first half of the second century CE. The date is earlier if Paul is the author.",
+  "date_url": "https://en.wikipedia.org/wiki/First_Epistle_to_Timothy",
+  "gap_years": [
+   50,
+   120
+  ],
+  "language": "Koine Greek",
+  "reference": "1 Timothy 6:13",
+  "quote": "Christ Jesus who before Pontius Pilate testified the good confession",
+  "translation": "World English Bible (public domain)",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A13&version=WEB",
+  "summary": "The letter names Pontius Pilate as the governor before whom Jesus gave testimony.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Papyrus 133",
+   "date_start": 330,
+   "date_end": 360,
+   "url": "https://en.wikipedia.org/wiki/First_Epistle_to_Timothy"
+  },
+  "disputes": [
+   {
+    "text": "Many scholars think that a later Christian wrote this letter in the name of Paul.",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_Timothy"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Late first century to the first half of the second century CE. The date is earlier if Paul is the author.",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_Timothy",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "1 Timothy 6:13. World English Bible (public domain)",
+    "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A13&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "summary",
+    "text": "Text: 1 Timothy 6:13",
+    "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A13&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus 133",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_Timothy",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "Many scholars think that a later Christian wrote this letter in the name of Paul.",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_Timothy",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "1 Timothy"
+ },
+ {
+  "id": "1-clement",
+  "title": "First Letter of Clement",
+  "author": "Attributed to Clement of Rome",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 80,
+  "date_end": 140,
+  "date_note": "Estimated at 80 to 140 CE. The most common date is about 96.",
+  "date_url": "https://www.earlychristianwritings.com/1clement.html",
+  "gap_years": [
+   50,
+   110
+  ],
+  "language": "Greek",
+  "reference": "1 Clement 42",
+  "quote": "being fully assured by the resurrection of our Lord Jesus Christ",
+  "translation": "John Keith",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/1010.htm",
+  "summary": "The letter says that the apostles preached because the resurrection made them sure. It also mentions the deaths of Peter and Paul.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Codex Alexandrinus",
+   "date_start": 400,
+   "date_end": 440,
+   "url": "https://en.wikipedia.org/wiki/Codex_Alexandrinus"
+  },
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 80 to 140 CE. The most common date is about 96.",
+    "url": "https://www.earlychristianwritings.com/1clement.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "date",
+    "text": "The most common date is about 96 CE. Some scholars say before 70.",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_of_Clement",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "1 Clement 42. John Keith",
+    "url": "https://www.newadvent.org/fathers/1010.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: 1 Clement 42",
+    "url": "https://www.newadvent.org/fathers/1010.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Codex Alexandrinus",
+    "url": "https://en.wikipedia.org/wiki/Codex_Alexandrinus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "1 Clement"
+ },
+ {
+  "id": "didache",
+  "title": "Didache (Teaching of the Twelve Apostles)",
+  "author": "Unknown",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 50,
+  "date_end": 150,
+  "date_note": "Estimates run from 50 to 150 CE. Most scholars now say first century.",
+  "date_url": "https://en.wikipedia.org/wiki/Didache",
+  "gap_years": [
+   20,
+   120
+  ],
+  "language": "Greek",
+  "reference": "Didache 9",
+  "quote": "which You made known to us through Jesus Your Servant",
+  "translation": "M. B. Riddle, Ante-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/0714.htm",
+  "summary": "An early church manual. It gives prayers for the shared meal and calls Jesus the servant of God.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimates run from 50 to 150 CE. Most scholars now say first century.",
+    "url": "https://en.wikipedia.org/wiki/Didache",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Didache 9. M. B. Riddle, Ante-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/0714.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Didache 9",
+    "url": "https://www.newadvent.org/fathers/0714.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "note",
+    "text": "The full Greek text survives in Codex Hierosolymitanus, dated 1056. Older small fragments exist.",
+    "url": "https://en.wikipedia.org/wiki/Didache",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Didache"
+ },
+ {
+  "id": "ignatius-trallians",
+  "title": "Letter to the Trallians",
+  "author": "Ignatius of Antioch",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 105,
+  "date_end": 115,
+  "date_note": "Estimated at 105 to 115 CE. Some scholars date it a few decades later.",
+  "date_url": "https://www.earlychristianwritings.com/ignatius.html",
+  "gap_years": [
+   75,
+   85
+  ],
+  "language": "Greek",
+  "reference": "Trallians 9",
+  "quote": "He was truly persecuted under Pontius Pilate; He was truly crucified, and [truly] died",
+  "translation": "Roberts and Donaldson, Ante-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/0106.htm",
+  "summary": "Ignatius says that Jesus was a descendant of David, was the son of Mary, was crucified under Pilate, and was raised.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 105 to 115 CE. Some scholars date it a few decades later.",
+    "url": "https://www.earlychristianwritings.com/ignatius.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "date",
+    "text": "Richard Pervo dated the death of Ignatius to 135-140 CE. Timothy Barnes prefers the 140s.",
+    "url": "https://en.wikipedia.org/wiki/Ignatius_of_Antioch",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Trallians 9. Roberts and Donaldson, Ante-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/0106.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Trallians 9",
+    "url": "https://www.newadvent.org/fathers/0106.htm",
+    "publisher": "New Advent"
+   }
+  ],
+  "short_title": "Ignatius, Trallians"
+ },
+ {
+  "id": "ignatius-smyrnaeans",
+  "title": "Letter to the Smyrnaeans",
+  "author": "Ignatius of Antioch",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 105,
+  "date_end": 115,
+  "date_note": "Estimated at 105 to 115 CE. Some scholars date it a few decades later.",
+  "date_url": "https://www.earlychristianwritings.com/ignatius.html",
+  "gap_years": [
+   75,
+   85
+  ],
+  "language": "Greek",
+  "reference": "Smyrnaeans 1",
+  "quote": "was truly, under Pontius Pilate and Herod the tetrarch, nailed [to the cross] for us in His flesh",
+  "translation": "Roberts and Donaldson, Ante-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/0109.htm",
+  "summary": "Ignatius says that Jesus was born of a virgin, was baptized by John, and was nailed to the cross.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 105 to 115 CE. Some scholars date it a few decades later.",
+    "url": "https://www.earlychristianwritings.com/ignatius.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "date",
+    "text": "Richard Pervo dated the death of Ignatius to 135-140 CE. Timothy Barnes prefers the 140s.",
+    "url": "https://en.wikipedia.org/wiki/Ignatius_of_Antioch",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Smyrnaeans 1. Roberts and Donaldson, Ante-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/0109.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Smyrnaeans 1",
+    "url": "https://www.newadvent.org/fathers/0109.htm",
+    "publisher": "New Advent"
+   }
+  ],
+  "short_title": "Ignatius, Smyrnaeans"
+ },
+ {
+  "id": "papias",
+  "title": "Exposition of the Sayings of the Lord (fragments)",
+  "author": "Papias of Hierapolis, quoted by Eusebius",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 100,
+  "date_end": 130,
+  "date_note": "Many scholars give 100 to 120 CE. Dates of 125 or 130 are also common.",
+  "date_url": "https://en.wikipedia.org/wiki/Papias_of_Hierapolis",
+  "gap_years": [
+   70,
+   100
+  ],
+  "language": "Greek",
+  "reference": "Eusebius, Church History 3.39.15",
+  "quote": "Mark, having become the interpreter of Peter, wrote down accurately, though not in order, whatsoever he remembered of the things said or done by Christ.",
+  "translation": "A. C. McGiffert, Nicene and Post-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/250103.htm",
+  "summary": "Papias says that Mark wrote down what Peter taught, and that Matthew collected the sayings of Jesus.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Many scholars give 100 to 120 CE. Dates of 125 or 130 are also common.",
+    "url": "https://en.wikipedia.org/wiki/Papias_of_Hierapolis",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Eusebius, Church History 3.39.15. A. C. McGiffert, Nicene and Post-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/250103.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Eusebius, Church History 3.39.15",
+    "url": "https://www.newadvent.org/fathers/250103.htm",
+    "publisher": "New Advent"
+   }
+  ],
+  "short_title": "Papias"
+ },
+ {
+  "id": "quadratus",
+  "title": "Apology (one fragment)",
+  "author": "Quadratus of Athens, quoted by Eusebius",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 120,
+  "date_end": 130,
+  "date_note": "Estimated at 120 to 130 CE. It was addressed to the emperor Hadrian.",
+  "date_url": "https://www.earlychristianwritings.com/quadratus.html",
+  "gap_years": [
+   90,
+   100
+  ],
+  "language": "Greek",
+  "reference": "Eusebius, Church History 4.3.2",
+  "quote": "they were alive for quite a while, so that some of them lived even to our day",
+  "translation": "A. C. McGiffert, Nicene and Post-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/250104.htm",
+  "summary": "Quadratus says that some people whom Jesus healed or raised lived into his own time.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 120 to 130 CE. It was addressed to the emperor Hadrian.",
+    "url": "https://www.earlychristianwritings.com/quadratus.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "date",
+    "text": "He gave his apology to the emperor Hadrian.",
+    "url": "https://www.earlychristianwritings.com/quadratus.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "quote",
+    "text": "Eusebius, Church History 4.3.2. A. C. McGiffert, Nicene and Post-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/250104.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Eusebius, Church History 4.3.2",
+    "url": "https://www.newadvent.org/fathers/250104.htm",
+    "publisher": "New Advent"
+   }
+  ],
+  "short_title": "Quadratus"
+ },
+ {
+  "id": "justin-apology",
+  "title": "First Apology",
+  "author": "Justin Martyr",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 150,
+  "date_end": 160,
+  "date_note": "Estimated at 150 to 160 CE.",
+  "date_url": "https://www.earlychristianwritings.com/justin.html",
+  "gap_years": [
+   120,
+   130
+  ],
+  "language": "Greek",
+  "reference": "First Apology 48",
+  "quote": "And that He did those things, you can learn from the Acts of Pontius Pilate.",
+  "translation": "Dods and Reith, Ante-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/0126.htm",
+  "summary": "Justin says that Jesus healed the sick, and he points his readers to a record made under Pilate.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Parisinus graecus 450",
+   "date_start": 1364,
+   "date_end": 1364,
+   "url": "https://en.wikipedia.org/wiki/Justin_Martyr"
+  },
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 150 to 160 CE.",
+    "url": "https://www.earlychristianwritings.com/justin.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "quote",
+    "text": "First Apology 48. Dods and Reith, Ante-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/0126.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: First Apology 48",
+    "url": "https://www.newadvent.org/fathers/0126.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Parisinus graecus 450",
+    "url": "https://en.wikipedia.org/wiki/Justin_Martyr",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Justin, Apology"
+ },
+ {
+  "id": "justin-trypho",
+  "title": "Dialogue with Trypho",
+  "author": "Justin Martyr",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 150,
+  "date_end": 160,
+  "date_note": "Estimated at 150 to 160 CE.",
+  "date_url": "https://www.earlychristianwritings.com/justin.html",
+  "gap_years": [
+   120,
+   130
+  ],
+  "language": "Greek",
+  "reference": "Dialogue with Trypho 108",
+  "quote": "his disciples stole him by night from the tomb, where he was laid when unfastened from the cross",
+  "translation": "Dods and Reith, Ante-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/01287.htm",
+  "summary": "Justin reports what he says Jewish opponents taught: that the disciples stole the body and deceived people.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Parisinus graecus 450",
+   "date_start": 1364,
+   "date_end": 1364,
+   "url": "https://en.wikipedia.org/wiki/Justin_Martyr"
+  },
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 150 to 160 CE.",
+    "url": "https://www.earlychristianwritings.com/justin.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "quote",
+    "text": "Dialogue with Trypho 108. Dods and Reith, Ante-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/01287.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Dialogue with Trypho 108",
+    "url": "https://www.newadvent.org/fathers/01287.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Parisinus graecus 450",
+    "url": "https://en.wikipedia.org/wiki/Justin_Martyr",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Justin, Trypho"
+ },
+ {
+  "id": "irenaeus",
+  "title": "Against Heresies",
+  "author": "Irenaeus of Lyons",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 174,
+  "date_end": 189,
+  "date_note": "Written between 174 and 189 CE.",
+  "date_url": "https://en.wikipedia.org/wiki/Against_Heresies",
+  "gap_years": [
+   144,
+   159
+  ],
+  "language": "Greek",
+  "reference": "Against Heresies 3.1.1",
+  "quote": "Mark, the disciple and interpreter of Peter, did also hand down to us in writing what had been preached by Peter.",
+  "translation": "Roberts and Rambaut, Ante-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/0103301.htm",
+  "summary": "Irenaeus names Matthew, Mark, Luke and John as the authors of the four gospels.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Papyrus Oxyrhynchus 405",
+   "date_start": 190,
+   "date_end": 210,
+   "url": "https://en.wikipedia.org/wiki/Against_Heresies"
+  },
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Written between 174 and 189 CE.",
+    "url": "https://en.wikipedia.org/wiki/Against_Heresies",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Against Heresies 3.1.1. Roberts and Rambaut, Ante-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/0103301.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Against Heresies 3.1.1",
+    "url": "https://www.newadvent.org/fathers/0103301.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus Oxyrhynchus 405",
+    "url": "https://en.wikipedia.org/wiki/Against_Heresies",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Irenaeus"
+ },
+ {
+  "id": "gospel-of-thomas",
+  "title": "Gospel of Thomas",
+  "author": "Unknown. The text names Didymus Judas Thomas",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 50,
+  "date_end": 140,
+  "date_note": "Estimated at 50 to 140 CE. Most scholars say second century.",
+  "date_url": "https://www.earlychristianwritings.com/thomas.html",
+  "gap_years": [
+   20,
+   110
+  ],
+  "language": "Greek, and a Coptic translation",
+  "reference": "Gospel of Thomas 20 and 54",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://www.earlychristianwritings.com/text/thomas-lambdin.html",
+  "summary": "A list of sayings of Jesus with no story of his life or death. Some sayings match the New Testament gospels.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Papyrus Oxyrhynchus 1",
+   "date_start": 200,
+   "date_end": 250,
+   "url": "https://en.wikipedia.org/wiki/Gospel_of_Thomas"
+  },
+  "disputes": [
+   {
+    "text": "Scholars disagree on whether Thomas used the New Testament gospels.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Thomas"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 50 to 140 CE. Most scholars say second century.",
+    "url": "https://www.earlychristianwritings.com/thomas.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "date",
+    "text": "Most scholars place Thomas in the second century CE.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Thomas",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Gospel of Thomas 20 and 54",
+    "url": "https://www.earlychristianwritings.com/text/thomas-lambdin.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Papyrus Oxyrhynchus 1",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Thomas",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "Scholars disagree on whether Thomas used the New Testament gospels.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Thomas",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "gospel-of-peter",
+  "title": "Gospel of Peter (fragment)",
+  "author": "Unknown. The text names Peter",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 70,
+  "date_end": 160,
+  "date_note": "Estimated at 70 to 160 CE.",
+  "date_url": "https://www.earlychristianwritings.com/gospelpeter.html",
+  "gap_years": [
+   40,
+   130
+  ],
+  "language": "Greek",
+  "reference": "Gospel of Peter 8",
+  "quote": "Give us soldiers, that we may guard his sepulchre for three days",
+  "translation": "J. Armitage Robinson",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/1001.htm",
+  "summary": "An account of the trial, crucifixion and resurrection. It describes soldiers at the tomb who see the resurrection.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Akhmim codex",
+   "date_start": 700,
+   "date_end": 899,
+   "url": "https://en.wikipedia.org/wiki/Gospel_of_Peter"
+  },
+  "disputes": [
+   {
+    "text": "John Dominic Crossan thinks that it contains an older story of the crucifixion. Craig Evans thinks that it is a second-century reply to critics.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Peter"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 70 to 160 CE.",
+    "url": "https://www.earlychristianwritings.com/gospelpeter.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "quote",
+    "text": "Gospel of Peter 8. J. Armitage Robinson",
+    "url": "https://www.newadvent.org/fathers/1001.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Gospel of Peter 8",
+    "url": "https://www.newadvent.org/fathers/1001.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Akhmim codex",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Peter",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "John Dominic Crossan thinks that it contains an older story of the crucifixion. Craig Evans thinks that it is a second-century reply to critics.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Peter",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Gospel of Peter"
+ },
+ {
+  "id": "egerton-gospel",
+  "title": "Egerton Gospel (Egerton Papyrus 2)",
+  "author": "Unknown",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 70,
+  "date_end": 120,
+  "date_note": "The text is estimated at 70 to 120 CE.",
+  "date_url": "https://www.earlychristianwritings.com/egerton.html",
+  "gap_years": [
+   40,
+   90
+  ],
+  "language": "Greek",
+  "reference": "Fragment 1, recto",
+  "quote": "there cometh unto him a leper and saith, Master Jesus",
+  "translation": "Bell and Skeat, 1935",
+  "quote_rights": "short quotation; the translation may be in copyright",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.earlychristianwritings.com/text/egerton.html",
+  "summary": "A small part of an unknown gospel. Jesus heals a leper and answers a question about payments to kings.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Egerton Papyrus 2",
+   "date_start": 150,
+   "date_end": 200,
+   "url": "https://en.wikipedia.org/wiki/Egerton_Gospel"
+  },
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "The text is estimated at 70 to 120 CE.",
+    "url": "https://www.earlychristianwritings.com/egerton.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "quote",
+    "text": "Fragment 1, recto. Bell and Skeat, 1935",
+    "url": "https://www.earlychristianwritings.com/text/egerton.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Fragment 1, recto",
+    "url": "https://www.earlychristianwritings.com/text/egerton.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Egerton Papyrus 2",
+    "url": "https://en.wikipedia.org/wiki/Egerton_Gospel",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Egerton Gospel"
+ },
+ {
+  "id": "hegesippus",
+  "title": "Memoirs (fragments)",
+  "author": "Hegesippus, quoted by Eusebius",
+  "kind": "primary",
+  "category": "early_christian",
+  "date_start": 165,
+  "date_end": 175,
+  "date_note": "Estimated at 165 to 175 CE.",
+  "date_url": "https://www.earlychristianwritings.com/hegesippus.html",
+  "gap_years": [
+   135,
+   145
+  ],
+  "language": "Greek",
+  "reference": "Eusebius, Church History 2.23",
+  "quote": "took the club with which he beat out clothes and struck the just man on the head",
+  "translation": "A. C. McGiffert, Nicene and Post-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/250102.htm",
+  "summary": "Hegesippus tells how James, the brother of Jesus, was killed in Jerusalem.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 165 to 175 CE.",
+    "url": "https://www.earlychristianwritings.com/hegesippus.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "quote",
+    "text": "Eusebius, Church History 2.23. A. C. McGiffert, Nicene and Post-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/250102.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Eusebius, Church History 2.23",
+    "url": "https://www.newadvent.org/fathers/250102.htm",
+    "publisher": "New Advent"
+   }
+  ],
+  "short_title": "Hegesippus"
+ },
+ {
+  "id": "josephus-testimonium",
+  "title": "Antiquities of the Jews, Book 18 (Testimonium Flavianum)",
+  "author": "Flavius Josephus",
+  "kind": "primary",
+  "category": "jewish",
+  "date_start": 93,
+  "date_end": 94,
+  "date_note": "Finished about 93 or 94 CE.",
+  "date_url": "https://josephusandjesus.com",
+  "gap_years": [
+   63,
+   64
+  ],
+  "language": "Greek",
+  "reference": "Antiquities 18.63-64",
+  "quote": "Now there was about this time Jesus, a wise man, if it be lawful to call him a man",
+  "translation": "William Whiston",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": true,
+  "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+  "summary": "The surviving text says that Jesus was a teacher, did wonderful works, was condemned to the cross by Pilate, and appeared alive on the third day. It also says that he was the Christ.",
+  "scholar_view": "Most scholars think that Josephus wrote a shorter text and that Christian copyists added to it.",
+  "status": "disputed",
+  "earliest_manuscript": {
+   "name": "Ambrosianus 370 (F 128)",
+   "date_start": 1000,
+   "date_end": 1099,
+   "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
+  },
+  "disputes": [
+   {
+    "text": "Most scholars accept part of this passage and reject phrases such as \"He was the Christ\".",
+    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
+   },
+   {
+    "text": "A minority thinks that Eusebius may have invented part or all of it.",
+    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
+   },
+   {
+    "text": "T. C. Schmidt (2025) argues that Josephus wrote the passage.",
+    "url": "https://josephusandjesus.com"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Finished about 93 or 94 CE.",
+    "url": "https://josephusandjesus.com",
+    "publisher": "T. C. Schmidt"
+   },
+   {
+    "field": "quote",
+    "text": "Antiquities 18.63-64. William Whiston",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Antiquities 18.63-64",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "scholar_view",
+    "text": "Most scholars think that Josephus wrote a shorter text and that Christian copyists added to it.",
+    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Ambrosianus 370 (F 128)",
+    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "Most scholars accept part of this passage and reject phrases such as \"He was the Christ\".",
+    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "A minority thinks that Eusebius may have invented part or all of it.",
+    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "T. C. Schmidt (2025) argues that Josephus wrote the passage.",
+    "url": "https://josephusandjesus.com",
+    "publisher": "T. C. Schmidt"
+   }
+  ],
+  "short_title": "Josephus on Jesus"
+ },
+ {
+  "id": "josephus-james",
+  "title": "Antiquities of the Jews, Book 20 (death of James)",
+  "author": "Flavius Josephus",
+  "kind": "primary",
+  "category": "jewish",
+  "date_start": 93,
+  "date_end": 94,
+  "date_note": "Finished about 93 or 94 CE.",
+  "date_url": "https://josephusandjesus.com",
+  "gap_years": [
+   63,
+   64
+  ],
+  "language": "Greek",
+  "reference": "Antiquities 20.200",
+  "quote": "the brother of Jesus, who was called Christ, whose name was James",
+  "translation": "William Whiston",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": true,
+  "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
+  "summary": "Josephus says that the high priest Ananus had James, the brother of Jesus who was called Christ, stoned.",
+  "scholar_view": "Modern scholars largely accept this passage as genuine.",
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Ambrosianus 370 (F 128)",
+   "date_start": 1000,
+   "date_end": 1099,
+   "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
+  },
+  "disputes": [
+   {
+    "text": "Richard Carrier argues that the words \"who was called Christ\" came from a note in the margin.",
+    "url": "https://en.wikipedia.org/wiki/Christ_myth_theory"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Finished about 93 or 94 CE.",
+    "url": "https://josephusandjesus.com",
+    "publisher": "T. C. Schmidt"
+   },
+   {
+    "field": "quote",
+    "text": "Antiquities 20.200. William Whiston",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Antiquities 20.200",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "scholar_view",
+    "text": "Modern scholars largely accept this passage as genuine.",
+    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Ambrosianus 370 (F 128)",
+    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "Richard Carrier argues that the words \"who was called Christ\" came from a note in the margin.",
+    "url": "https://en.wikipedia.org/wiki/Christ_myth_theory",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Josephus on James"
+ },
+ {
+  "id": "josephus-john-baptist",
+  "title": "Antiquities of the Jews, Book 18 (John the Baptist)",
+  "author": "Flavius Josephus",
+  "kind": "primary",
+  "category": "jewish",
+  "date_start": 93,
+  "date_end": 94,
+  "date_note": "Finished about 93 or 94 CE.",
+  "date_url": "https://josephusandjesus.com",
+  "gap_years": [
+   63,
+   64
+  ],
+  "language": "Greek",
+  "reference": "Antiquities 18.116-119",
+  "quote": "John, that was called the Baptist: for Herod slew him, who was a good man",
+  "translation": "William Whiston",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+  "summary": "Josephus says that John the Baptist preached to crowds and that Herod Antipas killed him. It does not name Jesus.",
+  "scholar_view": "Most scholars accept this passage as genuine.",
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Ambrosianus 370 (F 128)",
+   "date_start": 1000,
+   "date_end": 1099,
+   "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
+  },
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Finished about 93 or 94 CE.",
+    "url": "https://josephusandjesus.com",
+    "publisher": "T. C. Schmidt"
+   },
+   {
+    "field": "quote",
+    "text": "Antiquities 18.116-119. William Whiston",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Antiquities 18.116-119",
+    "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "scholar_view",
+    "text": "Most scholars accept this passage as genuine.",
+    "url": "https://en.wikipedia.org/wiki/Baptism_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Ambrosianus 370 (F 128)",
+    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Josephus on John"
+ },
+ {
+  "id": "talmud-sanhedrin-43a",
+  "title": "Babylonian Talmud, Sanhedrin 43a",
+  "author": "Rabbinic tradition",
+  "kind": "primary",
+  "category": "jewish",
+  "date_start": 200,
+  "date_end": 400,
+  "date_note": "Peter Schäfer places the Talmud passages about Jesus in the third and fourth centuries CE.",
+  "date_url": "https://en.wikipedia.org/wiki/Jesus_in_the_Talmud",
+  "gap_years": [
+   170,
+   370
+  ],
+  "language": "Hebrew and Aramaic",
+  "reference": "Sanhedrin 43a",
+  "quote": "On the eve of the Passover Yeshu was hanged.",
+  "translation": "Soncino edition",
+  "quote_rights": "short quotation; the translation may be in copyright",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://halakhah.com/sanhedrin/sanhedrin_43.html",
+  "summary": "The passage says that Yeshu was executed on the eve of Passover for sorcery and for leading Israel astray.",
+  "scholar_view": null,
+  "status": "disputed",
+  "earliest_manuscript": null,
+  "disputes": [
+   {
+    "text": "Scholars disagree on how many Talmud passages speak of Jesus of Nazareth.",
+    "url": "https://en.wikipedia.org/wiki/Jesus_in_the_Talmud"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Peter Schäfer places the Talmud passages about Jesus in the third and fourth centuries CE.",
+    "url": "https://en.wikipedia.org/wiki/Jesus_in_the_Talmud",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Sanhedrin 43a. Soncino edition",
+    "url": "https://halakhah.com/sanhedrin/sanhedrin_43.html",
+    "publisher": "Halakhah.com (Soncino Talmud)"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Sanhedrin 43a",
+    "url": "https://halakhah.com/sanhedrin/sanhedrin_43.html",
+    "publisher": "Halakhah.com (Soncino Talmud)"
+   },
+   {
+    "field": "dispute",
+    "text": "Scholars disagree on how many Talmud passages speak of Jesus of Nazareth.",
+    "url": "https://en.wikipedia.org/wiki/Jesus_in_the_Talmud",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Talmud, Sanhedrin 43a"
+ },
+ {
+  "id": "philo-pilate",
+  "title": "On the Embassy to Gaius (Pilate)",
+  "author": "Philo of Alexandria",
+  "kind": "primary",
+  "category": "jewish",
+  "date_start": 40,
+  "date_end": 50,
+  "date_note": "Philo wrote about his visit to the emperor Gaius in 40 CE. The end date is our estimate.",
+  "date_url": "https://en.wikipedia.org/wiki/Philo",
+  "gap_years": null,
+  "language": "Greek",
+  "reference": "Embassy to Gaius 299-305",
+  "quote": "Pilate was one of the emperor's lieutenants, having been appointed governor of Judaea.",
+  "translation": "C. D. Yonge",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "http://www.earlyjewishwritings.com/text/philo/book40.html",
+  "summary": "Philo describes Pilate as a harsh governor of Judaea. The text does not mention Jesus.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Philo wrote about his visit to the emperor Gaius in 40 CE. The end date is our estimate.",
+    "url": "https://en.wikipedia.org/wiki/Philo",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "date",
+    "text": "Philo took part in the visit to Gaius in 40 CE.",
+    "url": "https://en.wikipedia.org/wiki/Philo",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Embassy to Gaius 299-305. C. D. Yonge",
+    "url": "http://www.earlyjewishwritings.com/text/philo/book40.html",
+    "publisher": "Early Jewish Writings"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Embassy to Gaius 299-305",
+    "url": "http://www.earlyjewishwritings.com/text/philo/book40.html",
+    "publisher": "Early Jewish Writings"
+   }
+  ],
+  "short_title": "Philo on Pilate"
+ },
+ {
+  "id": "tacitus-annals",
+  "title": "Annals, Book 15",
+  "author": "Tacitus",
+  "kind": "primary",
+  "category": "roman",
+  "date_start": 115,
+  "date_end": 117,
+  "date_note": "Written about 116 CE.",
+  "date_url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
+  "gap_years": [
+   85,
+   87
+  ],
+  "language": "Latin",
+  "reference": "Annals 15.44",
+  "quote": "Christus, from whom the name had its origin, suffered the extreme penalty during the reign of Tiberius at the hands of one of our procurators, Pontius Pilatus",
+  "translation": "Church and Brodribb, 1876",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": true,
+  "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
+  "summary": "Tacitus says that Pilate executed Christus under Tiberius, and that Nero punished Christians in Rome after the great fire.",
+  "scholar_view": "Scholars agree that the passage is genuine and useful as an independent Roman source.",
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Second Medicean manuscript (Plut. 68.2)",
+   "date_start": 1000,
+   "date_end": 1099,
+   "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus"
+  },
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Written about 116 CE.",
+    "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Annals 15.44. Church and Brodribb, 1876",
+    "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Annals 15.44",
+    "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "scholar_view",
+    "text": "Scholars agree that the passage is genuine and useful as an independent Roman source.",
+    "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Second Medicean manuscript (Plut. 68.2)",
+    "url": "https://en.wikipedia.org/wiki/Tacitus_on_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Tacitus, Annals"
+ },
+ {
+  "id": "pliny-trajan",
+  "title": "Letter to Trajan about the Christians",
+  "author": "Pliny the Younger",
+  "kind": "primary",
+  "category": "roman",
+  "date_start": 111,
+  "date_end": 113,
+  "date_note": "Pliny was governor from 111 to 113 CE.",
+  "date_url": "https://www.earlychristianwritings.com/text/pliny.html",
+  "gap_years": [
+   81,
+   83
+  ],
+  "language": "Latin",
+  "reference": "Letters 10.96",
+  "quote": "addressed a form of prayer to Christ, as to a divinity",
+  "translation": "William Melmoth, revised by F. C. T. Bosanquet",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": true,
+  "url": "https://www.gutenberg.org/files/2811/2811-h/2811-h.htm",
+  "summary": "Pliny says that Christians met before dawn and prayed to Christ as to a god. It says nothing about the life of Jesus.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Pliny was governor from 111 to 113 CE.",
+    "url": "https://www.earlychristianwritings.com/text/pliny.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "quote",
+    "text": "Letters 10.96. William Melmoth, revised by F. C. T. Bosanquet",
+    "url": "https://www.gutenberg.org/files/2811/2811-h/2811-h.htm",
+    "publisher": "Project Gutenberg"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Letters 10.96",
+    "url": "https://www.gutenberg.org/files/2811/2811-h/2811-h.htm",
+    "publisher": "Project Gutenberg"
+   },
+   {
+    "field": "note",
+    "text": "The ten-book collection depends on a manuscript from the late fifth century. Only six leaves of it survive.",
+    "url": "https://en.wikipedia.org/wiki/Epistulae_(Pliny)",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Pliny to Trajan"
+ },
+ {
+  "id": "suetonius-claudius",
+  "title": "The Twelve Caesars: Claudius",
+  "author": "Suetonius",
+  "kind": "primary",
+  "category": "roman",
+  "date_start": 115,
+  "date_end": 121,
+  "date_note": "Written about 115 to 121 CE. One estimate says 115 and another says 121.",
+  "date_url": "https://www.earlychristianwritings.com/suetonius.html",
+  "gap_years": [
+   85,
+   91
+  ],
+  "language": "Latin",
+  "reference": "Claudius 25.4",
+  "quote": "He banished from Rome all the Jews, who were continually making disturbances at the instigation of one Chrestus",
+  "translation": "Alexander Thomson, revised by T. Forester",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.gutenberg.org/files/6400/6400-h/6400-h.htm",
+  "summary": "Suetonius says that Claudius expelled Jews from Rome because of disturbances linked to a person named Chrestus.",
+  "scholar_view": "Most scholars accept the passage as genuine. They do not agree that Chrestus means Jesus.",
+  "status": "disputed",
+  "earliest_manuscript": {
+   "name": "Manuscript from Tours (Paris)",
+   "date_start": 780,
+   "date_end": 850,
+   "url": "https://en.wikipedia.org/wiki/The_Twelve_Caesars"
+  },
+  "disputes": [
+   {
+    "text": "It is not certain that \"Chrestus\" means Christ. It can be the name of another person.",
+    "url": "https://www.earlychristianwritings.com/suetonius.html"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Written about 115 to 121 CE. One estimate says 115 and another says 121.",
+    "url": "https://www.earlychristianwritings.com/suetonius.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "date",
+    "text": "A reference book gives 121 CE.",
+    "url": "https://en.wikipedia.org/wiki/The_Twelve_Caesars",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Claudius 25.4. Alexander Thomson, revised by T. Forester",
+    "url": "https://www.gutenberg.org/files/6400/6400-h/6400-h.htm",
+    "publisher": "Project Gutenberg"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Claudius 25.4",
+    "url": "https://www.gutenberg.org/files/6400/6400-h/6400-h.htm",
+    "publisher": "Project Gutenberg"
+   },
+   {
+    "field": "scholar_view",
+    "text": "Most scholars accept the passage as genuine. They do not agree that Chrestus means Jesus.",
+    "url": "https://en.wikipedia.org/wiki/Suetonius_on_Christians",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Manuscript from Tours (Paris)",
+    "url": "https://en.wikipedia.org/wiki/The_Twelve_Caesars",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "It is not certain that \"Chrestus\" means Christ. It can be the name of another person.",
+    "url": "https://www.earlychristianwritings.com/suetonius.html",
+    "publisher": "Early Christian Writings"
+   }
+  ],
+  "short_title": "Suetonius, Claudius"
+ },
+ {
+  "id": "suetonius-nero",
+  "title": "The Twelve Caesars: Nero",
+  "author": "Suetonius",
+  "kind": "primary",
+  "category": "roman",
+  "date_start": 115,
+  "date_end": 121,
+  "date_note": "Written about 115 to 121 CE. One estimate says 115 and another says 121.",
+  "date_url": "https://www.earlychristianwritings.com/suetonius.html",
+  "gap_years": [
+   85,
+   91
+  ],
+  "language": "Latin",
+  "reference": "Nero 16.2",
+  "quote": "He likewise inflicted punishments on the Christians, a sort of people who held a new and impious",
+  "translation": "Alexander Thomson, revised by T. Forester",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.gutenberg.org/files/6400/6400-h/6400-h.htm",
+  "summary": "Suetonius says that Nero punished Christians. It does not name Jesus.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Manuscript from Tours (Paris)",
+   "date_start": 780,
+   "date_end": 850,
+   "url": "https://en.wikipedia.org/wiki/The_Twelve_Caesars"
+  },
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Written about 115 to 121 CE. One estimate says 115 and another says 121.",
+    "url": "https://www.earlychristianwritings.com/suetonius.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "date",
+    "text": "A reference book gives 121 CE.",
+    "url": "https://en.wikipedia.org/wiki/The_Twelve_Caesars",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Nero 16.2. Alexander Thomson, revised by T. Forester",
+    "url": "https://www.gutenberg.org/files/6400/6400-h/6400-h.htm",
+    "publisher": "Project Gutenberg"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Nero 16.2",
+    "url": "https://www.gutenberg.org/files/6400/6400-h/6400-h.htm",
+    "publisher": "Project Gutenberg"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Manuscript from Tours (Paris)",
+    "url": "https://en.wikipedia.org/wiki/The_Twelve_Caesars",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Suetonius, Nero"
+ },
+ {
+  "id": "mara-bar-serapion",
+  "title": "Letter to his son",
+  "author": "Mara bar Serapion",
+  "kind": "primary",
+  "category": "roman",
+  "date_start": 73,
+  "date_end": 200,
+  "date_note": "Written after 73 CE and before the third century. Most scholars say soon after 73.",
+  "date_url": "https://en.wikipedia.org/wiki/Mara_bar_Serapion_on_Jesus",
+  "gap_years": [
+   43,
+   170
+  ],
+  "language": "Syriac",
+  "reference": "Letter of Mara, son of Serapion",
+  "quote": "Or the Jews by the murder of their Wise King, seeing that from that very time their kingdom was driven away from them?",
+  "translation": "B. P. Pratten, Ante-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": true,
+  "url": "https://www.newadvent.org/fathers/0863.htm",
+  "summary": "The letter compares a \"wise king\" killed by the Jews with Socrates and Pythagoras. It does not give the name Jesus.",
+  "scholar_view": null,
+  "status": "disputed",
+  "earliest_manuscript": {
+   "name": "British Library Add. 14658",
+   "date_start": 500,
+   "date_end": 699,
+   "url": "https://en.wikipedia.org/wiki/Mara_bar_Serapion_on_Jesus"
+  },
+  "disputes": [
+   {
+    "text": "The letter may refer to Jesus, but it does not name him.",
+    "url": "https://en.wikipedia.org/wiki/Mara_bar_Serapion_on_Jesus"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Written after 73 CE and before the third century. Most scholars say soon after 73.",
+    "url": "https://en.wikipedia.org/wiki/Mara_bar_Serapion_on_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Letter of Mara, son of Serapion. B. P. Pratten, Ante-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/0863.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Letter of Mara, son of Serapion",
+    "url": "https://www.newadvent.org/fathers/0863.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "British Library Add. 14658",
+    "url": "https://en.wikipedia.org/wiki/Mara_bar_Serapion_on_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "The letter may refer to Jesus, but it does not name him.",
+    "url": "https://en.wikipedia.org/wiki/Mara_bar_Serapion_on_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Mara bar Serapion"
+ },
+ {
+  "id": "lucian-peregrinus",
+  "title": "The Passing of Peregrinus",
+  "author": "Lucian of Samosata",
+  "kind": "primary",
+  "category": "roman",
+  "date_start": 165,
+  "date_end": 175,
+  "date_note": "Estimated at 165 to 175 CE. The event that it describes was in 165.",
+  "date_url": "https://www.earlychristianwritings.com/lucian.html",
+  "gap_years": [
+   135,
+   145
+  ],
+  "language": "Greek",
+  "reference": "Peregrinus 11 and 13",
+  "quote": "the man who was crucified in Palestine because he introduced this new cult into the world",
+  "translation": "Translation on Early Christian Writings",
+  "quote_rights": "short quotation; the translation may be in copyright",
+  "quote_checked": true,
+  "featured": true,
+  "url": "https://www.earlychristianwritings.com/text/peregrinus.html",
+  "summary": "Lucian mocks Christians. He says that they worship a man who was crucified in Palestine and live by his laws.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Estimated at 165 to 175 CE. The event that it describes was in 165.",
+    "url": "https://www.earlychristianwritings.com/lucian.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "quote",
+    "text": "Peregrinus 11 and 13. Translation on Early Christian Writings",
+    "url": "https://www.earlychristianwritings.com/text/peregrinus.html",
+    "publisher": "Early Christian Writings"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Peregrinus 11 and 13",
+    "url": "https://www.earlychristianwritings.com/text/peregrinus.html",
+    "publisher": "Early Christian Writings"
+   }
+  ],
+  "short_title": "Lucian, Peregrinus"
+ },
+ {
+  "id": "celsus",
+  "title": "The True Word (quoted by Origen)",
+  "author": "Celsus",
+  "kind": "primary",
+  "category": "roman",
+  "date_start": 170,
+  "date_end": 180,
+  "date_note": "Modern scholars say about 170 to 180 CE. Origen quoted it in about 248.",
+  "date_url": "https://en.wikipedia.org/wiki/The_True_Word",
+  "gap_years": [
+   140,
+   150
+  ],
+  "language": "Greek",
+  "reference": "Origen, Against Celsus 1.28",
+  "quote": "having there acquired some miraculous powers, on which the Egyptians greatly pride themselves, returned to his own country",
+  "translation": "Frederick Crombie, Ante-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/04161.htm",
+  "summary": "Celsus attacks Christianity. He says that Jesus was the son of a poor woman and a soldier, learned magic in Egypt, and called himself a god.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": {
+   "name": "Vaticanus graecus 386",
+   "date_start": 1200,
+   "date_end": 1299,
+   "url": "https://en.wikipedia.org/wiki/Contra_Celsum"
+  },
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Modern scholars say about 170 to 180 CE. Origen quoted it in about 248.",
+    "url": "https://en.wikipedia.org/wiki/The_True_Word",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Origen, Against Celsus 1.28. Frederick Crombie, Ante-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/04161.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Origen, Against Celsus 1.28",
+    "url": "https://www.newadvent.org/fathers/04161.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "earliest_manuscript",
+    "text": "Vaticanus graecus 386",
+    "url": "https://en.wikipedia.org/wiki/Contra_Celsum",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "Celsus survives only in the quotations that Origen chose.",
+    "url": "https://en.wikipedia.org/wiki/Contra_Celsum",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Celsus"
+ },
+ {
+  "id": "thallus",
+  "title": "History (lost, quoted by Julius Africanus)",
+  "author": "Thallus",
+  "kind": "primary",
+  "category": "roman",
+  "date_start": 49,
+  "date_end": 93,
+  "date_note": "The date is uncertain. Proposals for the end of his history include 49-52 CE and 89-93 CE, and even 112-108 BCE.",
+  "date_url": "https://en.wikipedia.org/wiki/Thallus_(historian)",
+  "gap_years": [
+   19,
+   63
+  ],
+  "language": "Greek",
+  "reference": "Julius Africanus, fragment 18",
+  "quote": "This darkness Thallus, in the third book of his History, calls, as appears to me without reason, an eclipse of the sun.",
+  "translation": "Ante-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/0614.htm",
+  "summary": "Africanus says that Thallus called a darkness an eclipse. Africanus links this darkness to the death of Jesus.",
+  "scholar_view": null,
+  "status": "disputed",
+  "earliest_manuscript": null,
+  "disputes": [
+   {
+    "text": "No surviving evidence shows that Thallus mentioned Jesus or the crucifixion.",
+    "url": "https://en.wikipedia.org/wiki/Thallus_(historian)"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "The date is uncertain. Proposals for the end of his history include 49-52 CE and 89-93 CE, and even 112-108 BCE.",
+    "url": "https://en.wikipedia.org/wiki/Thallus_(historian)",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Julius Africanus, fragment 18. Ante-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/0614.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Julius Africanus, fragment 18",
+    "url": "https://www.newadvent.org/fathers/0614.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "dispute",
+    "text": "No surviving evidence shows that Thallus mentioned Jesus or the crucifixion.",
+    "url": "https://en.wikipedia.org/wiki/Thallus_(historian)",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Thallus"
+ },
+ {
+  "id": "phlegon",
+  "title": "Chronicles (lost, quoted by Origen)",
+  "author": "Phlegon of Tralles",
+  "kind": "primary",
+  "category": "roman",
+  "date_start": 101,
+  "date_end": 200,
+  "date_note": "Phlegon was a freedman of the emperor Hadrian and lived in the second century CE.",
+  "date_url": "https://en.wikipedia.org/wiki/Phlegon_of_Tralles",
+  "gap_years": [
+   71,
+   170
+  ],
+  "language": "Greek",
+  "reference": "Origen, Against Celsus 2.14",
+  "quote": "not only ascribed to Jesus a knowledge of future events",
+  "translation": "Frederick Crombie, Ante-Nicene Fathers",
+  "quote_rights": "public domain",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.newadvent.org/fathers/04162.htm",
+  "summary": "Origen says that Phlegon credited Jesus with knowledge of the future.",
+  "scholar_view": null,
+  "status": "disputed",
+  "earliest_manuscript": null,
+  "disputes": [
+   {
+    "text": "Origen himself says that Phlegon confused some facts about Peter and Jesus.",
+    "url": "https://www.newadvent.org/fathers/04162.htm"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Phlegon was a freedman of the emperor Hadrian and lived in the second century CE.",
+    "url": "https://en.wikipedia.org/wiki/Phlegon_of_Tralles",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Origen, Against Celsus 2.14. Frederick Crombie, Ante-Nicene Fathers",
+    "url": "https://www.newadvent.org/fathers/04162.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Origen, Against Celsus 2.14",
+    "url": "https://www.newadvent.org/fathers/04162.htm",
+    "publisher": "New Advent"
+   },
+   {
+    "field": "dispute",
+    "text": "Origen himself says that Phlegon confused some facts about Peter and Jesus.",
+    "url": "https://www.newadvent.org/fathers/04162.htm",
+    "publisher": "New Advent"
+   }
+  ],
+  "short_title": "Phlegon"
+ },
+ {
+  "id": "papyrus-52",
+  "title": "Papyrus 52 (Rylands Papyrus)",
+  "author": "Unknown copyist",
+  "kind": "primary",
+  "category": "manuscript",
+  "date_start": 100,
+  "date_end": 225,
+  "date_note": "The first editor said 100-150 CE. A later study says 125-175. Some scholars include the early third century.",
+  "date_url": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
+  "gap_years": [
+   70,
+   195
+  ],
+  "language": "Greek",
+  "reference": "John 18:31-33, 37-38",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P52",
+  "summary": "A small fragment of the trial of Jesus before Pilate. It is generally accepted as the oldest known piece of a New Testament text.",
+  "scholar_view": "Brent Nongbri says that handwriting alone cannot give a precise date.",
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "The first editor said 100-150 CE. A later study says 125-175. Some scholars include the early third century.",
+    "url": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "date",
+    "text": "The first editor dated it to 100-150 CE.",
+    "url": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "Text: John 18:31-33, 37-38",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P52",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "scholar_view",
+    "text": "Brent Nongbri says that handwriting alone cannot give a precise date.",
+    "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/palaeography-precision-and-publicity-further-thoughts-on-pryliii457-p52/1D4E56BF0E9D4DDDA313D0C2754E2F28",
+    "publisher": "New Testament Studies (Cambridge)"
+   }
+  ],
+  "short_title": "Papyrus 52"
+ },
+ {
+  "id": "papyrus-104",
+  "title": "Papyrus 104",
+  "author": "Unknown copyist",
+  "kind": "primary",
+  "category": "manuscript",
+  "date_start": 100,
+  "date_end": 199,
+  "date_note": "Second century CE.",
+  "date_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P104",
+  "gap_years": [
+   70,
+   169
+  ],
+  "language": "Greek",
+  "reference": "Matthew 21",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Papyrus_104",
+  "summary": "A small fragment of Matthew. It is one of the oldest known copies of that gospel.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Second century CE.",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P104",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Matthew 21",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_104",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "papyrus-90",
+  "title": "Papyrus 90",
+  "author": "Unknown copyist",
+  "kind": "primary",
+  "category": "manuscript",
+  "date_start": 100,
+  "date_end": 199,
+  "date_note": "Second century CE.",
+  "date_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P90",
+  "gap_years": [
+   70,
+   169
+  ],
+  "language": "Greek",
+  "reference": "John 18:36-19:7",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Papyrus_90",
+  "summary": "A fragment of the trial of Jesus before Pilate.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Second century CE.",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P90",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "summary",
+    "text": "Text: John 18:36-19:7",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_90",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "papyrus-137",
+  "title": "Papyrus 137",
+  "author": "Unknown copyist",
+  "kind": "primary",
+  "category": "manuscript",
+  "date_start": 150,
+  "date_end": 250,
+  "date_note": "Late second or early third century CE.",
+  "date_url": "https://en.wikipedia.org/wiki/Papyrus_137",
+  "gap_years": [
+   120,
+   220
+  ],
+  "language": "Greek",
+  "reference": "Mark 1:7-9, 16-18",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Papyrus_137",
+  "summary": "The oldest known copy of Mark. It includes the start of the baptism story.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [
+   {
+    "text": "Before publication, some people said that it was from the first century. The editors did not agree.",
+    "url": "https://www.christianitytoday.com/2018/05/mark-manuscript-earliest-not-first-century-fcm"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Late second or early third century CE.",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_137",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Mark 1:7-9, 16-18",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_137",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "Before publication, some people said that it was from the first century. The editors did not agree.",
+    "url": "https://www.christianitytoday.com/2018/05/mark-manuscript-earliest-not-first-century-fcm",
+    "publisher": "Christianity Today"
+   }
+  ]
+ },
+ {
+  "id": "papyrus-46",
+  "title": "Papyrus 46 (Chester Beatty II)",
+  "author": "Unknown copyist",
+  "kind": "primary",
+  "category": "manuscript",
+  "date_start": 175,
+  "date_end": 225,
+  "date_note": "About 175 to 225 CE.",
+  "date_url": "https://en.wikipedia.org/wiki/Papyrus_46",
+  "gap_years": [
+   145,
+   195
+  ],
+  "language": "Greek",
+  "reference": "Letters of Paul and Hebrews",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+  "summary": "The oldest large collection of the letters of Paul.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "About 175 to 225 CE.",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_46",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Letters of Paul and Hebrews",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   }
+  ],
+  "short_title": "Papyrus 46"
+ },
+ {
+  "id": "papyrus-66",
+  "title": "Papyrus 66",
+  "author": "Unknown copyist",
+  "kind": "primary",
+  "category": "manuscript",
+  "date_start": 150,
+  "date_end": 250,
+  "date_note": "About 150 to 250 CE. Proposals differ.",
+  "date_url": "https://en.wikipedia.org/wiki/Papyrus_66",
+  "gap_years": [
+   120,
+   220
+  ],
+  "language": "Greek",
+  "reference": "Gospel of John",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Papyrus_66",
+  "summary": "A nearly complete copy of John.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "About 150 to 250 CE. Proposals differ.",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_66",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Gospel of John",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_66",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "papyrus-75",
+  "title": "Papyrus 75",
+  "author": "Unknown copyist",
+  "kind": "primary",
+  "category": "manuscript",
+  "date_start": 175,
+  "date_end": 399,
+  "date_note": "The first editors said 175-225 CE. Brent Nongbri says that the fourth century is as likely.",
+  "date_url": "https://en.wikipedia.org/wiki/Papyrus_75",
+  "gap_years": [
+   145,
+   369
+  ],
+  "language": "Greek",
+  "reference": "Luke and John",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P75",
+  "summary": "Large parts of Luke and John in one book. The text is close to Codex Vaticanus.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "The first editors said 175-225 CE. Brent Nongbri says that the fourth century is as likely.",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_75",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "date",
+    "text": "Brent Nongbri prefers the fourth century.",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_75",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Luke and John",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P75",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   }
+  ]
+ },
+ {
+  "id": "papyrus-45",
+  "title": "Papyrus 45 (Chester Beatty I)",
+  "author": "Unknown copyist",
+  "kind": "primary",
+  "category": "manuscript",
+  "date_start": 200,
+  "date_end": 299,
+  "date_note": "Third century CE.",
+  "date_url": "https://manuscripts.csntm.org/manuscript/Group/GA_P45",
+  "gap_years": [
+   170,
+   269
+  ],
+  "language": "Greek",
+  "reference": "Four Gospels and Acts",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P45",
+  "summary": "Parts of all four gospels and Acts in one book.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Third century CE.",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P45",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Four Gospels and Acts",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P45",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   }
+  ],
+  "short_title": "Papyrus 45"
+ },
+ {
+  "id": "codex-vaticanus",
+  "title": "Codex Vaticanus",
+  "author": "Unknown copyist",
+  "kind": "primary",
+  "category": "manuscript",
+  "date_start": 300,
+  "date_end": 350,
+  "date_note": "About 300 to 350 CE.",
+  "date_url": "https://en.wikipedia.org/wiki/Codex_Vaticanus",
+  "gap_years": [
+   270,
+   320
+  ],
+  "language": "Greek",
+  "reference": "Most of the Bible",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://manuscripts.csntm.org/manuscript/Group/GA_03",
+  "summary": "One of the oldest and most complete copies of the Greek Bible.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "About 300 to 350 CE.",
+    "url": "https://en.wikipedia.org/wiki/Codex_Vaticanus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Most of the Bible",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_03",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   }
+  ]
+ },
+ {
+  "id": "codex-sinaiticus",
+  "title": "Codex Sinaiticus",
+  "author": "Unknown copyist",
+  "kind": "primary",
+  "category": "manuscript",
+  "date_start": 325,
+  "date_end": 425,
+  "date_note": "It was written after about 325 CE. The latest date is less certain.",
+  "date_url": "https://en.wikipedia.org/wiki/Codex_Sinaiticus",
+  "gap_years": [
+   295,
+   395
+  ],
+  "language": "Greek",
+  "reference": "Complete New Testament",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://manuscripts.csntm.org/manuscript/Group/GA_01",
+  "summary": "A large Greek Bible with the full New Testament.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "It was written after about 325 CE. The latest date is less certain.",
+    "url": "https://en.wikipedia.org/wiki/Codex_Sinaiticus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Complete New Testament",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_01",
+    "publisher": "Center for the Study of New Testament Manuscripts"
+   }
+  ]
+ },
+ {
+  "id": "pilate-stone",
+  "title": "Pilate Stone",
+  "author": "Archaeological find",
+  "kind": "primary",
+  "category": "archaeology",
+  "date_start": 26,
+  "date_end": 36,
+  "date_note": "26 to 36 CE, the years when Pilate was governor.",
+  "date_url": "https://artsandculture.google.com/asset/latin-dedicatory-inscription-mentioning-pontius-pilate-the-procurator-of-judea/SgGV0ad7K8m3BQ",
+  "gap_years": null,
+  "language": "Latin",
+  "reference": "Found at Caesarea in 1961",
+  "quote": "Pon]tius Pilate ... Praef]ect of Judea",
+  "translation": "Israel Museum",
+  "quote_rights": "short quotation of a museum label",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://artsandculture.google.com/asset/latin-dedicatory-inscription-mentioning-pontius-pilate-the-procurator-of-judea/SgGV0ad7K8m3BQ",
+  "summary": "A stone inscription from the time of Pilate that gives his name and his title, prefect of Judea.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "26 to 36 CE, the years when Pilate was governor.",
+    "url": "https://artsandculture.google.com/asset/latin-dedicatory-inscription-mentioning-pontius-pilate-the-procurator-of-judea/SgGV0ad7K8m3BQ",
+    "publisher": "Israel Museum (Google Arts & Culture)"
+   },
+   {
+    "field": "quote",
+    "text": "Found at Caesarea in 1961. Israel Museum",
+    "url": "https://artsandculture.google.com/asset/latin-dedicatory-inscription-mentioning-pontius-pilate-the-procurator-of-judea/SgGV0ad7K8m3BQ",
+    "publisher": "Israel Museum (Google Arts & Culture)"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Found at Caesarea in 1961",
+    "url": "https://artsandculture.google.com/asset/latin-dedicatory-inscription-mentioning-pontius-pilate-the-procurator-of-judea/SgGV0ad7K8m3BQ",
+    "publisher": "Israel Museum (Google Arts & Culture)"
+   }
+  ]
+ },
+ {
+  "id": "caiaphas-ossuary",
+  "title": "Caiaphas ossuary",
+  "author": "Archaeological find",
+  "kind": "primary",
+  "category": "archaeology",
+  "date_start": 18,
+  "date_end": 70,
+  "date_note": "The tomb is from the Second Temple period, which ended in 70 CE. Caiaphas became high priest in 18 CE.",
+  "date_url": "https://www.livius.org/articles/person/caiaphas/",
+  "gap_years": null,
+  "language": "Aramaic",
+  "reference": "Found in Jerusalem in 1990",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Caiaphas_ossuary",
+  "summary": "A decorated bone box from a tomb in Jerusalem where the name Caiaphas was found.",
+  "scholar_view": null,
+  "status": "disputed",
+  "earliest_manuscript": null,
+  "disputes": [
+   {
+    "text": "Some scholars doubt that this is the high priest named in the gospels.",
+    "url": "https://en.wikipedia.org/wiki/Caiaphas_ossuary"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "The tomb is from the Second Temple period, which ended in 70 CE. Caiaphas became high priest in 18 CE.",
+    "url": "https://www.livius.org/articles/person/caiaphas/",
+    "publisher": "Livius"
+   },
+   {
+    "field": "date",
+    "text": "The Second Temple period ended when Titus took Jerusalem in 70 CE.",
+    "url": "https://www.livius.org/articles/person/titus/",
+    "publisher": "Livius"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Found in Jerusalem in 1990",
+    "url": "https://en.wikipedia.org/wiki/Caiaphas_ossuary",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "Some scholars doubt that this is the high priest named in the gospels.",
+    "url": "https://en.wikipedia.org/wiki/Caiaphas_ossuary",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "yehohanan",
+  "title": "Heel bone of Yehohanan",
+  "author": "Archaeological find",
+  "kind": "primary",
+  "category": "archaeology",
+  "date_start": 1,
+  "date_end": 70,
+  "date_note": "First century CE.",
+  "date_url": "https://en.wikipedia.org/wiki/Jehohanan",
+  "gap_years": null,
+  "language": "Hebrew inscription",
+  "reference": "Found at Giv'at ha-Mivtar, Jerusalem, in 1968",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Jehohanan",
+  "summary": "The heel bone of a crucified man with the nail still in it. The man was buried in a family tomb.",
+  "scholar_view": "James Dunn uses this find as evidence that a crucified person could receive a burial.",
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "First century CE.",
+    "url": "https://en.wikipedia.org/wiki/Jehohanan",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Found at Giv'at ha-Mivtar, Jerusalem, in 1968",
+    "url": "https://en.wikipedia.org/wiki/Jehohanan",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "scholar_view",
+    "text": "James Dunn uses this find as evidence that a crucified person could receive a burial.",
+    "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "nazareth-house",
+  "title": "First-century house in Nazareth",
+  "author": "Archaeological find",
+  "kind": "primary",
+  "category": "archaeology",
+  "date_start": -100,
+  "date_end": 100,
+  "date_note": "The pottery is from about 100 BCE to 100 CE.",
+  "date_url": "https://www.nbcnews.com/id/wbna34511072",
+  "gap_years": null,
+  "language": null,
+  "reference": "Excavated by the Israel Antiquities Authority in 2009",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://www.nbcnews.com/id/wbna34511072",
+  "summary": "Remains of a simple Jewish home. The finds show that Nazareth was a small village in the time of Jesus.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "The pottery is from about 100 BCE to 100 CE.",
+    "url": "https://www.nbcnews.com/id/wbna34511072",
+    "publisher": "NBC News / Associated Press"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Excavated by the Israel Antiquities Authority in 2009",
+    "url": "https://www.nbcnews.com/id/wbna34511072",
+    "publisher": "NBC News / Associated Press"
+   }
+  ],
+  "short_title": "House in Nazareth"
+ },
+ {
+  "id": "pool-of-siloam",
+  "title": "Pool of Siloam",
+  "author": "Archaeological find",
+  "kind": "primary",
+  "category": "archaeology",
+  "date_start": -50,
+  "date_end": 70,
+  "date_note": "In use from about 50 BCE to 70 CE.",
+  "date_url": "https://www.nbcnews.com/id/wbna6750670",
+  "gap_years": null,
+  "language": null,
+  "reference": "Found in Jerusalem in 2004",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Pool_of_Siloam",
+  "summary": "The stepped pool from the Second Temple period. John 9 says that Jesus sent a blind man to wash at Siloam.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "In use from about 50 BCE to 70 CE.",
+    "url": "https://www.nbcnews.com/id/wbna6750670",
+    "publisher": "NBC News / Associated Press"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Found in Jerusalem in 2004",
+    "url": "https://en.wikipedia.org/wiki/Pool_of_Siloam",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "pool-of-bethesda",
+  "title": "Pool of Bethesda",
+  "author": "Archaeological find",
+  "kind": "primary",
+  "category": "archaeology",
+  "date_start": -200,
+  "date_end": 70,
+  "date_note": "The older pool was expanded in about 200 BCE. The end date is our estimate: the year when Jerusalem fell.",
+  "date_url": "https://en.wikipedia.org/wiki/Pool_of_Bethesda",
+  "gap_years": null,
+  "language": null,
+  "reference": "Near the Church of St. Anne, Jerusalem",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Pool_of_Bethesda",
+  "summary": "A double pool in Jerusalem that fits the pool described in John 5.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "The older pool was expanded in about 200 BCE. The end date is our estimate: the year when Jerusalem fell.",
+    "url": "https://en.wikipedia.org/wiki/Pool_of_Bethesda",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "date",
+    "text": "Jerusalem fell in 70 CE.",
+    "url": "https://www.livius.org/articles/person/titus/",
+    "publisher": "Livius"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Near the Church of St. Anne, Jerusalem",
+    "url": "https://en.wikipedia.org/wiki/Pool_of_Bethesda",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "magdala-synagogue",
+  "title": "Synagogue at Magdala",
+  "author": "Archaeological find",
+  "kind": "primary",
+  "category": "archaeology",
+  "date_start": -50,
+  "date_end": 100,
+  "date_note": "The building is dated from 50 BCE to 100 CE.",
+  "date_url": "https://en.wikipedia.org/wiki/Magdala",
+  "gap_years": null,
+  "language": null,
+  "reference": "Found in 2009",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Magdala",
+  "summary": "A synagogue in Galilee from the time of Jesus.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "The building is dated from 50 BCE to 100 CE.",
+    "url": "https://en.wikipedia.org/wiki/Magdala",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Found in 2009",
+    "url": "https://en.wikipedia.org/wiki/Magdala",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "galilee-boat",
+  "title": "Sea of Galilee boat",
+  "author": "Archaeological find",
+  "kind": "primary",
+  "category": "archaeology",
+  "date_start": -120,
+  "date_end": 50,
+  "date_note": "Radiocarbon tests give 40 BCE, plus or minus 80 years. The pottery is from 50 BCE to 50 CE.",
+  "date_url": "https://en.wikipedia.org/wiki/Sea_of_Galilee_Boat",
+  "gap_years": null,
+  "language": null,
+  "reference": "Found in 1986",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee_Boat",
+  "summary": "A fishing boat from about the time of Jesus. It has no known link to him.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Radiocarbon tests give 40 BCE, plus or minus 80 years. The pottery is from 50 BCE to 50 CE.",
+    "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee_Boat",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Found in 1986",
+    "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee_Boat",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "alexamenos-graffito",
+  "title": "Alexamenos graffito",
+  "author": "Archaeological find",
+  "kind": "primary",
+  "category": "archaeology",
+  "date_start": 175,
+  "date_end": 250,
+  "date_note": "Late second to early third century CE is widely accepted. Proposals run from the first to the third century.",
+  "date_url": "https://en.wikipedia.org/wiki/Alexamenos_graffito",
+  "gap_years": null,
+  "language": "Greek",
+  "reference": "Palatine Hill, Rome",
+  "quote": "Alexamenos worships [his] god",
+  "translation": "Harvard HAA Image Hosting",
+  "quote_rights": "short quotation",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://haaimagehosting.omeka.fas.harvard.edu/items/show/1296",
+  "summary": "A scratched drawing that mocks a man who worships a crucified figure with the head of a donkey.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Late second to early third century CE is widely accepted. Proposals run from the first to the third century.",
+    "url": "https://en.wikipedia.org/wiki/Alexamenos_graffito",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Palatine Hill, Rome. Harvard HAA Image Hosting",
+    "url": "https://haaimagehosting.omeka.fas.harvard.edu/items/show/1296",
+    "publisher": "Harvard University"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Palatine Hill, Rome",
+    "url": "https://haaimagehosting.omeka.fas.harvard.edu/items/show/1296",
+    "publisher": "Harvard University"
+   }
+  ]
+ },
+ {
+  "id": "megiddo-mosaic",
+  "title": "Megiddo mosaic",
+  "author": "Archaeological find",
+  "kind": "primary",
+  "category": "archaeology",
+  "date_start": 230,
+  "date_end": 305,
+  "date_note": "Dated to about 230 CE. Some scholars say a century or more later.",
+  "date_url": "https://en.wikipedia.org/wiki/Megiddo_church_(Israel)",
+  "gap_years": null,
+  "language": "Greek",
+  "reference": "Found in 2005 at Megiddo",
+  "quote": "Akeptous, the friend of God, has offered the table to God Jesus Christ",
+  "translation": "Christianity Today",
+  "quote_rights": "short quotation",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.christianitytoday.com/2025/01/megiddo-mosaic-church-floor-archaeology-god-jesus-christ-bible-museum/",
+  "summary": "A church floor with an inscription that calls Jesus Christ God.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [
+   {
+    "text": "Some scholars suggest a date a century or more later.",
+    "url": "https://en.wikipedia.org/wiki/Megiddo_church_(Israel)"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Dated to about 230 CE. Some scholars say a century or more later.",
+    "url": "https://en.wikipedia.org/wiki/Megiddo_church_(Israel)",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Found in 2005 at Megiddo. Christianity Today",
+    "url": "https://www.christianitytoday.com/2025/01/megiddo-mosaic-church-floor-archaeology-god-jesus-christ-bible-museum/",
+    "publisher": "Christianity Today"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Found in 2005 at Megiddo",
+    "url": "https://www.christianitytoday.com/2025/01/megiddo-mosaic-church-floor-archaeology-god-jesus-christ-bible-museum/",
+    "publisher": "Christianity Today"
+   },
+   {
+    "field": "dispute",
+    "text": "Some scholars suggest a date a century or more later.",
+    "url": "https://en.wikipedia.org/wiki/Megiddo_church_(Israel)",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "holy-sepulchre",
+  "title": "Tomb in the Church of the Holy Sepulchre",
+  "author": "Archaeological find",
+  "kind": "primary",
+  "category": "archaeology",
+  "date_start": 326,
+  "date_end": 345,
+  "date_note": "Mortar over the tomb is dated to about 345 CE. The first church was started about 326.",
+  "date_url": "https://www.nationalgeographic.com/history/article/jesus-tomb-archaeology-jerusalem-christianity-rome",
+  "gap_years": null,
+  "language": null,
+  "reference": "Jerusalem",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
+  "summary": "A rock-cut tomb honored as the tomb of Jesus since the fourth century.",
+  "scholar_view": "The tests show that the shrine is from the time of Constantine. They do not show who was buried there.",
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Mortar over the tomb is dated to about 345 CE. The first church was started about 326.",
+    "url": "https://www.nationalgeographic.com/history/article/jesus-tomb-archaeology-jerusalem-christianity-rome",
+    "publisher": "National Geographic"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Jerusalem",
+    "url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "scholar_view",
+    "text": "The tests show that the shrine is from the time of Constantine. They do not show who was buried there.",
+    "url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "note",
+    "text": "The site was outside the city walls when Jesus died.",
+    "url": "https://www.seetheholyland.net/church-of-the-holy-sepulchre/",
+    "publisher": "See the Holy Land"
+   }
+  ],
+  "short_title": "Holy Sepulchre tomb"
+ },
+ {
+  "id": "james-ossuary",
+  "title": "James ossuary",
+  "author": "Archaeological find",
+  "kind": "primary",
+  "category": "archaeology",
+  "date_start": 1,
+  "date_end": 70,
+  "date_note": "The box is from the first century CE. The date of the inscription is disputed.",
+  "date_url": "https://en.wikipedia.org/wiki/James_Ossuary",
+  "gap_years": null,
+  "language": "Aramaic",
+  "reference": "Announced in 2002",
+  "quote": "James, son of Joseph, brother of Yeshua",
+  "translation": "Wikipedia (translation of the Aramaic)",
+  "quote_rights": "short quotation",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/James_Ossuary",
+  "summary": "A bone box with an inscription that names James, Joseph and Yeshua (Jesus).",
+  "scholar_view": null,
+  "status": "disputed",
+  "earliest_manuscript": null,
+  "disputes": [
+   {
+    "text": "The Israel Antiquities Authority said in 2003 that the inscription is a modern forgery.",
+    "url": "https://en.wikipedia.org/wiki/James_Ossuary"
+   },
+   {
+    "text": "The owner was acquitted of forgery in 2012. The judge did not rule that the inscription is genuine.",
+    "url": "https://www.christianitytoday.com/2012/03/trial-fraud-controversy"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "The box is from the first century CE. The date of the inscription is disputed.",
+    "url": "https://en.wikipedia.org/wiki/James_Ossuary",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Announced in 2002. Wikipedia (translation of the Aramaic)",
+    "url": "https://en.wikipedia.org/wiki/James_Ossuary",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Announced in 2002",
+    "url": "https://en.wikipedia.org/wiki/James_Ossuary",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "The Israel Antiquities Authority said in 2003 that the inscription is a modern forgery.",
+    "url": "https://en.wikipedia.org/wiki/James_Ossuary",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "The owner was acquitted of forgery in 2012. The judge did not rule that the inscription is genuine.",
+    "url": "https://www.christianitytoday.com/2012/03/trial-fraud-controversy",
+    "publisher": "Christianity Today"
+   }
+  ]
+ },
+ {
+  "id": "nazareth-inscription",
+  "title": "Nazareth Inscription",
+  "author": "Archaeological find",
+  "kind": "primary",
+  "category": "archaeology",
+  "date_start": -50,
+  "date_end": 50,
+  "date_note": "First half of the first century CE by letter style. A 2020 study suggests the time of Augustus.",
+  "date_url": "https://en.wikipedia.org/wiki/Nazareth_Inscription",
+  "gap_years": null,
+  "language": "Greek",
+  "reference": "Louvre collection",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Nazareth_Inscription",
+  "summary": "An order from a Caesar against people who disturb graves. It does not mention Jesus.",
+  "scholar_view": null,
+  "status": "disputed",
+  "earliest_manuscript": null,
+  "disputes": [
+   {
+    "text": "A 2020 study found that the marble came from the island of Kos. This weakens any link to Jesus.",
+    "url": "https://livescience.com/nazareth-inscription-jesus-tomb-reinterpreted.html"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "First half of the first century CE by letter style. A 2020 study suggests the time of Augustus.",
+    "url": "https://en.wikipedia.org/wiki/Nazareth_Inscription",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Louvre collection",
+    "url": "https://en.wikipedia.org/wiki/Nazareth_Inscription",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "dispute",
+    "text": "A 2020 study found that the marble came from the island of Kos. This weakens any link to Jesus.",
+    "url": "https://livescience.com/nazareth-inscription-jesus-tomb-reinterpreted.html",
+    "publisher": "Live Science"
+   }
+  ]
+ },
+ {
+  "id": "shroud-of-turin",
+  "title": "Shroud of Turin",
+  "author": "Archaeological find",
+  "kind": "primary",
+  "category": "archaeology",
+  "date_start": 1260,
+  "date_end": 1390,
+  "date_note": "Radiocarbon tests in 1988 gave 1260 to 1390 CE.",
+  "date_url": "https://en.wikipedia.org/wiki/Shroud_of_Turin",
+  "gap_years": null,
+  "language": null,
+  "reference": "Turin, Italy",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://www.nature.com/articles/337611a0",
+  "summary": "A linen cloth with the image of a crucified man. Some people think that it is the burial cloth of Jesus.",
+  "scholar_view": null,
+  "status": "disputed",
+  "earliest_manuscript": null,
+  "disputes": [
+   {
+    "text": "The public debate continues, although experts accept the radiocarbon date.",
+    "url": "https://en.wikipedia.org/wiki/Shroud_of_Turin"
+   }
+  ],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Radiocarbon tests in 1988 gave 1260 to 1390 CE.",
+    "url": "https://en.wikipedia.org/wiki/Shroud_of_Turin",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Turin, Italy",
+    "url": "https://www.nature.com/articles/337611a0",
+    "publisher": "Nature"
+   },
+   {
+    "field": "dispute",
+    "text": "The public debate continues, although experts accept the radiocarbon date.",
+    "url": "https://en.wikipedia.org/wiki/Shroud_of_Turin",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "schweitzer-quest",
+  "title": "The Quest of the Historical Jesus",
+  "author": "Albert Schweitzer",
+  "kind": "secondary",
+  "category": "scholarship",
+  "date_start": 1906,
+  "date_end": 1906,
+  "date_note": "Published in 1906.",
+  "date_url": "https://www.gutenberg.org/ebooks/45422",
+  "gap_years": null,
+  "language": "English",
+  "reference": "Full text, English translation",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://www.gutenberg.org/ebooks/45422",
+  "summary": "A survey of earlier attempts to write the life of Jesus.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Published in 1906.",
+    "url": "https://www.gutenberg.org/ebooks/45422",
+    "publisher": "Project Gutenberg"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Full text, English translation",
+    "url": "https://www.gutenberg.org/ebooks/45422",
+    "publisher": "Project Gutenberg"
+   }
+  ],
+  "short_title": "Schweitzer 1906"
+ },
+ {
+  "id": "habermas-survey",
+  "title": "Resurrection Research from 1975 to the Present",
+  "author": "Gary Habermas",
+  "kind": "secondary",
+  "category": "scholarship",
+  "date_start": 2005,
+  "date_end": 2005,
+  "date_note": "Published in 2005.",
+  "date_url": "https://www.garyhabermas.com/articles/J_Study_Historical_Jesus_3-2_2005/J_Study_Historical_Jesus_3-2_2005.htm",
+  "gap_years": null,
+  "language": "English",
+  "reference": "Journal for the Study of the Historical Jesus 3.2",
+  "quote": "approximately 75% favor one or more of these arguments for the empty tomb",
+  "translation": "Original English",
+  "quote_rights": "short quotation",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.garyhabermas.com/articles/J_Study_Historical_Jesus_3-2_2005/J_Study_Historical_Jesus_3-2_2005.htm",
+  "summary": "A survey of what scholars wrote about the resurrection. Habermas says that about 75 percent of the scholars he surveyed on this subject favor one or more arguments for the empty tomb. He is a Christian apologist.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Published in 2005.",
+    "url": "https://www.garyhabermas.com/articles/J_Study_Historical_Jesus_3-2_2005/J_Study_Historical_Jesus_3-2_2005.htm",
+    "publisher": "Gary Habermas"
+   },
+   {
+    "field": "quote",
+    "text": "Journal for the Study of the Historical Jesus 3.2. Original English",
+    "url": "https://www.garyhabermas.com/articles/J_Study_Historical_Jesus_3-2_2005/J_Study_Historical_Jesus_3-2_2005.htm",
+    "publisher": "Gary Habermas"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Journal for the Study of the Historical Jesus 3.2",
+    "url": "https://www.garyhabermas.com/articles/J_Study_Historical_Jesus_3-2_2005/J_Study_Historical_Jesus_3-2_2005.htm",
+    "publisher": "Gary Habermas"
+   }
+  ],
+  "short_title": "Habermas 2005"
+ },
+ {
+  "id": "sanders-historical-figure",
+  "title": "The Historical Figure of Jesus",
+  "author": "E. P. Sanders",
+  "kind": "secondary",
+  "category": "scholarship",
+  "date_start": 1993,
+  "date_end": 1993,
+  "date_note": "Published in 1993.",
+  "date_url": "https://openlibrary.org/works/OL2933075W",
+  "gap_years": null,
+  "language": "English",
+  "reference": "Epilogue",
+  "quote": "What the reality was that gave rise to the experiences I do not know.",
+  "translation": "Original English",
+  "quote_rights": "short quotation",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://www.christianitytoday.com/ct/2020/april-web-only/justin-bass-bedrock-christianity-resurrection-appearances.html",
+  "summary": "Sanders says that the followers of Jesus had resurrection experiences, but that he does not know what caused them.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Published in 1993.",
+    "url": "https://openlibrary.org/works/OL2933075W",
+    "publisher": "Open Library"
+   },
+   {
+    "field": "quote",
+    "text": "Epilogue. Original English",
+    "url": "https://www.christianitytoday.com/ct/2020/april-web-only/justin-bass-bedrock-christianity-resurrection-appearances.html",
+    "publisher": "Christianity Today"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Epilogue",
+    "url": "https://www.christianitytoday.com/ct/2020/april-web-only/justin-bass-bedrock-christianity-resurrection-appearances.html",
+    "publisher": "Christianity Today"
+   }
+  ],
+  "short_title": "Sanders 1993"
+ },
+ {
+  "id": "dunn-jesus-remembered",
+  "title": "Jesus Remembered",
+  "author": "James D. G. Dunn",
+  "kind": "secondary",
+  "category": "scholarship",
+  "date_start": 2003,
+  "date_end": 2003,
+  "date_note": "Published in 2003.",
+  "date_url": "https://openlibrary.org/works/OL2683922W",
+  "gap_years": null,
+  "language": "English",
+  "reference": "Book",
+  "quote": "command almost universal assent",
+  "translation": "Original English",
+  "quote_rights": "short quotation",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Baptism_of_Jesus",
+  "summary": "Dunn says that the baptism and the crucifixion of Jesus are facts that almost all scholars accept.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Published in 2003.",
+    "url": "https://openlibrary.org/works/OL2683922W",
+    "publisher": "Open Library"
+   },
+   {
+    "field": "quote",
+    "text": "Book. Original English",
+    "url": "https://en.wikipedia.org/wiki/Baptism_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Book",
+    "url": "https://en.wikipedia.org/wiki/Baptism_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "ehrman-did-jesus-exist",
+  "title": "Did Jesus Exist?",
+  "author": "Bart D. Ehrman",
+  "kind": "secondary",
+  "category": "scholarship",
+  "date_start": 2012,
+  "date_end": 2012,
+  "date_note": "Published in 2012.",
+  "date_url": "https://openlibrary.org/works/OL16643975W",
+  "gap_years": null,
+  "language": "English",
+  "reference": "Book",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Christ_myth_theory",
+  "summary": "Ehrman, who is not a Christian, argues against the claim that Jesus never lived.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Published in 2012.",
+    "url": "https://openlibrary.org/works/OL16643975W",
+    "publisher": "Open Library"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Book",
+    "url": "https://en.wikipedia.org/wiki/Christ_myth_theory",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "wright-resurrection",
+  "title": "The Resurrection of the Son of God",
+  "author": "N. T. Wright",
+  "kind": "secondary",
+  "category": "scholarship",
+  "date_start": 2003,
+  "date_end": 2003,
+  "date_note": "Published in 2003.",
+  "date_url": "https://openlibrary.org/works/OL1981296W",
+  "gap_years": null,
+  "language": "English",
+  "reference": "Book",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Empty_tomb",
+  "summary": "Wright argues that the empty tomb and the bodily appearances of Jesus best explain the start of Christianity.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Published in 2003.",
+    "url": "https://openlibrary.org/works/OL1981296W",
+    "publisher": "Open Library"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Book",
+    "url": "https://en.wikipedia.org/wiki/Empty_tomb",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Wright 2003"
+ },
+ {
+  "id": "allison-resurrection",
+  "title": "The Resurrection of Jesus",
+  "author": "Dale C. Allison Jr.",
+  "kind": "secondary",
+  "category": "scholarship",
+  "date_start": 2021,
+  "date_end": 2021,
+  "date_note": "Published in 2021.",
+  "date_url": "https://openlibrary.org/works/OL26417971W",
+  "gap_years": null,
+  "language": "English",
+  "reference": "Book",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Empty_tomb",
+  "summary": "Allison argues for an empty tomb that was followed by visions of Jesus. He also accepts the resurrection.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Published in 2021.",
+    "url": "https://openlibrary.org/works/OL26417971W",
+    "publisher": "Open Library"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Book",
+    "url": "https://en.wikipedia.org/wiki/Empty_tomb",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Allison 2021"
+ },
+ {
+  "id": "vermes-jesus-the-jew",
+  "title": "Jesus the Jew",
+  "author": "Geza Vermes",
+  "kind": "secondary",
+  "category": "scholarship",
+  "date_start": 1973,
+  "date_end": 1973,
+  "date_note": "Published in 1973.",
+  "date_url": "https://openlibrary.org/works/OL1932315W",
+  "gap_years": null,
+  "language": "English",
+  "reference": "Book",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Historical_Jesus",
+  "summary": "Vermes studies Jesus inside the Judaism of his time. He accepts the crucifixion as a historical event.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Published in 1973.",
+    "url": "https://openlibrary.org/works/OL1932315W",
+    "publisher": "Open Library"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Book",
+    "url": "https://en.wikipedia.org/wiki/Historical_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "meier-marginal-jew",
+  "title": "A Marginal Jew, Volume 1",
+  "author": "John P. Meier",
+  "kind": "secondary",
+  "category": "scholarship",
+  "date_start": 1991,
+  "date_end": 1991,
+  "date_note": "Published in 1991.",
+  "date_url": "https://openlibrary.org/works/OL4080880W",
+  "gap_years": null,
+  "language": "English",
+  "reference": "Book",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://yalebooks.yale.edu/book/9780300140187/a-marginal-jew-rethinking-the-historical-jesus-volume-i/",
+  "summary": "The first volume of a long study of what historians can say about Jesus.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Published in 1991.",
+    "url": "https://openlibrary.org/works/OL4080880W",
+    "publisher": "Open Library"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Book",
+    "url": "https://yalebooks.yale.edu/book/9780300140187/a-marginal-jew-rethinking-the-historical-jesus-volume-i/",
+    "publisher": "Yale University Press"
+   }
+  ]
+ },
+ {
+  "id": "van-voorst-outside-nt",
+  "title": "Jesus Outside the New Testament",
+  "author": "Robert E. Van Voorst",
+  "kind": "secondary",
+  "category": "scholarship",
+  "date_start": 2000,
+  "date_end": 2000,
+  "date_note": "Published in 2000.",
+  "date_url": "https://openlibrary.org/works/OL8417481W",
+  "gap_years": null,
+  "language": "English",
+  "reference": "Book",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://www.eerdmans.com/9780802843685/jesus-outside-the-new-testament/",
+  "summary": "A study of the ancient evidence for Jesus outside the New Testament.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Published in 2000.",
+    "url": "https://openlibrary.org/works/OL8417481W",
+    "publisher": "Open Library"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Book",
+    "url": "https://www.eerdmans.com/9780802843685/jesus-outside-the-new-testament/",
+    "publisher": "Eerdmans"
+   }
+  ],
+  "short_title": "Van Voorst 2000"
+ },
+ {
+  "id": "fredriksen-king-of-the-jews",
+  "title": "Jesus of Nazareth, King of the Jews",
+  "author": "Paula Fredriksen",
+  "kind": "secondary",
+  "category": "scholarship",
+  "date_start": 1999,
+  "date_end": 1999,
+  "date_note": "Published in 1999.",
+  "date_url": "https://openlibrary.org/works/OL4984436W",
+  "gap_years": null,
+  "language": "English",
+  "reference": "Book",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Historical_Jesus",
+  "summary": "Fredriksen accepts the crucifixion as history. She thinks that the prediction of it by Jesus is a later Christian story.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Published in 1999.",
+    "url": "https://openlibrary.org/works/OL4984436W",
+    "publisher": "Open Library"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Book",
+    "url": "https://en.wikipedia.org/wiki/Historical_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Fredriksen 1999"
+ },
+ {
+  "id": "crossan-revolutionary-biography",
+  "title": "Jesus: A Revolutionary Biography",
+  "author": "John Dominic Crossan",
+  "kind": "secondary",
+  "category": "scholarship",
+  "date_start": 1994,
+  "date_end": 1994,
+  "date_note": "Published in 1994.",
+  "date_url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+  "gap_years": null,
+  "language": "English",
+  "reference": "Book",
+  "quote": "That he was crucified is as sure as anything historical can ever be",
+  "translation": "Original English",
+  "quote_rights": "short quotation",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+  "summary": "Crossan accepts the crucifixion as certain. He thinks that the followers of Jesus did not know what happened to the body.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Published in 1994.",
+    "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "quote",
+    "text": "Book. Original English",
+    "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Book",
+    "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Crossan 1994"
+ },
+ {
+  "id": "ludemann-resurrection",
+  "title": "The Resurrection of Christ",
+  "author": "Gerd Lüdemann",
+  "kind": "secondary",
+  "category": "scholarship",
+  "date_start": 2004,
+  "date_end": 2004,
+  "date_note": "Published in 2004.",
+  "date_url": "https://openlibrary.org/works/OL8241977W",
+  "gap_years": null,
+  "language": "English",
+  "reference": "Book",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
+  "summary": "Lüdemann thinks that the appearances were visions in the minds of the disciples and that the tomb was not really empty.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Published in 2004.",
+    "url": "https://openlibrary.org/works/OL8241977W",
+    "publisher": "Open Library"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Book",
+    "url": "https://en.wikipedia.org/wiki/Resurrection_of_Jesus",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Lüdemann 2004"
+ },
+ {
+  "id": "carrier-historicity",
+  "title": "On the Historicity of Jesus",
+  "author": "Richard Carrier",
+  "kind": "secondary",
+  "category": "scholarship",
+  "date_start": 2014,
+  "date_end": 2014,
+  "date_note": "Published in 2014.",
+  "date_url": "https://openlibrary.org/works/OL20716323W",
+  "gap_years": null,
+  "language": "English",
+  "reference": "Book",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Christ_myth_theory",
+  "summary": "Carrier argues that Jesus probably did not exist. Almost all scholars reject this view.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Published in 2014.",
+    "url": "https://openlibrary.org/works/OL20716323W",
+    "publisher": "Open Library"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Book",
+    "url": "https://en.wikipedia.org/wiki/Christ_myth_theory",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "short_title": "Carrier 2014"
+ },
+ {
+  "id": "schmidt-josephus",
+  "title": "Josephus and Jesus: New Evidence for the One Called Christ",
+  "author": "T. C. Schmidt",
+  "kind": "secondary",
+  "category": "scholarship",
+  "date_start": 2025,
+  "date_end": 2025,
+  "date_note": "Published in 2025.",
+  "date_url": "https://paleojudaica.blogspot.com/2025/06/schmidt-josephus-and-jesus-oup-open.html",
+  "gap_years": null,
+  "language": "English",
+  "reference": "Open access book, Oxford University Press",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://josephusandjesus.com",
+  "summary": "Schmidt argues that Josephus wrote the disputed passage about Jesus.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Published in 2025.",
+    "url": "https://paleojudaica.blogspot.com/2025/06/schmidt-josephus-and-jesus-oup-open.html",
+    "publisher": "PaleoJudaica"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Open access book, Oxford University Press",
+    "url": "https://josephusandjesus.com",
+    "publisher": "T. C. Schmidt"
+   }
+  ],
+  "short_title": "Schmidt 2025"
+ },
+ {
+  "id": "humphreys-waddington",
+  "title": "Dating the Crucifixion",
+  "author": "Colin Humphreys and W. G. Waddington",
+  "kind": "secondary",
+  "category": "scholarship",
+  "date_start": 1983,
+  "date_end": 1983,
+  "date_note": "Published in 1983.",
+  "date_url": "https://link.springer.com/article/10.1038/306743a0",
+  "gap_years": null,
+  "language": "English",
+  "reference": "Nature 306, 743-746",
+  "quote": "The evidence points to Friday 3 April AD 33 as the date when Jesus Christ died.",
+  "translation": "Original English",
+  "quote_rights": "short quotation",
+  "quote_checked": true,
+  "featured": false,
+  "url": "https://link.springer.com/article/10.1038/306743a0",
+  "summary": "The authors use astronomy to date the death of Jesus to Friday, 3 April 33.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Published in 1983.",
+    "url": "https://link.springer.com/article/10.1038/306743a0",
+    "publisher": "Nature"
+   },
+   {
+    "field": "quote",
+    "text": "Nature 306, 743-746. Original English",
+    "url": "https://link.springer.com/article/10.1038/306743a0",
+    "publisher": "Nature"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Nature 306, 743-746",
+    "url": "https://link.springer.com/article/10.1038/306743a0",
+    "publisher": "Nature"
+   }
+  ]
+ },
+ {
+  "id": "schafer-talmud",
+  "title": "Jesus in the Talmud",
+  "author": "Peter Schäfer",
+  "kind": "secondary",
+  "category": "scholarship",
+  "date_start": 2007,
+  "date_end": 2007,
+  "date_note": "Published in 2007.",
+  "date_url": "https://openlibrary.org/works/OL12053095W",
+  "gap_years": null,
+  "language": "English",
+  "reference": "Book",
+  "quote": null,
+  "translation": null,
+  "quote_rights": null,
+  "quote_checked": false,
+  "featured": false,
+  "url": "https://en.wikipedia.org/wiki/Jesus_in_the_Talmud",
+  "summary": "Schäfer thinks that the Talmud passages are replies to the gospel stories, not independent reports.",
+  "scholar_view": null,
+  "status": "accepted",
+  "earliest_manuscript": null,
+  "disputes": [],
+  "footnotes": [
+   {
+    "field": "date",
+    "text": "Published in 2007.",
+    "url": "https://openlibrary.org/works/OL12053095W",
+    "publisher": "Open Library"
+   },
+   {
+    "field": "summary",
+    "text": "Text: Book",
+    "url": "https://en.wikipedia.org/wiki/Jesus_in_the_Talmud",
+    "publisher": "Wikipedia"
+   }
+  ]
+ }
 ]

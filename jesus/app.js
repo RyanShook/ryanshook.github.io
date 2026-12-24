@@ -13,8 +13,21 @@ const TRAD = { christian: 'Christian', jewish: 'Jewish', roman: 'Greek and Roman
 const RGB = { christian: [1, .37, .17], jewish: [.24, .56, .95], roman: [0, .70, .56] };
 const AGREE = { near_universal: 'Almost all scholars agree', majority: 'Most scholars agree', disputed: 'Scholars are divided' };
 const REL = { states: 'says this directly', implies: 'supports this indirectly', disputes: 'disagrees with this' };
-const GROUPS = ['life', 'ministry', 'death', 'after'];
+// The main statement of each event comes first and is open
+const EVENTS = {
+  birth: ['birth-date', 'nazareth', 'bethlehem', 'david', 'virgin-conception'],
+  baptism: ['baptism'],
+  teaching: ['disciples', 'kingdom', 'healer', 'brother-james'],
+  crucifixion: ['crucifixion', 'death-date', 'temple', 'last-supper', 'jewish-leaders', 'burial'],
+  resurrection: ['appearances', 'empty-tomb', 'resurrection', 'worship', 'james-death', 'rome-64'],
+};
+const NOTES = { top: 'Opening', birth: 'His birth', baptism: 'His baptism', teaching: 'His teaching', crucifixion: 'His crucifixion', resurrection: 'The resurrection', writers: 'The writers and the copies', 'timeline-section': 'The full timeline', close: 'How close the writers were', outside: 'Writers who were not followers', matches: 'The Bible and other evidence', objections: 'Objections', map: 'Places', copies: 'When the evidence was found', library: 'All sources' };
 const DEATH = [30, 33];
+const LEVEL = { met_jesus: 'The writer met Jesus', met_apostles: 'The writer met people who knew Jesus', knew_their_students: 'The writer knew students of the apostles', unknown: 'The link to Jesus is not certain' };
+const KIND = { person: 'Person', place: 'Place', event: 'Event', custom: 'Custom' };
+const VIEW = { neutral: 'Not a follower', opponent: 'An opponent' };
+// The texts in the opening scene. The timeline shows all of them.
+const SCENE = ['1-thessalonians', 'galatians', '1-corinthians', 'romans', 'mark', 'matthew', 'john', 'josephus-james', 'josephus-testimonium', 'ignatius-smyrnaeans', 'pliny-trajan', 'tacitus-annals'];
 const W = 'https://en.wikipedia.org/wiki/', BG = 'https://www.biblegateway.com/passage/?version=WEB&search=';
 
 // Footnotes for the fixed text in index.html
@@ -29,9 +42,9 @@ const FIXED = {
   tacitus:  { text: 'Tacitus, Annals 15.44, translated by Church and Brodribb.', url: 'https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15', publisher: 'Wikisource' },
   cor:      { text: '1 Corinthians 15:3-8, World English Bible.', url: BG + '1+Corinthians+15%3A3-8', publisher: 'Bible Gateway' },
   cordate:  { text: 'Date range for 1 Corinthians.', url: W + 'Dating_the_Bible', publisher: 'Wikipedia, Dating the Bible' },
-  dating:   { text: 'How scholars date the books of the Bible.', url: W + 'Dating_the_Bible', publisher: 'Wikipedia, Dating the Bible' },
-  primary:  { text: 'Definition of a primary source.', url: W + 'Primary_source', publisher: 'Wikipedia, Primary source' },
-  synoptic: { text: 'The shared material in Matthew, Mark and Luke.', url: W + 'Synoptic_Gospels', publisher: 'Wikipedia, Synoptic Gospels' },
+  levine:   { text: 'Amy-Jill Levine says that most scholars agree that Jesus gathered followers and taught in parables.', url: W + 'Historical_Jesus', publisher: 'Wikipedia, Historical Jesus' },
+  lost:     { text: 'The original manuscripts of the New Testament books are not known to have survived.', url: W + 'Biblical_manuscript', publisher: 'Wikipedia, Biblical manuscript' },
+  hand:     { text: 'Brent Nongbri says that handwriting alone cannot give a precise date. This is why each copy has a range of years.', url: 'https://www.cambridge.org/core/journals/new-testament-studies/article/palaeography-precision-and-publicity-further-thoughts-on-pryliii457-p52/1D4E56BF0E9D4DDDA313D0C2754E2F28', publisher: 'Cambridge University Press, New Testament Studies' },
   relief:   { text: 'Land height from the Terrain Tiles data set: Mapzen; SRTM and GMTED2010 courtesy of the U.S. Geological Survey; ETOPO1 from the U.S. National Oceanic and Atmospheric Administration; EU-DEM produced using Copernicus data and information funded by the European Union. The height is drawn larger than it is so that you can see it.', url: 'https://registry.opendata.aws/terrain-tiles/', publisher: 'Registry of Open Data on AWS, Terrain Tiles' },
   naturalearth: { text: 'Coast, lakes and rivers from Natural Earth, public domain.', url: 'https://www.naturalearthdata.com/', publisher: 'Natural Earth' },
 };
@@ -65,18 +78,31 @@ const span = (lo, hi) => { lo = Math.max(0, lo); hi = Math.max(0, hi); return lo
 const quoted = q => `“${q.replace(/^[“"]|[”"]$/g, '')}”`;
 
 /* ---------- footnotes ---------- */
-const notes = [], noteKey = new Map();
+// Each part of the page has its own list of notes. A note keeps one number inside a part.
+const noteKey = new Map(), lists = new Map(); let part = 'top', count = 0;
 function note(n) {
   if (!n || !safe(n.url)) return null;
-  const key = `${n.url}|${n.text || ''}`;
-  if (!noteKey.has(key)) {
-    notes.push(n); noteKey.set(key, notes.length);
-    let host = ''; try { host = new URL(n.url).hostname.replace(/^www\./, ''); } catch { /* keep empty */ }
-    $('note-list').append(h('li', { id: `note-${notes.length}` }, n.text ? `${n.text} ` : '', h('a', { href: n.url, target: '_blank', rel: 'noopener' }, n.publisher || host)));
+  const key = `${n.url}|${n.text || ''}`, own = `${part}|${key}`;
+  if (!noteKey.has(own)) {
+    if (part === 'library' && noteKey.has(key)) noteKey.set(own, noteKey.get(key));
+    else {
+      noteKey.set(own, ++count); if (!noteKey.has(key)) noteKey.set(key, count);
+      if (!lists.has(part)) {
+        const ol = h('ol', { class: 'notes' }), sum = h('small'), box = h('details', { id: `notes-${part}` }, h('summary', {}, h('span', {}, NOTES[part], sum)), ol);
+        $('note-list').append(box); lists.set(part, { ol, sum });
+      }
+      let host = ''; try { host = new URL(n.url).hostname.replace(/^www\./, ''); } catch { /* keep empty */ }
+      const { ol, sum } = lists.get(part);
+      ol.append(h('li', { id: `note-${count}`, value: count }, n.text ? `${n.text} ` : '', h('a', { href: n.url, target: '_blank', rel: 'noopener' }, n.publisher || host)));
+      sum.textContent = `${ol.children.length} ${ol.children.length === 1 ? 'note' : 'notes'}`;
+    }
   }
-  const k = noteKey.get(key);
+  const k = noteKey.get(own);
   return h('a', { class: 'fn', href: `#note-${k}`, 'aria-label': `Footnote ${k}`, on: e => { e.preventDefault(); e.stopPropagation(); showNote(e.currentTarget, n); } }, `${k}`);
 }
+// Fill the fixed footnotes of one part, then show its notes under its name
+function begin(name, box = $(name)) { part = name; box.querySelectorAll('[data-fn]').forEach(e => { if (e.firstChild) return; const n = note(FIXED[e.dataset.fn]); if (n) e.append(n); }); }
+const notesLink = name => h('a', { class: 'tonotes', href: `#notes-${name}`, on: e => { e.preventDefault(); const d = $(`notes-${name}`); d.open = true; d.scrollIntoView(); } }, `See the ${lists.get(name).ol.children.length} notes for this section`);
 function sup(list) {
   const seen = new Set(), links = (list || []).filter(n => n && safe(n.url) && !seen.has(n.url + n.text) && seen.add(n.url + n.text)).map(note);
   return links.length ? h('sup', {}, links.map((l, i) => i ? [' ', l] : l)) : null;
@@ -92,15 +118,15 @@ const quoteNotes = s => cite(s, 'quote', s.url, [s.author, s.reference, s.transl
 const saysNotes = s => { const n = cite(s, 'summary', null); return n.length ? n : quoteNotes(s); };
 const copyNotes = s => cite(s, 'earliest_manuscript', s.earliest_manuscript?.url, `Date of ${s.earliest_manuscript?.name}.`);
 
-const pop = $('pop');
+const pop = $('pop'); let openedAt = 0;
 function showNote(anchor, n) {
   pop.replaceChildren(h('div', {}, n.text || 'Source'), h('a', { href: n.url, target: '_blank', rel: 'noopener' }, `Open ${n.publisher || new URL(n.url).hostname.replace(/^www\./, '')}`));
-  pop.showPopover();
+  pop.showPopover(); openedAt = scrollY;
   const a = anchor.getBoundingClientRect(), b = pop.getBoundingClientRect();
   pop.style.left = `${Math.max(12, Math.min(innerWidth - b.width - 12, a.left - 24))}px`;
   pop.style.top = `${a.bottom + b.height + 14 > innerHeight ? Math.max(12, a.top - b.height - 10) : a.bottom + 10}px`;
 }
-addEventListener('scroll', () => { if (pop.matches(':popover-open')) pop.hidePopover(); }, { passive: true });
+addEventListener('scroll', () => { if (Math.abs(scrollY - openedAt) > 60 && pop.matches(':popover-open')) pop.hidePopover(); }, { passive: true });
 
 /* ---------- shared pieces ---------- */
 function chips(box, options, onPick) {
@@ -137,8 +163,12 @@ function plot(box, { groups, x0, x1, ticks, life, dark }) {
   box.replaceChildren(el); watcher.observe(el);
 }
 
+const N = rows => rows.reduce((s, m) => s + m.papyri + m.majuscules + m.minuscules + m.lectionaries, 0);
+// The data uses CE and BCE. The page uses AD and BC. Quotes stay as they are.
+const era = (v, k) => typeof v === 'string' ? (/quote|url|^id$|_id$/.test(k) ? v : v.replace(/(\d+s?(?:(?:-| to | or |\/)\d+)*) CE\b/g, 'AD $1').replace(/\bBCE\b/g, 'BC')) : Array.isArray(v) ? v.map(x => era(x, k)) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([a, b]) => [a, era(b, a)])) : v;
+
 /* ---------- page ---------- */
-function start({ sources, claims, events, places, manuscripts, map }) {
+function start({ sources, claims, events, places, manuscripts, map, sayings, objections, matches }) {
   sources = sources.filter(s => CAT[s.category]);
   // A value with no source is not shown.
   for (const s of sources) {
@@ -155,118 +185,153 @@ function start({ sources, claims, events, places, manuscripts, map }) {
   const texts = sources.filter(s => s.kind === 'primary' && known(s) && RGB[trad(s)]).sort(byDate);
   const TR = ['christian', 'jewish', 'roman', 'physical'];
 
-  document.querySelectorAll('[data-fn]').forEach(e => { const n = note(FIXED[e.dataset.fn]); if (n) e.append(n); });
+
+  /* the evidence for each event */
+  const card = (s, u) => {
+    const q = u.quote || (u.reference === s.reference || !u.reference ? s.quote : null);
+    const n = u.footnotes?.length ? u.footnotes : safe(u.url) ? [{ url: u.url, text: `${s.title}, ${u.reference || ''}`.replace(/, $/, '.'), publisher: u.publisher }] : quoteNotes(s);
+    return h('div', { class: 'q', style: color(s) },
+      h('button', { type: 'button', on: () => open(s.id) }, h('i', { class: `m ${u.relation}` }), s.short_title || s.title),
+      q ? h('blockquote', {}, quoted(q), sup(n)) : u.reference && u.reference !== s.reference && safe(n[0]?.url) && s.kind === 'primary' && RGB[trad(s)] ? h('p', {}, h('a', { href: n[0].url, target: '_blank', rel: 'noopener' }, `Read ${u.reference}`), sup(n)) : h('p', {}, s.summary, sup(n)),
+      h('small', {}, [u.reference || s.reference, `${s.kind === 'primary' && RGB[trad(s)] ? 'written ' : ''}${range(s.date_start, s.date_end)}`].filter(Boolean).join(', '), sup(dateNotes(s).slice(0, 1)), u.relation !== 'states' && `. ${u.relation === 'implies' ? 'Indirect support.' : 'Disagrees.'}`));
+  };
+  function statement(c, first) {
+    const support = c.support.filter(u => byId.has(u.source_id)).sort((a, b) => TR.indexOf(trad(byId.get(a.source_id))) - TR.indexOf(trad(byId.get(b.source_id))) || byDate(byId.get(a.source_id), byId.get(b.source_id)));
+    const why = cite(c, 'agreement', c.agreement_url, c.agreement_note), extra = cite(c, 'note');
+    const body = h('div', { class: 'body', id: `claim-${c.id}`, hidden: !first },
+      why.length && c.agreement_note ? h('p', {}, c.agreement_note, sup(why)) : null, c.note && extra.length ? h('p', {}, c.note, sup(extra)) : null,
+      support.map(u => card(byId.get(u.source_id), u)));
+    const btn = h('button', { type: 'button', 'aria-expanded': String(first), 'aria-controls': body.id, on: () => { body.hidden = !body.hidden; btn.setAttribute('aria-expanded', String(!body.hidden)); } },
+      h('span', { class: 'st' }, c.statement), h('span', { class: 'plus', 'aria-hidden': 'true' }),
+      h('span', { class: 'under' }, h('span', { class: 'marks', role: 'img', 'aria-label': `${support.length} sources` }, support.map(u => { const s = byId.get(u.source_id); return h('i', { class: `m ${u.relation}`, style: color(s) }); })), h('span', { class: 'agree' }, why.length && AGREE[c.agreement] || `${support.length} ${support.length === 1 ? 'source' : 'sources'}`)));
+    return h('div', { class: 'claim' }, h('h3', {}, btn), body);
+  }
+  begin('top', document.querySelector('.step.first'));
+  const claimAt = new Map(claims.map(c => [c.id, c])), placed = new Set(Object.values(EVENTS).flat());
+  for (const [name, ids] of Object.entries(EVENTS)) {
+    begin(name);
+    const own = [...ids.map(i => claimAt.get(i)), ...claims.filter(c => c.event === name && !placed.has(c.id))].filter(Boolean);
+    const words = sayings.filter(q => (q.event ? q.event === name : name === 'teaching') && q.quote && q.footnotes?.some(f => safe(f.url)));
+    $(name).firstElementChild.append(h('div', { class: 'evidence' }, own.map((c, i) => statement(c, i === 0)),
+      words.length && (() => { const box = h('div', { class: 'body', hidden: true, id: `words-${name}` }, words.map(q => h('div', { class: 'q', style: '--c:var(--christian)' }, h('blockquote', {}, quoted(q.quote), sup(q.footnotes)), h('small', {}, q.reference))));
+        const btn = h('button', { type: 'button', 'aria-expanded': 'false', 'aria-controls': box.id, on: () => { box.hidden = !box.hidden; btn.setAttribute('aria-expanded', String(!box.hidden)); } }, h('span', { class: 'st' }, 'His words in the Gospels'), h('span', { class: 'plus', 'aria-hidden': 'true' }), h('span', { class: 'under' }, h('span', { class: 'agree' }, `${words.length} quotes`)));
+        return h('div', { class: 'claim' }, h('h3', {}, btn), box); })()), notesLink(name));
+  }
+  $('totals').append(...[[sources.length, 'sources'], [claims.reduce((n, c) => n + c.support.length, 0), 'links from a source to a fact'], [N(manuscripts), 'handwritten copies counted'], [places.length, 'places on the map']].map(([n, t]) => h('div', {}, h('dt', {}, t), h('dd', {}, n.toLocaleString('en-US')))));
+  begin('writers', document.querySelector('.steps'));
 
   /* opening scene */
-  const near = texts.filter(s => s.date_end <= 200 && s.status !== 'hypothetical');
+  const near = texts.filter(s => s.date_end <= 200 && s.gap_years);
   const root = $('stage');
   let stage = null;
   try {
-    stage = initStage({ root, texts: near, manuscripts, tradColor: s => RGB[trad(s)], onOpen: open,
-      label: (s, go) => h('span', { class: 'lab' }, h('button', { type: 'button', on: go }, s.short_title || s.title.split(',')[0]), sup(dateNotes(s))) });
+    stage = initStage({ root, texts: near.filter(s => SCENE.includes(s.id)), manuscripts, tradColor: s => RGB[trad(s)], onOpen: open,
+      label: (s, go) => h('span', { class: 'lab' }, h('button', { type: 'button', on: go }, s.short_title || s.title.split(',')[0]), sup(dateNotes(s).slice(0, 1))) });
   } catch (e) { console.error(e); }
-  if (!stage) root.classList.add('still');
+  if (!stage) root.classList.add('flat');
   else {
     const b = root.querySelector('.motion'); b.addEventListener('click', () => { const on = stage.toggle(); b.setAttribute('aria-pressed', on); b.lastElementChild.textContent = on ? 'Play motion' : 'Pause motion'; b.setAttribute('aria-label', b.lastElementChild.textContent); });
   }
 
   /* timeline */
+  begin('timeline-section');
+  const JUMP = { birth: 'birth', ministry: 'baptism', 'crucifixion-30': 'crucifixion', 'crucifixion-33': 'crucifixion' };
   events = events.filter(e => known(e) && safe(e.url || e.footnotes?.[0]?.url)).sort(byDate);
   const evNotes = e => e.footnotes?.length ? e.footnotes : [{ url: e.url, text: e.basis || e.title, publisher: e.publisher }];
   const past = events.filter(e => e.group !== 'discovery' && e.date_end <= 200);
   const x1 = Math.ceil((Math.max(...near.map(s => s.date_end)) + 14) / 10) * 10, x0 = -45 < Math.min(...past.map(e => e.date_start), -8) - 4 ? Math.min(...past.map(e => e.date_start), -8) - 4 : -45;
   const ticks = [1]; for (let t = innerWidth < 760 || x1 > 160 ? 50 : 25; t <= x1 - 4; t += innerWidth < 760 || x1 > 160 ? 50 : 25) ticks.push(t);
-  const evRows = g => past.filter(e => g.includes(e.group) && e.date_end >= x0).map(e => ({ name: e.title, notes: evNotes(e), a: Math.max(x0, e.date_start), b: e.date_end, c: g[0] === 'life' ? '#fff' : '#a1a1aa', tag: e.date_label || range(e.date_start, e.date_end) }));
+  const evRows = g => past.filter(e => g.includes(e.group) && e.date_end >= x0).map(e => ({ name: e.title, notes: evNotes(e), a: Math.max(x0, e.date_start), b: e.date_end, c: g[0] === 'life' ? '#fff' : '#a1a1aa', tag: e.date_label || range(e.date_start, e.date_end), say: 'Go to the evidence', open: JUMP[e.id] && (() => $(JUMP[e.id]).scrollIntoView()) }));
   const textRows = t => near.filter(s => trad(s) === t).map(s => { const gap = `${span(s.date_start - DEATH[1], s.date_end - DEATH[0])} years`; return {
-    name: s.title, sub: s.status === 'hypothetical' ? 'Proposed source, no copy exists' : s.author || 'Author unknown', notes: dateNotes(s), a: s.date_start, b: s.date_end, from: DEATH[1], to: s.date_start, c: `var(--${t})`, tag: gap, say: `${range(s.date_start, s.date_end)}, ${gap} after his death`, hyp: s.status === 'hypothetical', open: () => open(s.id) }; });
+    name: s.short_title || s.title, sub: s.status === 'hypothetical' ? 'Proposed source, no copy exists' : s.author || 'Author unknown', notes: dateNotes(s), a: s.date_start, b: s.date_end, from: DEATH[1], to: s.date_start, c: `var(--${t})`, tag: gap, say: `${range(s.date_start, s.date_end)}, ${gap} after his death`, hyp: s.status === 'hypothetical', open: () => open(s.id) }; });
   const tl = [
     { k: 'events', title: 'His life', c: '#fff', rows: evRows(['life']) },
-    { k: 'events', title: 'The world around him', c: '#a1a1aa', rows: evRows(['context', 'writing']) },
+    { k: 'events', title: 'The world around him', c: '#a1a1aa', rows: evRows(['context']) },
     ...TR.slice(0, 3).map(t => ({ k: t, title: `${TRAD[t]} writers`, c: `var(--${t})`, rows: textRows(t) })),
   ].filter(g => g.rows.length);
   chips($('tl-chips'), [['all', 'All'], ...(past.length ? [['events', 'Events']] : []), ...TR.slice(0, 3).filter(t => near.some(s => trad(s) === t)).map(t => [t, TRAD[t], t])],
     k => plot($('timeline'), { groups: tl.filter(g => k === 'all' || g.k === k), x0, x1, ticks, life: [-5, DEATH[1]] }));
   $('hyp-note').hidden = !near.some(s => s.status === 'hypothetical');
 
-  /* claims */
-  $('claim-key').replaceChildren(...[
-    ...TR.map(t => h('span', {}, h('i', { class: 'm', style: `--c:var(--${t})` }), TRAD[t])),
-    h('span', {}, h('i', { class: 'm implies', style: '--c:var(--ink)' }), 'Indirect support'),
-    claims.some(c => c.support.some(s => s.relation === 'disputes')) && h('span', {}, h('i', { class: 'm disputes', style: '--c:var(--ink)' }), 'Disagrees')].filter(Boolean));
-  claims.sort((a, b) => GROUPS.indexOf(a.group) - GROUPS.indexOf(b.group));
-  $('claim-list').replaceChildren(...claims.map((c, n) => {
-    const support = c.support.filter(s => byId.has(s.source_id)).sort((a, b) => TR.indexOf(trad(byId.get(a.source_id))) - TR.indexOf(trad(byId.get(b.source_id))) || byDate(byId.get(a.source_id), byId.get(b.source_id)));
-    const why = cite(c, 'agreement', c.agreement_url, c.agreement_note), extra = cite(c, 'note');
-    const body = h('div', { class: 'body', id: `claim-${c.id}`, hidden: n !== 0 },
-      why.length && c.agreement_note ? h('p', {}, c.agreement_note, sup(why)) : null,
-      c.note && extra.length ? h('p', {}, c.note, sup(extra)) : null,
-      h('div', { class: 'quotes' }, support.map(u => {
-        const s = byId.get(u.source_id), q = u.quote || (u.reference === s.reference || !u.reference ? s.quote : null);
-        const n = u.footnotes?.length ? u.footnotes : safe(u.url) ? [{ url: u.url, text: `${s.title}, ${u.reference || ''}`.replace(/, $/, '.') }] : quoteNotes(s);
-        return h('div', { class: 'q', style: color(s) },
-          h('button', { type: 'button', on: () => open(s.id) }, h('i', { class: `m ${u.relation}` }), s.title),
-          q ? h('blockquote', {}, quoted(q), sup(n)) : h('p', {}, s.summary, sup(n)),
-          h('small', {}, [u.reference || s.reference, range(s.date_start, s.date_end), REL[u.relation]].filter(Boolean).join(' · '), sup(dateNotes(s))));
-      })));
-    const btn = h('button', { type: 'button', 'aria-expanded': String(n === 0), 'aria-controls': body.id, on: () => { body.hidden = !body.hidden; btn.setAttribute('aria-expanded', String(!body.hidden)); } },
-      h('span', { class: 'st' }, c.statement),
-      h('span', { class: 'marks', role: 'img', 'aria-label': `${support.length} sources` }, support.map((u, i) => { const s = byId.get(u.source_id); return h('i', { class: `m ${u.relation}`, style: `${color(s)};--i:${i}`, title: `${s.title} ${REL[u.relation]}` }); })),
-      h('span', { class: 'agree' }, why.length && AGREE[c.agreement] || 'Agreement not yet checked'),
-      h('span', { class: 'plus', 'aria-hidden': 'true' }));
-    const el = h('div', { class: 'claim' }, h('h3', {}, btn), body); watcher.observe(el); return el;
-  }));
+  /* how close each writer was, with the oldest copy */
+  begin('close');
+  const linkNotes = s => cite(s, 'link');
+  const linked = texts.filter(s => trad(s) === 'christian' && s.gap_years && (linkNotes(s).length || s.earliest_manuscript?.date_start != null));
+  const level = s => linkNotes(s).length && LEVEL[s.link?.level] ? s.link.level : 'unknown';
+  {
+    const ct = innerWidth < 760 ? [100, 200, 300, 400] : [50, 100, 150, 200, 250, 300, 350, 400], x1 = innerWidth < 760 ? 760 : 540;
+    plot($('close-plot'), { x0: 20, x1, ticks: ct, life: DEATH, groups: Object.keys(LEVEL).map(l => ({ title: LEVEL[l], c: 'var(--christian)', rows: linked.filter(s => level(s) === l).map(s => {
+      const m = s.earliest_manuscript?.date_start != null && s.earliest_manuscript, shown = m && m.date_end <= x1, wrote = `Written ${range(s.date_start, s.date_end)}. `;
+      const copy = m ? `Oldest copy ${range(m.date_start, m.date_end)}: ${m.name}${m.held_by ? `, ${m.held_by}` : ''}.` : 'We did not confirm its oldest copy.';
+      return { name: s.short_title || s.title, sub: [linkNotes(s).length > 0 && s.link.how, h('br'), wrote + copy].filter((v, i, all) => v && (i !== 1 || all[0])), notes: [...linkNotes(s).slice(0, 1), ...dateNotes(s).slice(0, 1), ...(m ? copyNotes(s).slice(0, 1) : [])], a: s.date_start, b: s.date_end, from: shown ? s.date_end : null, to: shown ? m.date_start : null, end: shown ? [m.date_start, m.date_end] : null, c: 'var(--christian)',
+        tag: shown ? `${span(m.date_start - s.date_end, m.date_end - s.date_start)} years later` : m ? `Oldest copy: ${range(m.date_start, m.date_end)}` : null, say: wrote + copy, open: () => open(s.id) }; }) })).filter(g => g.rows.length) });
+  }
 
-  /* quotes */
-  const withQ = sources.filter(s => s.quote && s.translation), feat = withQ.filter(s => s.featured);
-  const qs = (feat.length > 2 ? feat : withQ).sort(byDate), reel = $('reel');
-  reel.replaceChildren(...qs.map(s => { const words = quoted(s.quote).split(' ');
-    return h('figure', { class: 'slide' }, h('blockquote', { class: words.length > 26 ? 'long' : null }, words.map((w, i) => [i ? ' ' : '', h('span', { class: 'w', style: `--i:${i}` }, w)]), sup(quoteNotes(s))),
-      h('figcaption', {}, s.author || 'Author unknown', h('span', {}, `${s.reference}, ${range(s.date_start, s.date_end)}`, sup(dateNotes(s))))); }));
-  let at = 0; const go = d => { at = (at + d + qs.length) % qs.length; reel.scrollTo({ left: at * reel.clientWidth, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
-  $('prev').addEventListener('click', () => go(-1)); $('next').addEventListener('click', () => go(1));
-  reel.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); go(e.key === 'ArrowRight' ? 1 : -1); } });
-  const see = new IntersectionObserver(es => es.forEach(e => { e.target.classList.toggle('on', e.isIntersecting); e.target.inert = !e.isIntersecting; if (e.isIntersecting) { at = qs.indexOf(qs[[...reel.children].indexOf(e.target)]); $('count').textContent = `${at + 1} of ${qs.length}`; } }), { threshold: .4 });
-  [...reel.children].forEach(s => see.observe(s));
+  /* writers who were not followers */
+  begin('outside');
+  const others = texts.filter(s => ['jewish', 'roman'].includes(trad(s)) && s.gap_years);
+  const facts = claims.map(c => ({ c, by: c.support.filter(u => others.some(s => s.id === u.source_id) && u.relation !== 'disputes') })).filter(f => f.by.length).sort((a, b) => b.by.length - a.by.length);
+  const cols = others.filter(s => facts.some(f => f.by.some(u => u.source_id === s.id)));
+  $('matrix').replaceChildren(h('table', { class: 'matrix' },
+    h('thead', {}, h('tr', {}, h('td'), cols.map(s => h('th', { scope: 'col' }, h('button', { type: 'button', on: () => open(s.id) }, s.short_title || s.title))))),
+    h('tbody', {}, facts.map(({ c, by }) => h('tr', {}, h('th', { scope: 'row' }, c.statement), cols.map(s => { const u = by.find(v => v.source_id === s.id); return h('td', {}, u && h('button', { type: 'button', style: color(s), 'aria-label': `${s.short_title || s.title} ${REL[u.relation]}`, on: () => open(s.id) }, h('i', { class: `m ${u.relation}` }))); }))))));
+  watcher.observe($('matrix'));
+  $('matrix-key').replaceChildren(...['jewish', 'roman'].map(t => h('span', {}, h('i', { class: 'm', style: `--c:var(--${t})` }), TRAD[t])), h('span', {}, h('i', { class: 'm implies', style: '--c:#fff' }), 'Indirect support'));
+  const top = ['josephus-james', 'josephus-testimonium', 'pliny-trajan', 'tacitus-annals', 'lucian-peregrinus', 'celsus'].map(i => byId.get(i)).filter(s => s && s.quote);
+  $('outside-cards').replaceChildren(...top.map(s => { const lo = Math.max(0, s.date_start - DEATH[1]), hi = s.date_end - DEATH[0], d = s.disputes[0];
+    return h('article', { style: color(s) }, h('p', { class: 'big' }, lo === hi ? lo : `${lo} to ${hi}`, h('small', {}, ' years after his death', sup(dateNotes(s).slice(0, 1)))),
+      h('h3', {}, h('button', { type: 'button', on: () => open(s.id) }, s.short_title || s.title)), h('p', { class: 'who' }, [VIEW[s.viewpoint], s.reference].filter(Boolean).join(' · ')),
+      h('blockquote', {}, quoted(s.quote), sup(quoteNotes(s).slice(0, 1))),
+      s.earliest_manuscript?.date_start != null && h('p', { class: 'limit' }, `Oldest copy that we checked: ${range(s.earliest_manuscript.date_start, s.earliest_manuscript.date_end)}.`, sup(copyNotes(s).slice(0, 1))),
+      d && h('p', { class: 'limit' }, h('strong', {}, 'Open question. '), d.text, sup([{ url: d.url, text: d.text, publisher: d.publisher }]))); }));
 
+  /* the Bible beside other evidence */
+  begin('matches');
+  matches = matches.filter(m => m.footnotes?.some(f => safe(f.url)));
+  $('matches').hidden = !matches.length;
+  $('match-list').replaceChildren(...matches.map(m => { const s = byId.get(m.outside_source_id), rest = m.footnotes.filter(f => f.url !== m.bible_url); return h('div', {}, h('p', { class: 'kind' }, KIND[m.kind]),
+    h('p', {}, m.bible, sup([{ url: m.bible_url, text: `${m.bible_ref}, World English Bible.`, publisher: 'Bible Gateway' }]), h('small', {}, m.bible_ref)),
+    h('p', {}, h('i', { class: m.strength === 'indirect' ? 'm implies' : 'm', style: s ? color(s) : '--c:var(--physical)' }), h('span', {}, m.outside, sup(rest), h('small', {}, s ? h('button', { type: 'button', on: () => open(s.id) }, s.short_title || s.title) : m.outside_name)))); }));
+
+  /* objections */
+  begin('objections');
+  objections = objections.filter(o => o.footnotes?.some(f => safe(f.url)));
+  $('objections').hidden = !objections.length;
+  $('objection-list').replaceChildren(...objections.map((o, n) => {
+    const body = h('div', { class: 'body', id: `objection-${o.id}`, hidden: n !== 0 }, h('p', { class: 'answer' }, o.answer, sup(o.footnotes.filter(f => f.field !== 'limit'))), o.limit && h('p', {}, h('strong', {}, 'What this does not prove. '), o.limit, sup(o.footnotes.filter(f => f.field === 'limit'))),
+      h('div', { class: 'chips' }, (o.source_ids || []).filter(i => byId.has(i)).map(i => { const s = byId.get(i); return h('button', { class: 'chip', type: 'button', on: () => open(i) }, h('span', { class: 'dot', style: color(s) }), s.short_title || s.title); })));
+    const btn = h('button', { type: 'button', 'aria-expanded': String(n === 0), 'aria-controls': body.id, on: () => { body.hidden = !body.hidden; btn.setAttribute('aria-expanded', String(!body.hidden)); } }, h('span', { class: 'st' }, quoted(o.objection)), h('span', { class: 'plus', 'aria-hidden': 'true' }));
+    return h('div', { class: 'claim plain' }, h('h3', {}, btn), body); }));
+
+  begin('map');
   drawMap(places, map, byId);
 
-  /* oldest copies */
-  const withMs = texts.filter(s => s.earliest_manuscript?.date_start != null).sort((a, b) => (a.earliest_manuscript.date_start - a.date_end) - (b.earliest_manuscript.date_start - b.date_end));
-  if (withMs.length) {
-    const g1 = Math.ceil((Math.max(...withMs.map(s => s.earliest_manuscript.date_end)) + 60) / 100) * 100, gt = [], st = g1 > 800 ? (innerWidth < 760 ? 400 : 200) : 100;
-    for (let t = st; t < g1 - 20; t += st) gt.push(t);
-    plot($('gaps'), { x0: 0, x1: g1, ticks: gt, groups: [{ rows: withMs.map(s => { const m = s.earliest_manuscript, gap = `${span(m.date_start - s.date_end, m.date_end - s.date_start)} years`; return {
-      name: s.title, sub: m.name, notes: [...dateNotes(s), ...copyNotes(s)], a: s.date_start, b: s.date_end, from: s.date_end, to: m.date_start, end: [m.date_start, m.date_end], c: color(s).slice(4), tag: gap, say: `Oldest copy ${m.name}, ${gap} later`, open: () => open(s.id) }; }) }] });
-  }
-  const noMs = texts.filter(s => !withMs.includes(s));
-  $('gap-note').textContent = 'Filled bar: when the text was written. Open bar: the date range of its oldest known copy.' + (noMs.length ? ` Not shown, because no copy date is confirmed: ${noMs.map(s => s.title).join('; ')}.` : '');
+  /* finds and copies */
+  begin('copies');
   $('counts').replaceChildren(h('table', { class: 'counts' }, h('thead', {}, h('tr', {}, ['Century', 'Papyri', 'Majuscules', 'Minuscules', 'Lectionaries'].map(t => h('th', {}, t)))), h('tbody', {}, manuscripts.map(m => h('tr', {}, [m.century, m.papyri, m.majuscules, m.minuscules, m.lectionaries].map(v => h('td', {}, String(v))))))), h('p', { class: 'note' }, 'Majuscules use capital letters. Minuscules use small joined letters. Lectionaries hold readings for worship.', sup([FIXED.aland])));
   const finds = events.filter(e => e.group === 'discovery');
   if (finds.length) {
     const f0 = Math.floor((Math.min(...finds.map(e => e.date_start)) - 5) / 50) * 50, ft = []; for (let t = f0 + 50; t <= 2025; t += (2030 - f0 > 250 ? 100 : 50)) ft.push(t);
-    const box = h('div'); $('finds').replaceChildren(h('h2', { style: 'font-size:30px;margin:72px 0 24px' }, 'When was the evidence found?'), box);
-    plot(box, { x0: Math.max(1500, f0), x1: 2030, ticks: ft, groups: [{ rows: finds.map(e => ({ name: e.title, notes: evNotes(e), a: e.date_start, b: e.date_end, c: 'var(--ink)', tag: e.date_label || range(e.date_start, e.date_end) })) }] });
+    plot($('finds'), { x0: Math.max(1500, f0), x1: 2030, ticks: ft, groups: [{ rows: finds.map(e => ({ name: e.title, notes: evNotes(e), a: e.date_start, b: e.date_end, c: 'var(--ink)', tag: e.date_label || range(e.date_start, e.date_end) })) }] });
   }
 
-  /* debates */
-  $('debate-list').replaceChildren(...sources.flatMap(s => s.disputes.map(d =>
-    h('div', {}, h('h3', {}, h('button', { type: 'button', on: () => open(s.id) }, s.title)), h('p', {}, d.text, sup([{ url: d.url, text: d.text, publisher: d.publisher }]))))));
-
   /* library */
+  begin('library');
   const cats = Object.keys(CAT).filter(c => sources.some(s => s.category === c));
   const primary = sources.filter(s => s.kind === 'primary').length, secondary = sources.length - primary;
   $('lib-intro').textContent = `${primary} primary sources${secondary ? ` and ${secondary} secondary sources` : ''}. Open one to read it at its source.`;
-  let cat = 'all';
+  let cat = 'all', full = false;
   function drawLib() {
     const q = $('search').value.trim().toLowerCase();
     const list = sources.filter(s => (cat === 'all' || s.category === cat) && (!q || [s.title, s.author, s.quote, s.summary, s.reference].join(' ').toLowerCase().includes(q))).sort(byDate);
-    $('lib-body').replaceChildren(...list.map(s => h('tr', {},
+    const cutTo = !full && cat === 'all' && !q ? 12 : list.length;
+    $('lib-body').replaceChildren(...list.slice(0, cutTo).map(s => h('tr', {},
       h('td', {}, h('button', { type: 'button', on: () => open(s.id) }, s.title), h('div', { style: 'color:var(--muted);font-size:14px' }, s.author || 'Author unknown')),
       h('td', {}, h('span', { class: 'cat', style: color(s) }, h('span', { class: 'dot' }), CAT[s.category].label)),
       h('td', {}, range(s.date_start, s.date_end), sup(dateNotes(s))), h('td', {}, s.summary, sup(saysNotes(s))))));
-    $('lib-empty').hidden = list.length > 0;
+    $('lib-empty').hidden = list.length > 0; $('lib-more').hidden = cutTo >= list.length; $('lib-more').textContent = `Show all ${list.length} sources`;
   }
-  $('search').addEventListener('input', drawLib);
+  $('search').addEventListener('input', drawLib); $('lib-more').addEventListener('click', () => { full = true; drawLib(); });
   chips($('lib-chips'), [['all', 'All'], ...cats.map(c => [c, CAT[c].label, CAT[c].trad])], k => { cat = k; drawLib(); });
 
   /* source detail, with a link that can be shared */
@@ -284,7 +349,8 @@ function start({ sources, claims, events, places, manuscripts, map }) {
       s.scholar_view && block('What scholars conclude', h('p', {}, s.scholar_view, sup(cite(s, 'scholar_view')))),
       h('dl', {}, row('Reference', s.reference, quoteNotes(s)), row('Written', range(s.date_start, s.date_end) + (s.date_note ? `. ${s.date_note}` : ''), dateNotes(s)),
         row('Type', CAT[s.category].label), row('Language', s.language, saysNotes(s)), row('Translation', s.translation, quoteNotes(s)),
-        row('Oldest copy', m && `${m.name}, ${range(m.date_start, m.date_end)}`, m && copyNotes(s))),
+        row('Link to Jesus', s.link && linkNotes(s).length && `${s.link.how}${s.link.certainty ? ` (${s.link.certainty})` : ''}`, linkNotes(s)),
+        row('Oldest copy', m && [`${m.name}, ${range(m.date_start, m.date_end)}${m.held_by ? `. Kept at ${m.held_by}` : ''}${m.contains ? `. ${m.contains}` : ''} `, safe(m.image_url) && h('a', { href: m.image_url, target: '_blank', rel: 'noopener' }, 'See the images')], m && copyNotes(s))),
       s.disputes.length && block('Open questions', h('ul', {}, s.disputes.map(d => h('li', {}, d.text, sup([{ url: d.url, text: d.text, publisher: d.publisher }]))))),
       used.length && block('Used for', h('ul', {}, used.map(c => h('li', {}, c.statement)))),
       safe(s.url) && h('p', { style: 'margin-top:28px' }, h('a', { class: 'btn', href: s.url, target: '_blank', rel: 'noopener' }, 'Read the source')),
@@ -367,6 +433,7 @@ function drawMap(places, shapes, byId) {
 }
 
 const load = f => fetch(`data/${f}.json`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
-Promise.all(['sources', 'claims', 'events', 'places', 'manuscripts', 'map'].map(load))
-  .then(([sources, claims, events, places, manuscripts, map]) => start({ sources, claims, events, places, manuscripts, map }))
-  .catch(e => { console.error(e); $('stage').classList.add('still'); $('timeline').replaceChildren(h('p', { class: 'fail' }, 'The source data did not load. Reload the page to try again.')); });
+const FILES = ['sources', 'claims', 'events', 'places', 'manuscripts', 'map', 'sayings', 'objections', 'matches'];
+Promise.all(FILES.map(load))
+  .then(data => start(Object.fromEntries(FILES.map((f, i) => [f, f === 'map' ? data[i] : era(data[i], f)]))))
+  .catch(e => { console.error(e); $('stage').classList.add('flat'); $('timeline').replaceChildren(h('p', { class: 'fail' }, 'The source data did not load. Reload the page to try again.')); });
