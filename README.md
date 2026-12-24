@@ -2,7 +2,7 @@
 
 **Live site:** [ryanshook.org](https://ryanshook.org)
 
-The landing page for Ryan Shook — pastor and strategic AI advisor for churches and Christian organizations. Single self-contained HTML page with embedded styles, no JavaScript framework, no build step.
+The landing page for Ryan Shook — pastor and strategic AI advisor for churches and Christian organizations. Single self-contained HTML page with embedded styles, no JavaScript framework. This repository also holds the blog (Jekyll), which is served at [ryanshook.org/blog](https://ryanshook.org/blog).
 
 ## Project structure
 
@@ -23,9 +23,14 @@ ryanshook.github.io/
 │   │   └── saddleback.svg
 │   └── …
 ├── chokepoints/            # Standalone interactive page
-└── jesus/                  # Interactive page on the historical sources for Jesus
-    ├── index.html          # Page, styles and script in one file
-    └── data/               # sources.json and claims.json, which the page draws from
+├── jesus/                  # Interactive page on the historical sources for Jesus
+│   ├── index.html          # Page structure and fixed text
+│   ├── style.css
+│   ├── app.js              # Draws the charts, map, quotes and footnotes from data/
+│   ├── stage.js            # Opening WebGL scene
+│   └── data/               # JSON files that the page draws from
+├── blog/                   # Jekyll blog, served at /blog (see blog/README.md)
+└── bin/build               # Builds the root site and the blog into _site/
 ```
 
 ## Page sections
@@ -40,13 +45,14 @@ ryanshook.github.io/
 
 ## Tech stack
 
-- **HTML/CSS only.** No JS framework, no build step.
+- **Root site: HTML/CSS only.** No JS framework. Files are copied as they are.
+- **Blog:** Jekyll with the Chirpy theme, in `blog/`.
 - **Fonts:** [Inter Tight](https://fonts.google.com/specimen/Inter+Tight) + [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) via Google Fonts CDN.
 - **Hosting:** GitHub Pages, custom domain via CNAME.
 
 ## Design system
 
-Tokens, IA, and live copy are documented in [`/Users/ryan/Documents/blog-repo/design.md`](../design.md) (sibling repo).
+Tokens, IA, and live copy are documented in [`blog/design.md`](blog/design.md).
 
 | Role | Value |
 |---|---|
@@ -66,13 +72,23 @@ Title, meta description, OG, Twitter card, and Schema.org `Person` + `Profession
 ## Local preview
 
 ```bash
-python3 -m http.server 4173
-# then open http://localhost:4173/
+(cd blog && bundle install)   # first time only
+bin/build
+python3 -m http.server 4173 -d _site
+# then open http://localhost:4173/ and http://localhost:4173/blog/
+```
+
+To work on the blog only, with live reload:
+
+```bash
+cd blog
+bundle exec jekyll serve --livereload
+# then open http://localhost:4000/blog/
 ```
 
 ## Deployment
 
-Push to `master`. GitHub Pages rebuilds within 1–2 minutes.
+Push to `master`. The workflow `.github/workflows/pages-deploy.yml` runs `bin/build` and publishes the root site and the blog together. In Settings > Pages, Source must be "GitHub Actions".
 
 ## Contact
 

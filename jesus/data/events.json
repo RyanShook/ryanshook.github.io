@@ -1,0 +1,80 @@
+[
+ {
+  "id": "birth",
+  "title": "Birth of Jesus",
+  "group": "life",
+  "date_start": -6,
+  "date_end": -4,
+  "date_label": "6 to 4 BC",
+  "basis": "Range that most scholars give.",
+  "url": "https://en.wikipedia.org/wiki/Chronology_of_Jesus",
+  "publisher": "Wikipedia",
+  "source_ids": [],
+  "disputed": false
+ },
+ {
+  "id": "ministry",
+  "title": "He begins to preach",
+  "group": "life",
+  "date_start": 27,
+  "date_end": 29,
+  "date_label": "AD 27 to 29",
+  "basis": "Scholars' estimate.",
+  "url": "https://en.wikipedia.org/wiki/Chronology_of_Jesus",
+  "publisher": "Wikipedia",
+  "source_ids": [],
+  "disputed": false
+ },
+ {
+  "id": "death",
+  "title": "Crucifixion",
+  "group": "life",
+  "date_start": 30,
+  "date_end": 33,
+  "date_label": "AD 30 or 33",
+  "basis": "Dates from astronomy.",
+  "url": "https://en.wikipedia.org/wiki/Chronology_of_Jesus",
+  "publisher": "Wikipedia",
+  "source_ids": [],
+  "disputed": false
+ },
+ {
+  "id": "pilate",
+  "title": "Pontius Pilate governs Judea",
+  "group": "context",
+  "date_start": 26,
+  "date_end": 36,
+  "date_label": "AD 26 to 36",
+  "basis": "Term of Pilate.",
+  "url": "https://en.wikipedia.org/wiki/Pontius_Pilate",
+  "publisher": "Wikipedia",
+  "source_ids": [],
+  "disputed": false
+ },
+ {
+  "id": "temple",
+  "title": "Rome destroys the Temple",
+  "group": "context",
+  "date_start": 70,
+  "date_end": 70,
+  "date_label": "AD 70",
+  "basis": "Siege of Jerusalem.",
+  "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE)",
+  "publisher": "Wikipedia",
+  "source_ids": [],
+  "disputed": false
+ },
+ {
+  "id": "stone",
+  "title": "Pilate Stone",
+  "group": "discovery",
+  "date_start": 1961,
+  "date_end": 1961,
+  "date_label": "1961",
+  "basis": "Found in June 1961.",
+  "url": "https://en.wikipedia.org/wiki/Pilate_stone",
+  "publisher": "Wikipedia",
+  "source_ids": [],
+  "disputed": false
+ }
+]

@@ -1,0 +1,37 @@
+{%- comment -%}
+  Override of Chirpy's topbar with the landing-page nav (mirrors
+  ryanshook.org/index.html exactly). Visually replaces the breadcrumb
+  + search input that Chirpy ships.
+
+  Search markup is preserved (visually hidden) so search-loader.html
+  doesn't crash on a missing #search-input.
+{%- endcomment -%}
+
+<header id="topbar-wrapper" class="rs-nav" aria-label="Top Bar">
+  <div class="rs-nav-inner">
+    <a href="https://ryanshook.org" class="rs-nav-mark">Ryan Shook<span class="dot">.</span></a>
+
+    <nav aria-label="Primary">
+      <ul class="rs-nav-links">
+        <li><a href="https://ryanshook.org/#work">Work</a></li>
+        <li><a href="https://ryanshook.org/#speaking">Speaking</a></li>
+        <li><a href="{{ '/' | relative_url }}">Blog</a></li>
+        <li><a href="https://ryanshook.org/#contact" class="accent">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  {%- comment -%}Hidden search markup so Chirpy's search-loader.html still binds.{%- endcomment -%}
+  <search id="search" class="rs-search-hidden" aria-hidden="true">
+    <input
+      class="form-control"
+      id="search-input"
+      type="search"
+      autocomplete="off"
+      placeholder="{{ site.data.locales[include.lang].search.hint | capitalize }}..."
+    >
+  </search>
+  <button type="button" class="btn btn-link rs-search-hidden" id="search-cancel" aria-hidden="true">
+    {{- site.data.locales[include.lang].search.cancel -}}
+  </button>
+</header>

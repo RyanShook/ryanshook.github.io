@@ -1,0 +1,154 @@
+[
+ {
+  "id": "nazareth",
+  "name": "Nazareth",
+  "modern_name": null,
+  "lat": 32.7,
+  "lon": 35.3,
+  "kind": "life",
+  "what": "His home town.",
+  "certainty": "secure",
+  "source_ids": [],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Nazareth",
+    "url": "https://en.wikipedia.org/wiki/Nazareth",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "bethlehem",
+  "name": "Bethlehem",
+  "modern_name": null,
+  "lat": 31.705,
+  "lon": 35.21,
+  "kind": "life",
+  "what": "Birthplace in Matthew and Luke.",
+  "certainty": "traditional",
+  "source_ids": [],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Bethlehem",
+    "url": "https://en.wikipedia.org/wiki/Bethlehem",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "capernaum",
+  "name": "Capernaum",
+  "modern_name": null,
+  "lat": 32.88,
+  "lon": 35.575,
+  "kind": "life",
+  "what": "He lived here.",
+  "certainty": "secure",
+  "source_ids": [],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Capernaum",
+    "url": "https://en.wikipedia.org/wiki/Capernaum",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "jerusalem",
+  "name": "Jerusalem",
+  "modern_name": null,
+  "lat": 31.778,
+  "lon": 35.235,
+  "kind": "life",
+  "what": "He died here.",
+  "certainty": "secure",
+  "source_ids": [],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Jerusalem",
+    "url": "https://en.wikipedia.org/wiki/Jerusalem",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "rome",
+  "name": "Rome",
+  "modern_name": null,
+  "lat": 41.9,
+  "lon": 12.5,
+  "kind": "writing",
+  "what": "Tacitus wrote here.",
+  "certainty": "secure",
+  "source_ids": [],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Rome",
+    "url": "https://en.wikipedia.org/wiki/Rome",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "corinth",
+  "name": "Corinth",
+  "modern_name": null,
+  "lat": 37.9,
+  "lon": 22.88,
+  "kind": "writing",
+  "what": "Paul wrote to this city.",
+  "certainty": "secure",
+  "source_ids": [],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Corinth",
+    "url": "https://en.wikipedia.org/wiki/Corinth",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "caesarea",
+  "name": "Caesarea Maritima",
+  "modern_name": null,
+  "lat": 32.5,
+  "lon": 34.89,
+  "kind": "find",
+  "what": "The Pilate Stone was found here.",
+  "certainty": "secure",
+  "source_ids": [],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Caesarea Maritima",
+    "url": "https://en.wikipedia.org/wiki/Caesarea_Maritima",
+    "publisher": "Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "oxy",
+  "name": "Oxyrhynchus",
+  "modern_name": null,
+  "lat": 28.53,
+  "lon": 30.65,
+  "kind": "find",
+  "what": "Papyri were found here.",
+  "certainty": "secure",
+  "source_ids": [],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Oxyrhynchus",
+    "url": "https://en.wikipedia.org/wiki/Oxyrhynchus",
+    "publisher": "Wikipedia"
+   }
+  ]
+ }
+]

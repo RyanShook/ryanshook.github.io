@@ -3,3 +3,6 @@ index.legacy.html
 
 # Complete-log standard: runtime logs are never committed.
 logs/
+
+# Site build output
+_site/
