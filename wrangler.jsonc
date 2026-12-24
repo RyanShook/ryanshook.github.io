@@ -1,0 +1,20 @@
+{
+  // ryanshook.org on Cloudflare Workers static assets. bin/build fills _site/.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ryanshook-org",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  // A route sits in front of the DNS target, so a smaller pattern gives traffic back to it.
+  "routes": [
+    { "pattern": "ryanshook.org/*", "zone_name": "ryanshook.org" }
+  ],
+  // Needed for the preview build of each pull request.
+  "preview_urls": true,
+  "previews": {},
+  "assets": {
+    "directory": "./_site",
+    "html_handling": "auto-trailing-slash",
+    // Serves the nearest 404.html: blog/404.html below /blog, otherwise /404.html.
+    "not_found_handling": "404-page"
+  }
+}

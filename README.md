@@ -51,6 +51,12 @@ ryanshook.github.io/
 │   │   └── saddleback.svg
 │   └── …
 ├── chokepoints/            # Standalone interactive page
+├── jesus/                  # Interactive page on the historical sources for Jesus
+│   ├── index.html          # Page structure and fixed text
+│   ├── style.css
+│   ├── app.js              # Draws the charts, map, quotes and footnotes from data/
+│   ├── stage.js            # Opening WebGL scene
+│   └── data/               # JSON files that the page draws from
 ├── blog/                   # Jekyll blog, served at /blog (see blog/README.md)
 └── bin/build               # Builds the root site and the blog into _site/
 ```

@@ -1,0 +1,1208 @@
+[
+ {
+  "id": "bethlehem",
+  "name": "Bethlehem",
+  "modern_name": "Bethlehem",
+  "lat": 31.7044,
+  "lon": 35.2061,
+  "kind": "life",
+  "what": "Matthew and Luke say that Jesus was born here.",
+  "certainty": "secure",
+  "certainty_note": "The town is known. Some people doubt that the birth was here.",
+  "source_ids": [
+   "matthew",
+   "luke"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Matthew and Luke say that Jesus was born here.",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+2%3A1&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "The town is known. Most critical historians doubt that the birth was here.",
+    "url": "https://en.wikipedia.org/wiki/Nativity_of_Jesus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q5776",
+    "url": "https://www.wikidata.org/wiki/Q5776",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "birth"
+ },
+ {
+  "id": "nazareth",
+  "name": "Nazareth",
+  "modern_name": "Nazareth",
+  "lat": 32.7021,
+  "lon": 35.2978,
+  "kind": "life",
+  "what": "The home town of Jesus.",
+  "certainty": "secure",
+  "certainty_note": "A dig found a house from the time of Jesus.",
+  "source_ids": [
+   "mark",
+   "nazareth-house"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "The home town of Jesus.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A9&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "A dig found a house from the time of Jesus.",
+    "url": "https://www.nbcnews.com/id/wbna34511072",
+    "publisher": "NBC News / Associated Press"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q430776",
+    "url": "https://www.wikidata.org/wiki/Q430776",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "birth"
+ },
+ {
+  "id": "baptism-site",
+  "name": "Bethany beyond the Jordan",
+  "modern_name": "Al-Maghtas, Jordan",
+  "lat": 31.8372,
+  "lon": 35.5503,
+  "kind": "life",
+  "what": "John baptized people here, and the gospel puts Jesus here.",
+  "certainty": "traditional",
+  "certainty_note": "Christians have honored this site since at least the Byzantine period.",
+  "source_ids": [
+   "john",
+   "mark"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "John baptized people here, and the gospel puts Jesus here.",
+    "url": "https://www.biblegateway.com/passage/?search=John+1%3A28-34&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "Christians have honored this site since at least the Byzantine period.",
+    "url": "https://en.wikipedia.org/wiki/Al-Maghtas",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q12193567",
+    "url": "https://www.wikidata.org/wiki/Q12193567",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "baptism",
+  "short_title": "Bethany past the Jordan"
+ },
+ {
+  "id": "capernaum",
+  "name": "Capernaum",
+  "modern_name": "Kfar Nahum",
+  "lat": 32.8811,
+  "lon": 35.575,
+  "kind": "life",
+  "what": "Jesus taught in the synagogue here.",
+  "certainty": "secure",
+  "certainty_note": "The ruins are known. The synagogue that stands there today is from the fourth century.",
+  "source_ids": [
+   "mark"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Jesus taught in the synagogue here.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A21&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "The ruins are known. The synagogue that stands there today is from the fourth century.",
+    "url": "https://en.wikipedia.org/wiki/Capernaum",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q59174",
+    "url": "https://www.wikidata.org/wiki/Q59174",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "sea-of-galilee",
+  "name": "Sea of Galilee",
+  "modern_name": "Lake Kinneret",
+  "lat": 32.8189,
+  "lon": 35.59,
+  "kind": "life",
+  "what": "Jesus called his first followers from their fishing work here.",
+  "certainty": "secure",
+  "certainty_note": "The lake is known. A boat from about the time of Jesus was found in it.",
+  "source_ids": [
+   "mark",
+   "galilee-boat"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Jesus called his first followers from their fishing work here.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+1%3A14-17&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "The lake is known. A boat from about the time of Jesus was found in it.",
+    "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee_Boat",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q126982",
+    "url": "https://www.wikidata.org/wiki/Q126982",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "magdala",
+  "name": "Magdala",
+  "modern_name": "Migdal",
+  "lat": 32.8392,
+  "lon": 35.5075,
+  "kind": "life",
+  "what": "The home town that gives Mary Magdalene her name. It had a synagogue in the time of Jesus.",
+  "certainty": "secure",
+  "certainty_note": "A synagogue from 50 BCE to 100 CE was found here in 2009.",
+  "source_ids": [
+   "luke",
+   "magdala-synagogue"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "The home town that gives Mary Magdalene her name. It had a synagogue in the time of Jesus.",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+8%3A1-3&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "A synagogue from 50 BCE to 100 CE was found here in 2009.",
+    "url": "https://en.wikipedia.org/wiki/Magdala",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q4880851",
+    "url": "https://www.wikidata.org/wiki/Q4880851",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "cana-kafr-kanna",
+  "name": "Cana (Kafr Kanna)",
+  "modern_name": "Kafr Kanna",
+  "lat": 32.75,
+  "lon": 35.35,
+  "kind": "life",
+  "what": "John says that Jesus went to a wedding in Cana.",
+  "certainty": "disputed",
+  "certainty_note": "The location of Cana is disputed. This is one of four main candidates.",
+  "source_ids": [
+   "john"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "John says that Jesus went to a wedding in Cana.",
+    "url": "https://www.biblegateway.com/passage/?search=John+2%3A1&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "The location of Cana is disputed. This is one of four main candidates.",
+    "url": "https://en.wikipedia.org/wiki/Cana",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q2633158",
+    "url": "https://www.wikidata.org/wiki/Q2633158",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "cana-khirbet-qana",
+  "name": "Cana (Khirbet Qana)",
+  "modern_name": "Khirbet Qana",
+  "lat": 32.8222,
+  "lon": 35.3027,
+  "kind": "life",
+  "what": "John says that Jesus went to a wedding in Cana.",
+  "certainty": "disputed",
+  "certainty_note": "The location of Cana is disputed. This is one of four main candidates.",
+  "source_ids": [
+   "john"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "John says that Jesus went to a wedding in Cana.",
+    "url": "https://www.biblegateway.com/passage/?search=John+2%3A1&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "The location of Cana is disputed. This is one of four main candidates.",
+    "url": "https://en.wikipedia.org/wiki/Cana",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q17199012",
+    "url": "https://www.wikidata.org/wiki/Q17199012",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "bethsaida",
+  "name": "Bethsaida",
+  "modern_name": "El-Araj or et-Tell",
+  "lat": 32.91,
+  "lon": 35.6305,
+  "kind": "life",
+  "what": "Luke says that Jesus took his apostles to this area.",
+  "certainty": "disputed",
+  "certainty_note": "The site is not certain. El-Araj is now preferred to et-Tell. The point on the map shows the et-Tell area.",
+  "source_ids": [
+   "luke"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Luke says that Jesus took his apostles to this area.",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+9%3A10&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "The site is not certain. El-Araj is now preferred to et-Tell. The point on the map shows the et-Tell area.",
+    "url": "https://en.wikipedia.org/wiki/Bethsaida",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q501773",
+    "url": "https://www.wikidata.org/wiki/Q501773",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "chorazin",
+  "name": "Chorazin",
+  "modern_name": "Korazim",
+  "lat": 32.9114,
+  "lon": 35.5639,
+  "kind": "life",
+  "what": "Jesus spoke against this town.",
+  "certainty": "secure",
+  "certainty_note": "The point is the location that Wikidata gives for the ancient town.",
+  "source_ids": [
+   "matthew"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Jesus spoke against this town.",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+11%3A21&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "The point is the location that Wikidata gives for the ancient town.",
+    "url": "https://www.wikidata.org/wiki/Q2456076",
+    "publisher": "Wikidata"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q2456076",
+    "url": "https://www.wikidata.org/wiki/Q2456076",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "temple-mount",
+  "name": "The Temple",
+  "modern_name": "Temple Mount, Jerusalem",
+  "lat": 31.7778,
+  "lon": 35.2356,
+  "kind": "life",
+  "what": "Jesus drove out the sellers in the Temple.",
+  "certainty": "secure",
+  "certainty_note": "The point is the Temple Mount. Rome destroyed the Temple in 70 CE.",
+  "source_ids": [
+   "mark",
+   "john"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Jesus drove out the sellers in the Temple.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+11%3A15-17&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "The point is the Temple Mount. Rome destroyed the Temple in 70 CE.",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE)",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q193163",
+    "url": "https://www.wikidata.org/wiki/Q193163",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "crucifixion"
+ },
+ {
+  "id": "bethesda",
+  "name": "Pool of Bethesda",
+  "modern_name": "Near St. Anne, Jerusalem",
+  "lat": 31.7814,
+  "lon": 35.2358,
+  "kind": "life",
+  "what": "John says that Jesus healed a man at this pool.",
+  "certainty": "secure",
+  "certainty_note": "The excavated pools seem to fit the description in John.",
+  "source_ids": [
+   "john",
+   "pool-of-bethesda"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "John says that Jesus healed a man at this pool.",
+    "url": "https://www.biblegateway.com/passage/?search=John+5%3A2&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "The excavated pools seem to fit the description in John.",
+    "url": "https://en.wikipedia.org/wiki/Pool_of_Bethesda",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q831297",
+    "url": "https://www.wikidata.org/wiki/Q831297",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "siloam",
+  "name": "Pool of Siloam",
+  "modern_name": "City of David, Jerusalem",
+  "lat": 31.7706,
+  "lon": 35.235,
+  "kind": "life",
+  "what": "John says that Jesus sent a blind man to wash here.",
+  "certainty": "secure",
+  "certainty_note": "A pool from the Second Temple period was found in 2004.",
+  "source_ids": [
+   "john",
+   "pool-of-siloam"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "John says that Jesus sent a blind man to wash here.",
+    "url": "https://www.biblegateway.com/passage/?search=John+9%3A7&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "A pool from the Second Temple period was found in 2004.",
+    "url": "https://en.wikipedia.org/wiki/Pool_of_Siloam",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q1483483",
+    "url": "https://www.wikidata.org/wiki/Q1483483",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "teaching"
+ },
+ {
+  "id": "gethsemane",
+  "name": "Gethsemane",
+  "modern_name": "Mount of Olives, Jerusalem",
+  "lat": 31.7794,
+  "lon": 35.2394,
+  "kind": "life",
+  "what": "Jesus prayed here before his arrest.",
+  "certainty": "traditional",
+  "certainty_note": "The point is the traditional place. We found no proof of the exact place.",
+  "source_ids": [
+   "mark"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Jesus prayed here before his arrest.",
+    "url": "https://www.biblegateway.com/passage/?search=Mark+14%3A32&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "The point is the traditional place. We found no proof of the exact place.",
+    "url": "https://www.seetheholyland.net/gethsemane/",
+    "publisher": "See the Holy Land"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q205333",
+    "url": "https://www.wikidata.org/wiki/Q205333",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "crucifixion"
+ },
+ {
+  "id": "golgotha",
+  "name": "Golgotha and the tomb",
+  "modern_name": "Church of the Holy Sepulchre",
+  "lat": 31.7784,
+  "lon": 35.2298,
+  "kind": "life",
+  "what": "The traditional place of the crucifixion and the burial.",
+  "certainty": "traditional",
+  "certainty_note": "The site was outside the city wall at that time. Nobody can prove it.",
+  "source_ids": [
+   "john",
+   "holy-sepulchre"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "The traditional place of the crucifixion and the burial.",
+    "url": "https://www.biblegateway.com/passage/?search=John+19%3A38-42&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "The site was outside the city wall at that time. Dale Allison gives it \"a fair chance\". Nobody can prove it.",
+    "url": "https://en.wikipedia.org/wiki/Empty_tomb",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q187702",
+    "url": "https://www.wikidata.org/wiki/Q187702",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "crucifixion"
+ },
+ {
+  "id": "garden-tomb",
+  "name": "Garden Tomb",
+  "modern_name": "Garden Tomb, Jerusalem",
+  "lat": 31.784,
+  "lon": 35.2301,
+  "kind": "life",
+  "what": "Another place that some people honor as the tomb of Jesus.",
+  "certainty": "disputed",
+  "certainty_note": "The tomb was cut in the 8th or 7th century BCE, so it was not new in the time of Jesus.",
+  "source_ids": [
+   "john"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Another place that some people honor as the tomb of Jesus.",
+    "url": "https://en.wikipedia.org/wiki/Calvary",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "location",
+    "text": "The tomb was cut in the 8th or 7th century BCE, so it was not new in the time of Jesus.",
+    "url": "https://en.wikipedia.org/wiki/Garden_Tomb",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q1494672",
+    "url": "https://www.wikidata.org/wiki/Q1494672",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "crucifixion"
+ },
+ {
+  "id": "emmaus-nicopolis",
+  "name": "Emmaus (Nicopolis)",
+  "modern_name": "Imwas",
+  "lat": 31.8393,
+  "lon": 34.9895,
+  "kind": "life",
+  "what": "Luke says that two followers met the risen Jesus on the road to Emmaus.",
+  "certainty": "disputed",
+  "certainty_note": "The location is not certain. Imwas is one of the main candidates.",
+  "source_ids": [
+   "luke"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Luke says that two followers met the risen Jesus on the road to Emmaus.",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+24%3A13&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "The location is not certain. Imwas is one of the main candidates.",
+    "url": "https://en.wikipedia.org/wiki/Emmaus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q847246",
+    "url": "https://www.wikidata.org/wiki/Q847246",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "resurrection"
+ },
+ {
+  "id": "emmaus-qubeiba",
+  "name": "Emmaus (Al-Qubeiba)",
+  "modern_name": "Al-Qubeiba",
+  "lat": 31.8399,
+  "lon": 35.1369,
+  "kind": "life",
+  "what": "Luke says that two followers met the risen Jesus on the road to Emmaus.",
+  "certainty": "disputed",
+  "certainty_note": "The location is not certain. Al-Qubeiba is one of the main candidates.",
+  "source_ids": [
+   "luke"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Luke says that two followers met the risen Jesus on the road to Emmaus.",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+24%3A13&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "The location is not certain. Al-Qubeiba is one of the main candidates.",
+    "url": "https://en.wikipedia.org/wiki/Emmaus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q6041947",
+    "url": "https://www.wikidata.org/wiki/Q6041947",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "resurrection"
+ },
+ {
+  "id": "caesarea",
+  "name": "Caesarea",
+  "modern_name": "Caesarea",
+  "lat": 32.5011,
+  "lon": 34.8923,
+  "kind": "find",
+  "what": "The Pilate Stone was found here.",
+  "certainty": "secure",
+  "certainty_note": "The museum record names the Roman theater of Caesarea.",
+  "source_ids": [
+   "pilate-stone"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "The Pilate Stone was found here.",
+    "url": "https://en.wikipedia.org/wiki/Pilate_stone",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "location",
+    "text": "The museum record names the Roman theater of Caesarea.",
+    "url": "https://artsandculture.google.com/asset/latin-dedicatory-inscription-mentioning-pontius-pilate-the-procurator-of-judea/SgGV0ad7K8m3BQ",
+    "publisher": "Israel Museum (Google Arts & Culture)"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q319242",
+    "url": "https://www.wikidata.org/wiki/Q319242",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "crucifixion"
+ },
+ {
+  "id": "givat-hamivtar",
+  "name": "Giv'at ha-Mivtar",
+  "modern_name": "Jerusalem",
+  "lat": 31.8031,
+  "lon": 35.2313,
+  "kind": "find",
+  "what": "The heel bone of a crucified man was found here.",
+  "certainty": "secure",
+  "certainty_note": "The point is the modern district, not the exact tomb.",
+  "source_ids": [
+   "yehohanan"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "The heel bone of a crucified man was found here.",
+    "url": "https://en.wikipedia.org/wiki/Jehohanan",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "location",
+    "text": "The point is the modern district, not the exact tomb.",
+    "url": "https://en.wikipedia.org/wiki/Jehohanan",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q2919853",
+    "url": "https://www.wikidata.org/wiki/Q2919853",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "crucifixion"
+ },
+ {
+  "id": "caiaphas-tomb",
+  "name": "Tomb with the name Caiaphas",
+  "modern_name": "Peace Forest, Jerusalem",
+  "lat": 31.7572,
+  "lon": 35.2306,
+  "kind": "find",
+  "what": "Bone boxes with the name Caiaphas were found near here.",
+  "certainty": "secure",
+  "certainty_note": "The point is the Peace Forest in south Jerusalem. The exact tomb location is our approximation.",
+  "source_ids": [
+   "caiaphas-ossuary"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Bone boxes with the name Caiaphas were found near here.",
+    "url": "https://en.wikipedia.org/wiki/Caiaphas_ossuary",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "location",
+    "text": "The point is the Peace Forest in south Jerusalem. The exact tomb location is our approximation.",
+    "url": "https://en.wikipedia.org/wiki/Caiaphas_ossuary",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q7157376",
+    "url": "https://www.wikidata.org/wiki/Q7157376",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "crucifixion",
+  "short_title": "Caiaphas tomb"
+ },
+ {
+  "id": "megiddo",
+  "name": "Megiddo church",
+  "modern_name": "Near Megiddo, Israel",
+  "lat": 32.5712,
+  "lon": 35.1913,
+  "kind": "find",
+  "what": "A church floor names \"God Jesus Christ\".",
+  "certainty": "secure",
+  "certainty_note": "The excavated site is known.",
+  "source_ids": [
+   "megiddo-mosaic"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "A church floor names \"God Jesus Christ\".",
+    "url": "https://www.christianitytoday.com/2025/01/megiddo-mosaic-church-floor-archaeology-god-jesus-christ-bible-museum/",
+    "publisher": "Christianity Today"
+   },
+   {
+    "field": "location",
+    "text": "The excavated site is known.",
+    "url": "https://en.wikipedia.org/wiki/Megiddo_church_(Israel)",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q16933094",
+    "url": "https://www.wikidata.org/wiki/Q16933094",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "resurrection"
+ },
+ {
+  "id": "sinai",
+  "name": "Saint Catherine's Monastery",
+  "modern_name": "Sinai, Egypt",
+  "lat": 28.5558,
+  "lon": 33.9756,
+  "kind": "find",
+  "what": "Codex Sinaiticus was found here.",
+  "certainty": "secure",
+  "certainty_note": "The monastery still stands and holds a part of the book.",
+  "source_ids": [
+   "codex-sinaiticus"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Codex Sinaiticus was found here.",
+    "url": "https://en.wikipedia.org/wiki/Codex_Sinaiticus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "location",
+    "text": "The monastery still stands and holds a part of the book.",
+    "url": "https://en.wikipedia.org/wiki/Codex_Sinaiticus",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q185362",
+    "url": "https://www.wikidata.org/wiki/Q185362",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": null,
+  "short_title": "St Catherine's, Sinai"
+ },
+ {
+  "id": "oxyrhynchus",
+  "name": "Oxyrhynchus",
+  "modern_name": "Egypt",
+  "lat": 28.5361,
+  "lon": 30.6556,
+  "kind": "find",
+  "what": "Many early copies of Christian texts were found here.",
+  "certainty": "secure",
+  "certainty_note": "Grenfell and Hunt dug here in 1897.",
+  "source_ids": [
+   "gospel-of-thomas",
+   "papyrus-104",
+   "papyrus-90"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Many early copies of Christian texts were found here.",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_Oxyrhynchus_1",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "location",
+    "text": "Grenfell and Hunt dug here in 1897.",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_Oxyrhynchus_1",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q622640",
+    "url": "https://www.wikidata.org/wiki/Q622640",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": null
+ },
+ {
+  "id": "nag-hammadi",
+  "name": "Nag Hammadi",
+  "modern_name": "Nag Hammadi, Egypt",
+  "lat": 26.05,
+  "lon": 32.25,
+  "kind": "find",
+  "what": "The complete Gospel of Thomas was found near here in 1945.",
+  "certainty": "secure",
+  "certainty_note": "The point is the town. The books were found near it.",
+  "source_ids": [
+   "gospel-of-thomas"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "The complete Gospel of Thomas was found near here in 1945.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Thomas",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "location",
+    "text": "The point is the town. The books were found near it.",
+    "url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q270754",
+    "url": "https://www.wikidata.org/wiki/Q270754",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": null
+ },
+ {
+  "id": "akhmim",
+  "name": "Akhmim",
+  "modern_name": "Akhmim, Egypt",
+  "lat": 26.5642,
+  "lon": 31.7461,
+  "kind": "find",
+  "what": "The Gospel of Peter was found here in 1886.",
+  "certainty": "secure",
+  "certainty_note": "The find place is recorded.",
+  "source_ids": [
+   "gospel-of-peter"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "The Gospel of Peter was found here in 1886.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Peter",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "location",
+    "text": "The find place is recorded.",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Peter",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q340572",
+    "url": "https://www.wikidata.org/wiki/Q340572",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": null
+ },
+ {
+  "id": "palatine",
+  "name": "Palatine Hill",
+  "modern_name": "Rome, Italy",
+  "lat": 41.8883,
+  "lon": 12.4869,
+  "kind": "find",
+  "what": "The Alexamenos graffito was scratched on a wall here.",
+  "certainty": "secure",
+  "certainty_note": "The find place is recorded.",
+  "source_ids": [
+   "alexamenos-graffito"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "The Alexamenos graffito was scratched on a wall here.",
+    "url": "https://haaimagehosting.omeka.fas.harvard.edu/items/show/1296",
+    "publisher": "Harvard University"
+   },
+   {
+    "field": "location",
+    "text": "The find place is recorded.",
+    "url": "https://en.wikipedia.org/wiki/Alexamenos_graffito",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q200642",
+    "url": "https://www.wikidata.org/wiki/Q200642",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "resurrection"
+ },
+ {
+  "id": "rome",
+  "name": "Rome",
+  "modern_name": "Rome, Italy",
+  "lat": 41.8931,
+  "lon": 12.4828,
+  "kind": "writing",
+  "what": "Paul wrote to Christians here. Tacitus says that Nero punished Christians here.",
+  "certainty": "secure",
+  "certainty_note": "The city is known.",
+  "source_ids": [
+   "romans",
+   "tacitus-annals"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Paul wrote to Christians here. Tacitus says that Nero punished Christians here.",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+1%3A7&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "The city is known.",
+    "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15",
+    "publisher": "Wikisource"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q220",
+    "url": "https://www.wikidata.org/wiki/Q220",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": "resurrection"
+ },
+ {
+  "id": "corinth",
+  "name": "Corinth",
+  "modern_name": "Ancient Corinth, Greece",
+  "lat": 37.9058,
+  "lon": 22.8787,
+  "kind": "writing",
+  "what": "Paul wrote 1 Corinthians to the church here.",
+  "certainty": "secure",
+  "certainty_note": "The ancient city is known.",
+  "source_ids": [
+   "1-corinthians"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Paul wrote 1 Corinthians to the church here.",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Corinthians",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "location",
+    "text": "The ancient city is known.",
+    "url": "https://en.wikipedia.org/wiki/Paul_the_Apostle",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q1363688",
+    "url": "https://www.wikidata.org/wiki/Q1363688",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": null
+ },
+ {
+  "id": "philippi",
+  "name": "Philippi",
+  "modern_name": "Near Krinides, Greece",
+  "lat": 41.0121,
+  "lon": 24.2846,
+  "kind": "writing",
+  "what": "Paul wrote Philippians to the church here.",
+  "certainty": "secure",
+  "certainty_note": "The ancient city is known.",
+  "source_ids": [
+   "philippians"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Paul wrote Philippians to the church here.",
+    "url": "https://www.biblegateway.com/passage/?search=Philippians+1%3A1&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "The ancient city is known.",
+    "url": "https://en.wikipedia.org/wiki/Epistle_to_the_Philippians",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q379652",
+    "url": "https://www.wikidata.org/wiki/Q379652",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": null
+ },
+ {
+  "id": "thessalonica",
+  "name": "Thessalonica",
+  "modern_name": "Thessaloniki, Greece",
+  "lat": 40.6403,
+  "lon": 22.9356,
+  "kind": "writing",
+  "what": "Paul wrote 1 Thessalonians to the church here.",
+  "certainty": "secure",
+  "certainty_note": "The point is modern Thessaloniki.",
+  "source_ids": [
+   "1-thessalonians"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Paul wrote 1 Thessalonians to the church here.",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "location",
+    "text": "The point is modern Thessaloniki.",
+    "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q17151",
+    "url": "https://www.wikidata.org/wiki/Q17151",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": null
+ },
+ {
+  "id": "antioch",
+  "name": "Antioch",
+  "modern_name": "Antakya, Turkey",
+  "lat": 36.2047,
+  "lon": 36.1817,
+  "kind": "writing",
+  "what": "Acts says that the followers were first called Christians here. Ignatius came from here.",
+  "certainty": "secure",
+  "certainty_note": "The ancient city is known.",
+  "source_ids": [
+   "acts",
+   "ignatius-trallians"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Acts says that the followers were first called Christians here. Ignatius came from here.",
+    "url": "https://www.biblegateway.com/passage/?search=Acts+11%3A26&version=WEB",
+    "publisher": "Bible Gateway (World English Bible)"
+   },
+   {
+    "field": "location",
+    "text": "The ancient city is known.",
+    "url": "https://en.wikipedia.org/wiki/Ignatius_of_Antioch",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q200441",
+    "url": "https://www.wikidata.org/wiki/Q200441",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": null
+ },
+ {
+  "id": "hierapolis",
+  "name": "Hierapolis",
+  "modern_name": "Pamukkale, Turkey",
+  "lat": 37.925,
+  "lon": 29.1258,
+  "kind": "writing",
+  "what": "Papias was bishop here.",
+  "certainty": "secure",
+  "certainty_note": "The ancient city is known.",
+  "source_ids": [
+   "papias"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Papias was bishop here.",
+    "url": "https://en.wikipedia.org/wiki/Papias_of_Hierapolis",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "location",
+    "text": "The ancient city is known.",
+    "url": "https://en.wikipedia.org/wiki/Papias_of_Hierapolis",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q7428276",
+    "url": "https://www.wikidata.org/wiki/Q7428276",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": null
+ },
+ {
+  "id": "lyon",
+  "name": "Lyon",
+  "modern_name": "Lyon, France",
+  "lat": 45.7675,
+  "lon": 4.835,
+  "kind": "writing",
+  "what": "Irenaeus was bishop here.",
+  "certainty": "secure",
+  "certainty_note": "The city is known.",
+  "source_ids": [
+   "irenaeus"
+  ],
+  "footnotes": [
+   {
+    "field": "what",
+    "text": "Irenaeus was bishop here.",
+    "url": "https://en.wikipedia.org/wiki/Against_Heresies",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "location",
+    "text": "The city is known.",
+    "url": "https://en.wikipedia.org/wiki/Against_Heresies",
+    "publisher": "Wikipedia"
+   },
+   {
+    "field": "coordinates",
+    "text": "Wikidata Q456",
+    "url": "https://www.wikidata.org/wiki/Q456",
+    "publisher": "Wikidata"
+   }
+  ],
+  "event": null
+ }
+]
