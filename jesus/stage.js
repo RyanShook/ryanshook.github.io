@@ -325,7 +325,7 @@ export function initStage({ root, texts, manuscripts, tradColor, onOpen, label }
     n.el.addEventListener('pointerenter', () => pick = n.id); n.el.addEventListener('pointerleave', () => pick = -1);
   }
   const ticks = [200, 400, 600, 800, 1000, 1200, 1400, 1600].map(y => { const e = document.createElement('span'); e.textContent = `AD ${y}`; axis.append(e); return { y, e }; });
-  const steps = [...root.querySelectorAll('.step')];
+  const steps = [...root.querySelectorAll('.step:not(.same)')];
 
   /* size */
   let w, h, dpr, aspect, wide, quality = 1, slow = 0;
