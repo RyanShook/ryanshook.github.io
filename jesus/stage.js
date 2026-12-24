@@ -199,17 +199,17 @@ function pieces(name, n) {
 /* ---------- shaders ---------- */
 const PIECES_VS = `
 attribute vec4 cenA, offA, cenB, offB, seed, info; // info: year, kind, tube radius, corner
-uniform mat4 vp; uniform float time, form, morph, water, gather, flow, scale, hiA, hiB, hiOn;
+uniform mat4 vp; uniform float calm, time, form, morph, water, gather, flow, scale, hiA, hiB, hiOn;
 varying vec3 pos, tint; varying vec4 edge; varying float alpha, glow, tubed, lift, land;
 mat3 turn(vec3 a, float r){ float c=cos(r), s=sin(r), d=1.-c; return mat3(c+a.x*a.x*d,a.x*a.y*d+a.z*s,a.x*a.z*d-a.y*s, a.x*a.y*d-a.z*s,c+a.y*a.y*d,a.y*a.z*d+a.x*s, a.x*a.z*d+a.y*s,a.y*a.z*d-a.x*s,c+a.z*a.z*d); }
 void main(){
   float year=info.x, kind=info.y; vec3 axis=normalize(seed.xyz-.5);
   // each piece leaves at its own time and turns on the way
-  float m=clamp(morph*1.6-seed.w*.12-(7.-cenA.y)*.034,0.,1.); m=m*m*(3.-2.*m); float mid=sin(m*3.1416);
+  float m=clamp(morph*1.75-seed.w*.10-(7.-cenA.y)*.046,0.,1.); m=m*m*(3.-2.*m); float mid=sin(m*3.1416);
   float eA=step(1.5,cenA.w), eB=step(1.5,cenB.w);
   vec3 c=mix(cenA.xyz,cenB.xyz,m), o=mix(offA.xyz,offB.xyz,m);
-  c+=(seed.xyz-.5)*vec3(.9,.7,1.6)*mid;
-  { float a=mid*(.35+.55*seed.y); c.xz=mat2(cos(a),-sin(a),sin(a),cos(a))*c.xz; c.y+=mid*(.25+seed.z*.7); }
+  c+=(seed.xyz-.5)*vec3(.7,.5,1.3)*mid*calm;
+  { float a=mid*(.35+.55*seed.y)*calm; c.xz=mat2(cos(a),-sin(a),sin(a),cos(a))*c.xz; c.y+=mid*(.25+seed.z*.7)*calm; }
   o=turn(axis,mid*(.6+seed.x*1.3))*o;
   edge=vec4(mix(cenA.w-2.*eA,cenB.w-2.*eB,step(.5,m)), mix(offA.w,offB.w,step(.5,m)), 0., 1.-smoothstep(0.,.12,mid)); edge.z=1.-edge.x-edge.y; glow=mix(eA,eB,m);
   // water waves
@@ -321,7 +321,7 @@ export function initStage({ root, texts, manuscripts, tradColor, onOpen, label }
   const P = [], M = [], C = [];
   const wide0 = innerWidth > innerHeight;
   const nodes = sorted.map((s, n) => {
-    const slot = mix(wide0 ? 7.6 : 5.6, wide0 ? -5.8 : -6.4, sorted.length > 1 ? n / (sorted.length - 1) : .5), side = Math.sin(n * 2.4) * 3, col = tradColor(s);
+    const slot = mix(wide0 ? 7.6 : 3.6, wide0 ? -5.8 : -6.4, sorted.length > 1 ? n / (sorted.length - 1) : .5), side = Math.sin(n * 2.4) * 3, col = tradColor(s);
     const add = (y, k, size, node) => { P.push(y, slot, side, k); M.push(s.date_start + n * .001, size, (n * .37) % 1, node); C.push(...col); };
     const start = Math.max(T0 + 1, s.date_start), steps = 150;
     for (let j = 1; j < steps; j++) add(T0 + (start - T0) * j / steps, j / steps, 6, 0);
@@ -334,7 +334,7 @@ export function initStage({ root, texts, manuscripts, tradColor, onOpen, label }
   const core = buffers(program(CORE_VS, [['n', 1]]), [new Float32Array([2, 1, 0])]);
 
   /* labels */
-  const layer = root.querySelector('.labels'), axis = root.querySelector('.years'), tip = root.querySelector('.tip'), year = root.querySelector('.year'), pause = root.querySelector('.motion');
+  const layer = root.querySelector('.labels'), axis = root.querySelector('.years'), tip = root.querySelector('.tip'), year = root.querySelector('.year');
   let pick = -1, hover = null;
   for (const n of nodes) {
     n.el = label(n.s, () => onOpen(n.s.id)); layer.append(n.el);
@@ -364,7 +364,7 @@ export function initStage({ root, texts, manuscripts, tradColor, onOpen, label }
     return {
       scaleA: view * (wide ? .40 : .62) / (lastYear - T0), scaleB: L / 1570,
       cam: [
-        ...ORDER.map(() => [[0, wide ? 1.1 : 1.8, figD], [aim, wide ? -.35 : up, 0]]),   // the shape stays in one place
+        ...ORDER.map((_, i) => wide ? [[0, 1.1, figD], [aim, -.35, 0]] : i ? [[0, 1.8, figD], [0, up, 0]] : [[0, .4, figD * 1.34], [0, -figD * .235, 0]]),   // the shape stays in one place; on a phone the first one stands above the text
         [[cx, wide ? 1.5 : 2.6, D], [cx, wide ? 1.5 : 2.6, 0]],
         [[1310 * L / 1570, .35, .5], [0, 0, 0]],
         [[L * .5 - (wide ? 1.5 : 0), 3.5, D4], [L * .5 - (wide ? 1.5 : 0), wide ? .6 : 1.6, 0]],
@@ -377,21 +377,21 @@ export function initStage({ root, texts, manuscripts, tradColor, onOpen, label }
   root.addEventListener('pointermove', e => { const r = sticky.getBoundingClientRect(); tx = (e.clientX - r.left) / w - .5; ty = (e.clientY - r.top) / h - .5; hover = [e.clientX - r.left, e.clientY - r.top]; });
   root.addEventListener('pointerdown', e => { const r = sticky.getBoundingClientRect(); hover = [e.clientX - r.left, e.clientY - r.top]; });
   root.addEventListener('pointerleave', e => { if (e.pointerType === 'touch') { tx = ty = 0; return; } hover = null; tx = ty = 0; });
-  // The shape is locked while the text of one step goes past, and it changes in the empty space between two steps
-  const FROM = 1.5, OVER = 1.25;
-  const target = () => { let v = 0; for (let j = 1; j < steps.length; j++) { const y = steps[j].getBoundingClientRect().top; if (y > h * FROM) break; v = j - 1 + Math.min(1, (h * FROM - y) / (h * OVER)); } return still ? Math.round(v) : v; };
+  // The shape is locked while the text of one step goes past. It changes in the free space between two steps, where no text covers it.
+  // Each change starts when the text above has almost left the screen, and it ends before the next text comes in.
+  const lastText = steps.map(e => e.matches('.step') ? [...e.firstElementChild.children].filter(c => !c.matches('.turn')).at(-1) : e);
+  const target = () => { let v = 0; for (let j = 1; j < steps.length; j++) { const y = steps[j].getBoundingClientRect().top, turn = steps[j].matches('.turn'), gap = y - lastText[j - 1].getBoundingClientRect().bottom, end = h * (turn ? .1 : wide ? .72 : .86), start = Math.max(end + h * .5, Math.min(gap + h * (steps[j - 1].matches('.turn') ? -.05 : .62), h * 2.2)); if (y > start) break; v = j - 1 + Math.min(1, (start - y) / (start - end)); } return v; };
 
   function frame(ms) {
     if (!running) return;
     const dt = Math.min(.05, (ms - last) / 1000 || 0); last = ms;
     // lower the resolution, then the glow, on a device that cannot keep up
-    slow = slow * .96 + (dt > .026 ? .04 : 0); if (slow > .6 && quality > .5) { quality *= .72; slow = 0; size(); }
+    slow = slow * .96 + (dt > .04 ? .04 : 0); if (slow > .6 && quality > .5) { quality *= .72; slow = 0; size(); }
     if (!paused && !still) clock += dt;
     if (born === null) born = clock;
-    const goal = target(), was = p;
+    const goal = target();
     // a fast scroll still shows the change, because the shape has a top speed
-    if (p === null || still) p = goal; else { const far = Math.abs(goal - p), top = Math.max(1.1, far * 1.6) * dt; p += Math.max(-top, Math.min(top, (goal - p) * (1 - Math.exp(-dt * 7)))); }
-    if (still && was !== null && was !== p) canvas.animate([{ opacity: 0 }, { opacity: 1 }], 600);
+    if (p === null) p = goal; else { const far = Math.abs(goal - p), top = Math.max(1.1, far * 1.6) * dt; p += Math.max(-top, Math.min(top, (goal - p) * (1 - Math.exp(-dt * 7)))); }
     if (Math.abs(goal - p) < .0005) p = goal;
     mx += (tx - mx) * .05; my += (ty - my) * .05;
 
@@ -420,7 +420,7 @@ export function initStage({ root, texts, manuscripts, tradColor, onOpen, label }
     const set = (m, vals) => { gl.useProgram(m.prog.p); gl.uniformMatrix4fv(m.prog.u.vp, false, vp); for (const [n, v] of Object.entries(vals)) if (m.prog.u[n]) gl.uniform1f(m.prog.u[n], v); };
 if (gather < 1 || flow > 0) {
       parts.bufs = [...shapeBufs.slice(s * 2, s * 2 + 2), ...shapeBufs.slice(n * 2, n * 2 + 2), ...rest];
-      set(parts, { time: clock, form, morph, water: ORDER[s] === 'water' ? 1 - sm(0, .4, morph) : ORDER[n] === 'water' ? sm(.6, 1, morph) : 0, gather, flow, scale, power: bright, hiOn: hit ? 1 : 0, hiA: hit ? hit.start : 0, hiB: hit ? hit.end : 0 });
+      set(parts, { calm: still ? .15 : 1, time: clock, form, morph, water: ORDER[s] === 'water' ? 1 - sm(0, .4, morph) : ORDER[n] === 'water' ? sm(.6, 1, morph) : 0, gather, flow, scale, power: bright, hiOn: hit ? 1 : 0, hiA: hit ? hit.start : 0, hiB: hit ? hit.end : 0 });
       gl.uniform3f(parts.prog.u.eye, ...eye); gl.uniform3f(parts.prog.u.lamp, ...lamp);
       gl.uniform3f(parts.prog.u.sun, -.55 + mx * 2.6, .62 - my * 1.6, .62);   // the light follows the pointer
       gl.enable(gl.DEPTH_TEST); gl.clear(gl.DEPTH_BUFFER_BIT); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); draw(parts, N * 3, gl.TRIANGLES); gl.disable(gl.DEPTH_TEST); gl.blendFunc(gl.ONE, gl.ONE);
@@ -428,8 +428,6 @@ if (gather < 1 || flow > 0) {
     if (q > 4.4) { set(lines, { time: clock, now, scale, px: dpr, squash: mix(1, .06, zoom), fade: 1 - sm(5.2, 5.75, q), pick }); draw(lines, P.length / 4); }
     set(core, { time: clock, px: dpr, cy: 0, cz: 0, core: mix(0, mix(1, .34, sm(4.7, 5.1, q)), gather) }); draw(core, 3);
 
-    // on a narrow screen the text goes over the shape, so the shape gets darker there
-    if (!wide) { const j = Math.round(p), text = steps[j].closest('.step'), r = text.getBoundingClientRect(), deep = steps[j].matches('.turn') ? sm(.55, 1, steps[j].getBoundingClientRect().top / h) * .9 : text.classList.contains('event') ? sm(.15, .75, -r.top / h) * sm(.2, .7, r.bottom / h) : 0; canvas.style.opacity = 1 - .72 * deep; pause.style.opacity = 1 - deep; pause.inert = deep > .5; } else { canvas.style.opacity = pause.style.opacity = 1; pause.inert = false; }
     const project = (x, y, z) => { const c = [0, 1, 3].map(r => vp[r] * x + vp[4 + r] * y + vp[8 + r] * z + vp[12 + r]); return [(c[0] / c[2] + 1) / 2 * w, (1 - c[1] / c[2]) / 2 * h]; };
     const showL = sm(4.7, 4.9, q) * (1 - sm(5.1, 5.3, q)); layer.style.visibility = showL > .02 ? 'visible' : 'hidden';
     if (showL > .02) for (const n of nodes) {
