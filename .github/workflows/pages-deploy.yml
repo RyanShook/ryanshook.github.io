@@ -46,7 +46,8 @@ jobs:
         with:
           path: _site
 
-      # Until Settings > Pages > Source is "GitHub Actions", only build.
+      # Fail if Settings > Pages > Source is not "GitHub Actions". A skipped
+      # publish must not look like a success.
       - name: Read the Pages source
         id: source
         if: github.event_name != 'pull_request'
@@ -56,7 +57,8 @@ jobs:
           type=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)
           echo "type=$type" >> "$GITHUB_OUTPUT"
           if [ "$type" != workflow ]; then
-            echo "::notice::Not published: the Pages source is not set to GitHub Actions."
+            echo "::error::Not published. Set Settings > Pages > Source to GitHub Actions, then run this again."
+            exit 1
           fi
 
   deploy:
