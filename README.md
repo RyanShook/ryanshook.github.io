@@ -2,7 +2,35 @@
 
 **Live site:** [ryanshook.org](https://ryanshook.org)
 
-The landing page for Ryan Shook — pastor and strategic AI advisor for churches and Christian organizations. Single self-contained HTML page with embedded styles, no JavaScript framework. This repository also holds the blog (Jekyll), which is served at [ryanshook.org/blog](https://ryanshook.org/blog).
+The website of Ryan Shook, pastor and strategic AI advisor for churches and Christian organizations. This repository holds the whole site:
+
+| Address | Source | Type |
+|---|---|---|
+| [ryanshook.org](https://ryanshook.org) | `index.html` | Static landing page |
+| [ryanshook.org/blog](https://ryanshook.org/blog) | `blog/` | Jekyll blog, Chirpy theme |
+| [ryanshook.org/chokepoints](https://ryanshook.org/chokepoints/) | `chokepoints/` | Standalone interactive page |
+
+Any other top-level folder is published as it is, at the address with the same name.
+
+## Write a blog post
+
+1. Add a file named `blog/_posts/YYYY-MM-DD-your-title.md`.
+2. Start it with this front matter, then write the post in Markdown:
+
+   ```yaml
+   ---
+   title: "Your title"
+   date: 2026-01-31 09:00:00 -0600
+   categories: [ai]
+   tags: [nonprofit, automation]
+   author: Ryan Shook
+   ---
+   ```
+
+3. Put images in `blog/assets/img/posts/`. Link to them as `/assets/img/posts/name.jpg`, without `/blog`.
+4. Push to `master`. The post goes live at `ryanshook.org/blog/posts/your-title/`.
+
+A post with a date in the future is not published until a build runs after that date. You can also write in the browser at [ryanshook.org/blog/admin](https://ryanshook.org/blog/admin/).
 
 ## Project structure
 
@@ -63,7 +91,9 @@ Tokens, IA, and live copy are documented in [`blog/design.md`](blog/design.md).
 
 Title, meta description, OG, Twitter card, and Schema.org `Person` + `ProfessionalService` blocks all align to the "AI advisor for churches and nonprofits" positioning. `<link rel="canonical">` set. Favicon at `/favicon.svg`.
 
-## Local preview
+## Build and preview
+
+You need Ruby and Bundler.
 
 ```bash
 (cd blog && bundle install)   # first time only
@@ -80,9 +110,13 @@ bundle exec jekyll serve --livereload
 # then open http://localhost:4000/blog/
 ```
 
-## Deployment
+## Publishing
 
-Push to `master`. The workflow `.github/workflows/pages-deploy.yml` runs `bin/build` and publishes the root site and the blog together. In Settings > Pages, Source must be "GitHub Actions".
+Each push to `master` runs `.github/workflows/pages-deploy.yml`. It builds the site with `bin/build` and publishes the root site and the blog together, usually in a few minutes. Pull requests are built but not published.
+
+In Settings > Pages, **Source** must be **GitHub Actions**. If it is not, the workflow fails and says so.
+
+Other project repositories of this account are published below the same domain, for example `ryanshook.org/tanks-game`. That works only while this repository has the name `ryanshook.github.io`. Do not add a top-level folder with the same name as one of them.
 
 ## Contact
 
